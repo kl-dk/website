@@ -15,20 +15,18 @@
     Response.Redirect("http://fhir.kl.dk/gateway/Condition-"+id+".json");
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/gateway/Condition-"+id+".xml");
-  else if (id == "ProblemerMedPersonligPleje")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/Condition-ProblemerMedPersonligPleje.html");
-  else if (id == "VaskeSigLetteBegraensningerNy")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/Condition-VaskeSigLetteBegraensningerNy.html");
-  else if (id == "VaskeSigLetteBegraensninger")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/Condition-VaskeSigLetteBegraensninger.html");
+  else if (id == "ProblemerMedDagligeAktiviteter")
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/Condition-ProblemerMedDagligeAktiviteter.html");
+  else if (id == "PersonligPlejeLetteBegraensninger")
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/Condition-PersonligPlejeLetteBegraensninger.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/gateway/Condition.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from 2.0-milestone\output\crcondition.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \gateway\crcondition.asp) .
 </body>
 </html>

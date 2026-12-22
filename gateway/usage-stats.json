@@ -1,6 +1,6 @@
 {
   "package": "kl.dk.fhir.gateway",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "fhirVersion": "4.0.1",
   "extensions": [
     {
@@ -16,20 +16,6 @@
       "types": [
         "CodeableConcept"
       ]
-    },
-    {
-      "url": "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-finding-context-at-risk-extension",
-      "title": "CareFindingContextAtRiskExtension",
-      "types": [
-        "Coding"
-      ]
-    },
-    {
-      "url": "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-encounter-extension",
-      "title": "CareFollowUpEncounterExtension",
-      "types": [
-        "Reference"
-      ]
     }
   ],
   "profiles": {
@@ -37,12 +23,6 @@
       {
         "url": "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen",
         "title": "CareCitizen"
-      }
-    ],
-    "Observation": [
-      {
-        "url": "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-matter-of-interest-observation",
-        "title": "CareMatterOfInterestObservation"
       }
     ],
     "Procedure": [
@@ -61,6 +41,12 @@
       {
         "url": "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-incremental-delivery",
         "title": "CareIncrementalDelivery"
+      }
+    ],
+    "Observation": [
+      {
+        "url": "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation",
+        "title": "CareFollowUpObservation"
       }
     ],
     "Encounter": [
@@ -90,19 +76,13 @@
     "http://fhir.kl.dk/gateway/StructureDefinition/DeliveryType": [
       "CarePlan.activity.detail"
     ],
-    "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-finding-context-at-risk-extension": [
-      "Observation"
-    ],
-    "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-encounter-extension": [
-      "Bundle.entry.resource",
-      "Bundle.entry.resource.entry.resource",
-      "CarePlan",
-      "Condition"
-    ],
     "http://hl7.dk/fhir/core/StructureDefinition/dk-core-RegionalSubDivisionCodes": [
       "Patient.address"
     ],
     "http://hl7.dk/fhir/core/StructureDefinition/dk-core-municipalityCodes": [
+      "Patient.address"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/address-official": [
       "Patient.address"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
@@ -132,10 +112,6 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
     ],
@@ -144,6 +120,12 @@
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
+      "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ]
   }
 }

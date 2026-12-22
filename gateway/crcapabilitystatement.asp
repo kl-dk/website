@@ -16,15 +16,15 @@
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/gateway/CapabilityStatement-"+id+".xml");
   else if (id == "klgateway")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/CapabilityStatement-klgateway.html");
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/CapabilityStatement-klgateway.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/gateway/CapabilityStatement.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from 2.0-milestone\output\crcapabilitystatement.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \gateway\crcapabilitystatement.asp) .
 </body>
 </html>

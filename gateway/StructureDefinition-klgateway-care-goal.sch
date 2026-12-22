@@ -63,6 +63,8 @@
     <sch:title>f:Goal/f:target</sch:title>
     <sch:rule context="f:Goal/f:target">
       <sch:assert test="count(f:measure) &gt;= 1">measure: minimum cardinality of 'measure' is 1</sch:assert>
+      <sch:assert test="count(f:detail[x]) &gt;= 1">detail[x]: minimum cardinality of 'detail[x]' is 1</sch:assert>
+      <sch:assert test="count(f:due[x]) &lt;= 0">due[x]: maximum cardinality of 'due[x]' is 0</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern>

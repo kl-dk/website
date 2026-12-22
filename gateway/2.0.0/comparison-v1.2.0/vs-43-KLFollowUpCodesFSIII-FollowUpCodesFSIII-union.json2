@@ -1,0 +1,26 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-116",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-116",
+  "name" : "UnionKLFollowUpCodesFSIIIAndFollowUpCodesFSIII",
+  "title" : "Union of KLOpfølgningKoderFSIII And OpfølgningKoderFSIII",
+  "status" : "active",
+  "date" : "2026-12-22T17:34:24+01:00",
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "ad78224f-b339-462c-9f2c-90b3120605cb"
+      }]
+    },
+    {
+      "system" : "urn:oid:1.2.208.176.2.21",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "E"
+      }]
+    }]
+  }
+}

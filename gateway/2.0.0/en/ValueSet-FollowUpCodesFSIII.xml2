@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="FollowUpCodesFSIII"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet FollowUpCodesFSIII</b></p><a name="FollowUpCodesFSIII"> </a><a name="hcFollowUpCodesFSIII"> </a><ul><li>Include codes from<a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html"><code>urn:oid:1.2.208.176.2.21</code></a><span title="Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references"> version &#x1F4E6;3.0.0</span> where concept  descends from <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-ad78224f-b339-462c-9f2c-90b3120605cb">ad78224f-b339-462c-9f2c-90b3120605cb</a></li></ul></div>
+  </text>
+  <url value="http://fhir.kl.dk/gateway/ValueSet/FollowUpCodesFSIII"/>
+  <version value="2.0.0"/>
+  <name value="FollowUpCodesFSIII"/>
+  <title value="OpfølgningKoderFSIII"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-22T17:32:53+01:00"/>
+  <publisher value="KL"/>
+  <contact>
+    <name value="KL"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://www.kl.dk"/>
+    </telecom>
+  </contact>
+  <description value="Follow-up codes used in FSIII"/>
+  <compose>
+    <include>
+      <system value="urn:oid:1.2.208.176.2.21"/>
+      <filter>
+        <property value="concept"/>
+        <op value="descendent-of"/>
+        <value value="ad78224f-b339-462c-9f2c-90b3120605cb"/>
+      </filter>
+    </include>
+  </compose>
+</ValueSet>

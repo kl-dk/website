@@ -7,29 +7,36 @@
 
 <http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions> a fhir:CodeSystem ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "LocallyDefinedInterventions"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem LocallyDefinedInterventions</b></p><a name=\"LocallyDefinedInterventions\"> </a><a name=\"hcLocallyDefinedInterventions\"> </a><a name=\"LocallyDefinedInterventions-en-US\"> </a><p>This case-sensitive code system <code>http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions</code> provides <b>a fragment</b> that includes following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td></tr></table></div>"
-  ] ; # 
-  fhir:url [ fhir:v "http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions"^^xsd:anyURI] ; # 
-  fhir:version [ fhir:v "1.2.0"] ; # 
-  fhir:name [ fhir:v "LocallyDefinedInterventions"] ; # 
-  fhir:title [ fhir:v "LocallyDefinedInterventions"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:experimental [ fhir:v "false"^^xsd:boolean] ; # 
-  fhir:date [ fhir:v "2024-10-31T19:21:51+01:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "KL"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "KL" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "http://www.kl.dk" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Coding system to indicate a code defined locally in the managing organization"] ; # 
-  fhir:caseSensitive [ fhir:v "true"^^xsd:boolean] ; # 
-  fhir:content [ fhir:v "fragment"] . # 
+  fhir:Resource.id [ fhir:value "LocallyDefinedInterventions"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem LocallyDefinedInterventions</b></p><a name=\"LocallyDefinedInterventions\"> </a><a name=\"hcLocallyDefinedInterventions\"> </a><p>This case-sensitive code system <code>http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions</code> provides <b>a fragment</b> that includes following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions"] ;
+  fhir:CodeSystem.version [ fhir:value "2.0.0"] ;
+  fhir:CodeSystem.name [ fhir:value "LocallyDefinedInterventions"] ;
+  fhir:CodeSystem.title [ fhir:value "LocallyDefinedInterventions"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-22T17:38:03+01:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "KL"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "KL" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.kl.dk" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Coding system to indicate a code defined locally in the managing organization"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

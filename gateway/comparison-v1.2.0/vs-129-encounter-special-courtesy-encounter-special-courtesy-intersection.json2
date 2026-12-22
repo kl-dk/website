@@ -1,0 +1,33 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e339ff60-acb7-469b-aa81-2f2170fa14fe-150",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e339ff60-acb7-469b-aa81-2f2170fa14fe-150",
+  "name" : "IntersectionSpecialCourtesyAndSpecialCourtesy",
+  "title" : "Intersection of Special courtesy And Special courtesy",
+  "status" : "draft",
+  "date" : "2026-12-22T17:39:23+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "EXT"
+      },
+      {
+        "code" : "NRM"
+      },
+      {
+        "code" : "PRF"
+      },
+      {
+        "code" : "STF"
+      },
+      {
+        "code" : "VIP"
+      }]
+    },
+    {
+      "concept" : [{
+        "code" : "UNK"
+      }]
+    }]
+  }
+}

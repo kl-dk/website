@@ -12,7 +12,6 @@
   <sch:pattern>
     <sch:title>f:Condition</sch:title>
     <sch:rule context="f:Condition">
-      <sch:assert test="count(f:extension[@url = 'http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-encounter-extension']) &lt;= 1">extension with URL = 'http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-encounter-extension': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:identifier) &lt;= 0">identifier: maximum cardinality of 'identifier' is 0</sch:assert>
       <sch:assert test="count(f:category) &lt;= 1">category: maximum cardinality of 'category' is 1</sch:assert>
       <sch:assert test="count(f:code) &gt;= 1">code: minimum cardinality of 'code' is 1</sch:assert>

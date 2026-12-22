@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CarePlan xmlns="http://hl7.org/fhir">
+  <id value="PersonligHygiejne"/>
+  <meta>
+    <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CarePlan PersonligHygiejne</b></p><a name="PersonligHygiejne"> </a><a name="hcPersonligHygiejne"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-klgateway-care-planned-intervention.html">CarePlannedIntervention</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Plan</p><p><b>subject</b>: <a href="Patient-TestPerson.html">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#2509479989 (use: official))</a></p><p><b>period</b>: 2020-08-14 --&gt; (ongoing)</p><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Code</b></td><td><b>Status</b></td></tr><tr><td style="display: none">*</td><td><span title="Codes:{urn:oid:1.2.208.176.2.21 17312894-b23f-43d9-9723-b725ac25d872}, {http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions H1.1.1}">Personlig hygiejne</span></td><td>In Progress</td></tr></table></blockquote></div>
+  </text>
+  <status value="active"/>
+  <intent value="plan"/>
+  <subject>
+    <reference value="Patient/TestPerson"/>
+  </subject>
+  <period>
+    <start value="2020-08-14"/>
+  </period>
+  <activity>
+    <detail>
+      <code>
+        <coding>
+          <system value="urn:oid:1.2.208.176.2.21"/>
+          <code value="17312894-b23f-43d9-9723-b725ac25d872"/>
+          <display value="Personlig hygiejne"/>
+        </coding>
+        <coding>
+          <system value="http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions"/>
+          <code value="H1.1.1"/>
+          <display value="Speciel personlig pleje"/>
+        </coding>
+      </code>
+      <status value="in-progress"/>
+    </detail>
+  </activity>
+</CarePlan>

@@ -1,0 +1,24 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e339ff60-acb7-469b-aa81-2f2170fa14fe-83",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e339ff60-acb7-469b-aa81-2f2170fa14fe-83",
+  "name" : "UnionCondition/Problem/DiagnosisCodesAndCondition/Problem/DiagnosisCodes",
+  "title" : "Union of Condition/Problem/Diagnosis Codes And Condition/Problem/Diagnosis Codes",
+  "status" : "draft",
+  "date" : "2026-12-22T17:39:23+01:00",
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "404684003"
+      }]
+    },
+    {
+      "concept" : [{
+        "code" : "160245001",
+        "display" : "No current problems or disability"
+      }]
+    }]
+  }
+}

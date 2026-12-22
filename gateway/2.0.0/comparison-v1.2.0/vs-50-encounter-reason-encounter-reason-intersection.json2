@@ -1,0 +1,39 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-138",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-138",
+  "name" : "IntersectionEncounterReasonCodesAndEncounterReasonCodes",
+  "title" : "Intersection of Encounter Reason Codes And Encounter Reason Codes",
+  "status" : "draft",
+  "date" : "2026-12-22T17:34:24+01:00",
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "404684003"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "71388002"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "243796009"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "272379006"
+      }]
+    }]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "resourceType" : "Observation",
+  "id" : "VaskeSigFortsaettes",
+  "meta" : {
+    "profile" : ["http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation VaskeSigFortsaettes</b></p><a name=\"VaskeSigFortsaettes\"> </a><a name=\"hcVaskeSigFortsaettes\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-follow-up-observation.html\">CareFollowUpObservation</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 712744002}\">Evaluation of care plan</span></p><p><b>subject</b>: <a href=\"Patient-TestPerson.html\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#2509479989\u00a0(use:\u00a0official))</a></p><p><b>focus</b>: <a href=\"Condition-PersonligPlejeLetteBegraensninger.html\">Condition Personlig pleje</a></p><p><b>effective</b>: 2020-08-14</p><p><b>value</b>: <span title=\"Codes:{urn:oid:1.2.208.176.2.21 9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213}\">Fortsættes</span></p></div>"
+  },
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "712744002"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/TestPerson"
+  },
+  "focus" : [{
+    "reference" : "Condition/PersonligPlejeLetteBegraensninger"
+  }],
+  "effectiveDateTime" : "2020-08-14",
+  "valueCodeableConcept" : {
+    "coding" : [{
+      "system" : "urn:oid:1.2.208.176.2.21",
+      "code" : "9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213"
+    }]
+  }
+}

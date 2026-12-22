@@ -1,0 +1,1297 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway> a fhir:ImplementationGuide ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "kl.dk.fhir.gateway"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide kl.dk.fhir.gateway</b></p><a name=\"kl.dk.fhir.gateway\"> </a><a name=\"hckl.dk.fhir.gateway\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: en</p></div><h2>KLGateway</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway</pre></div>"
+  ] ;
+  fhir:ImplementationGuide.url [ fhir:value "http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway"] ;
+  fhir:ImplementationGuide.version [ fhir:value "2.0.0"] ;
+  fhir:ImplementationGuide.name [ fhir:value "KLGateway"] ;
+  fhir:ImplementationGuide.status [ fhir:value "active"] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-22T17:32:53+01:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.publisher [ fhir:value "KL"] ;
+  fhir:ImplementationGuide.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "KL" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.kl.dk" ]
+     ]
+  ] ;
+  fhir:ImplementationGuide.packageId [ fhir:value "kl.dk.fhir.gateway"] ;
+  fhir:ImplementationGuide.license [ fhir:value "CC0-1.0"] ;
+  fhir:ImplementationGuide.fhirVersion [
+     fhir:value "4.0.1" ;
+     fhir:index 0
+  ] ;
+  fhir:ImplementationGuide.dependsOn [
+     fhir:index 0 ;
+     fhir:Element.id [ fhir:value "hl7tx" ] ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on HL7 Terminology" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://terminology.hl7.org/ImplementationGuide/hl7.terminology" ;
+       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.5.0" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Element.id [ fhir:value "hl7ext" ] ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" ;
+       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_dk_core" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.dk/fhir/core/ImplementationGuide/hl7.fhir.dk.core" ;
+       fhir:link <http://hl7.dk/fhir/core/ImplementationGuide/hl7.fhir.dk.core>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.dk.core" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "3.8.0" ]
+  ], [
+     fhir:index 3 ;
+     fhir:Element.id [ fhir:value "kl_dk_fhir_term" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://fhir.kl.dk/term/ImplementationGuide/kl.dk.fhir.term" ;
+       fhir:link <http://fhir.kl.dk/term/ImplementationGuide/kl.dk.fhir.term>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "kl.dk.fhir.term" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "3.0.0" ]
+  ] ;
+  fhir:ImplementationGuide.definition [
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency" ] ;
+       fhir:Extension.valueCode [ fhir:value "hl7.fhir.uv.tools.r4#1.3.1" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "copyrightyear" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "2021+" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 2 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "releaselabel" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "release" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 3 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-contact" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 4 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-publisher" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 5 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "autoload-resources" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 6 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid-template" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 7 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid-template" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 8 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/images-source" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 9 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/images-source" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 10 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-qa" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/qa" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 11 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-temp" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/pages" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 12 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-output" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "output" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 13 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-suppressed-warnings" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/ignoreWarnings.txt" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 14 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-history" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "http://fhir.kl.dk/gateway/history.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 15 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-html" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 16 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-md" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page-md.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 17 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-context" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 18 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-copyright" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 19 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-jurisdiction" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 20 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-license" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 21 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-version" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 22 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-wg" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 23 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "active-tables" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 24 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "fmm-definition" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "http://hl7.org/fhir/versions.html#maturity" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 25 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "propagate-status" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 26 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "excludelogbinaryformat" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 27 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "tabbed-snapshots" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index 28 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "i18n-default-lang" ]
+       ], [
+         fhir:index 1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "en" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ] ;
+     fhir:ImplementationGuide.definition.resource [
+       fhir:index 0 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/BasedOnInterventionExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/BasedOnInterventionExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "basedOnInterventionExtension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension for pointing to the intervention describing why this encounter is taking place (will be part of R5 and coming FHIR versions without needing the extension)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 1 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-citizen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareCitizen" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Administrative information about a citizen receiving care or care related services." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 2 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-completed-intervention" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareCompletedIntervention" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Documentation for completed interventions (activities related to one and only one encounter) in Danish municipalities" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 3 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareCondition" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Detailed information about conditions." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 4 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-delivery-report" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareDeliveryReport" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Delivery report to deliver for each citizen." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 5 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-follow-up-observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareFollowUpObservation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Structured result or outcome of a follow-up." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 6 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-general-encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareGeneralEncounter" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Encounter for planned and completed meetings between citizens and care staff." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 7 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-goal> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-goal" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareGoal" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Describes the intended or expected functional level for a condition of a citizen." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 8 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-incremental-delivery> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-incremental-delivery" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CareIncrementalDelivery" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Delivery for all delivery reports made since last update (unordered)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 9 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/klgateway-care-planned-intervention" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CarePlannedIntervention" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Planned interventions for nursing and home care in Danish Municipalities." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 10 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/DeceasedReportWithoutPeriodEnd> ;
+         fhir:Reference.reference [ fhir:value "Bundle/DeceasedReportWithoutPeriodEnd" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeceasedReportWithoutPeriodEnd" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Delivery report for deceased citizen with planned intervention lacking period.end (violates invariant)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 11 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/DeceasedReportWithPeriodEnd> ;
+         fhir:Reference.reference [ fhir:value "Bundle/DeceasedReportWithPeriodEnd" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeceasedReportWithPeriodEnd" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Delivery report for deceased citizen with planned intervention having period.end (complies with invariant)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 12 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/8ec154f2-1429-4a41-aca7-f900e1d3bee2> ;
+         fhir:Reference.reference [ fhir:value "Bundle/8ec154f2-1429-4a41-aca7-f900e1d3bee2" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-JensHansen-2" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Jens Hansen after second encounter with Home Care Assessor updating follow-up date" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 13 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/89071c96-e053-40d5-8873-105b7bad40f9> ;
+         fhir:Reference.reference [ fhir:value "Bundle/89071c96-e053-40d5-8873-105b7bad40f9" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-JensHansen-3" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Jens Hansen after first encounter with Home Care Assessor at the hospital" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 14 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/832c69db-98b5-4aee-ab00-c24967e89d25> ;
+         fhir:Reference.reference [ fhir:value "Bundle/832c69db-98b5-4aee-ab00-c24967e89d25" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-JensHansen-InterventionDelivery" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Jens Hansen's delivered intervention on Febrauary 13th" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 15 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/5c20b1b0-ec06-4d25-89e2-13521ebcf642> ;
+         fhir:Reference.reference [ fhir:value "Bundle/5c20b1b0-ec06-4d25-89e2-13521ebcf642" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-JensHansen-new-1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Jens Hansen after first encounter with Home Care Assessor at the hospital" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 16 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/4768772b-67f3-4468-9a2f-ee9a0254a323> ;
+         fhir:Reference.reference [ fhir:value "Bundle/4768772b-67f3-4468-9a2f-ee9a0254a323" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-PeterOlsen-1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Peter Olsen after first encounter with the Acute Team" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 17 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/bad12c80-85ff-4b36-8396-414a1b58cd0d> ;
+         fhir:Reference.reference [ fhir:value "Bundle/bad12c80-85ff-4b36-8396-414a1b58cd0d" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-PeterOlsen-2" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Peter Olsen after second encounter with the Acute Team" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 18 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/3c4919f9-aec9-485f-808a-3f9ff6c95786> ;
+         fhir:Reference.reference [ fhir:value "Bundle/3c4919f9-aec9-485f-808a-3f9ff6c95786" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-PeterOlsen-3" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Peter Olsen after third encounter with the Acute Team" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 19 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/d85460fb-b39e-4cf7-9750-12be44417dfd> ;
+         fhir:Reference.reference [ fhir:value "Bundle/d85460fb-b39e-4cf7-9750-12be44417dfd" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-PeterOlsen-4" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Peter Olsen after first encounter with home nursing" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 20 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/616ce3ef-b7e8-46e1-aefc-ff5bde81b153> ;
+         fhir:Reference.reference [ fhir:value "Bundle/616ce3ef-b7e8-46e1-aefc-ff5bde81b153" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryReport-PeterOlsen-5" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reporting of Peter Olsen after second encounter with home nursing" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 21 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/DeliveryType> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/DeliveryType" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryType" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension for a code that specifies some context of how a treatment-activity is delivered to a patient" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 22 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/DeliveryTypes> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/DeliveryTypes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DeliveryTypes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The delivery context types" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 23 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CarePlan" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/CarePlan/Dialyse> ;
+         fhir:Reference.reference [ fhir:value "CarePlan/Dialyse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Dialyse" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Planned intervention doing dialysis according to FSIII on the test person" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention>
+       ]
+     ], [
+       fhir:index 24 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Goal" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Goal/ForventetIngenBegraensninger> ;
+         fhir:Reference.reference [ fhir:value "Goal/ForventetIngenBegraensninger" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ForventetIngenBegraensninger" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A goal for the test person on the ability to wash himself" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-goal" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-goal>
+       ]
+     ], [
+       fhir:index 25 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/FSIIICareConditions> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/FSIIICareConditions" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "FSIIICareConditions" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Conditions defined by FSIII for nursing and home care" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 26 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/FSIIICareGoalTypes> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/FSIIICareGoalTypes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "FSIIICareGoalTypes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Goal Types defined by FSIII for nursing and home care" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 27 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/FSIIICareInterventions> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/FSIIICareInterventions" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "FSIIICareInterventions" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Interventions defined by FSIII for nursing and home care" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 28 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/SeveritiesFSIII> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/SeveritiesFSIII" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "FunktionsevneniveauFSIII" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Severities related to conditions in FSIII home care (funktionsniveau)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 29 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/KLGatewayCareEncounterTypes> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/KLGatewayCareEncounterTypes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "GatewayKontaktTyper" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Values for encounter types used in the gateway" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 30 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/HomeCareInterventionsFSIII> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/HomeCareInterventionsFSIII" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "HjemmeplejeIndsatserFSIII" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Home Care Interventions as described by FSIII" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 31 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CapabilityStatement" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/CapabilityStatement/klgateway> ;
+         fhir:Reference.reference [ fhir:value "CapabilityStatement/klgateway" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "klgateway" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The Care Gateway (henceforth gateway) is a service that recieves care delivery reports from the municipalities and asynchronously forwards them other data sources such as FLIS and SEI2. Care delivery reports follows the FHIR format specified in the KL-Gateway FHIR Implementation Guide (IG)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 32 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/EncounterClassCodes> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/EncounterClassCodes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "KontaktKlasseKoder" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Codes to describe the mode of delivery of an encounter" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 33 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Encounter/LeveringAfDialyse> ;
+         fhir:Reference.reference [ fhir:value "Encounter/LeveringAfDialyse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "LeveringAfDialyse" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "General encounter used to document delivery of an intervention" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter>
+       ]
+     ], [
+       fhir:index 34 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/LocallyDefinedInterventions" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "LocallyDefinedInterventions" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Coding system to indicate a code defined locally in the managing organization" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 35 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Encounter/NaesteOpfoelgning> ;
+         fhir:Reference.reference [ fhir:value "Encounter/NaesteOpfoelgning" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NaesteOpfoelgning" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "General encounter used to document the next date for a follow-up" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter>
+       ]
+     ], [
+       fhir:index 36 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/FollowUpCodesFSIII> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/FollowUpCodesFSIII" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "OpfølgningKoderFSIII" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Follow-up codes used in FSIII" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 37 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CarePlan" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/CarePlan/PersonligHygiejne> ;
+         fhir:Reference.reference [ fhir:value "CarePlan/PersonligHygiejne" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PersonligHygiejne" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Planned intervention doing personal hygiene according to FSIII on the test person" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention>
+       ]
+     ], [
+       fhir:index 38 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Condition/PersonligPlejeLetteBegraensninger> ;
+         fhir:Reference.reference [ fhir:value "Condition/PersonligPlejeLetteBegraensninger" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PersonligPlejeLetteBegraensninger" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Assessed ability for the test person to wash himself" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition>
+       ]
+     ], [
+       fhir:index 39 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Condition/ProblemerMedDagligeAktiviteter> ;
+         fhir:Reference.reference [ fhir:value "Condition/ProblemerMedDagligeAktiviteter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ProblemerMedDagligeAktiviteter" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Assessed ability for the test person to perform personal care" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition>
+       ]
+     ], [
+       fhir:index 40 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Procedure/Saarbehandling> ;
+         fhir:Reference.reference [ fhir:value "Procedure/Saarbehandling" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Saarbehandling" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Completed intervention doing wound treatment according to FSIII on the test person" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention>
+       ]
+     ], [
+       fhir:index 41 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/NursingInterventionsFSIII> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/NursingInterventionsFSIII" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "SygeplejeIndsatserFSIII" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Nursing interventions as described by FSIII" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 42 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/TestIncrementalDelivery> ;
+         fhir:Reference.reference [ fhir:value "Bundle/TestIncrementalDelivery" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TestIncrementalDelivery" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of an incremental delivery with one delivery report" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-incremental-delivery" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-incremental-delivery>
+       ]
+     ], [
+       fhir:index 43 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Patient/TestPerson> ;
+         fhir:Reference.reference [ fhir:value "Patient/TestPerson" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TestPerson" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Test person used in the examples of the implementation guide." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen>
+       ]
+     ], [
+       fhir:index 44 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Patient/TestPersonError> ;
+         fhir:Reference.reference [ fhir:value "Patient/TestPersonError" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TestPersonError" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Test person used in the examples of the implementation guide." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen>
+       ]
+     ], [
+       fhir:index 45 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Bundle/TestPersonReport> ;
+         fhir:Reference.reference [ fhir:value "Bundle/TestPersonReport" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TestPersonReport" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a delivery report for the test person" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+       ]
+     ], [
+       fhir:index 46 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CarePlan" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/CarePlan/TidsafgraensetPlads> ;
+         fhir:Reference.reference [ fhir:value "CarePlan/TidsafgraensetPlads" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TidsafgraensetPlads" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Planned intervention for a time-limited temporary stay (Tidsafgrænset plads under Ældrelovsindsats) according to FSIII on the test person" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention>
+       ]
+     ], [
+       fhir:index 47 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/ConditionCodesHomeCare> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/ConditionCodesHomeCare" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TilstandeKoderHjemmepleje" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Danish municipality home care condition codes (funktionsevnetilstande)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 48 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/ConditionCodesNursing" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TilstandeKoderSygepleje" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Danish municipality nursing condition codes" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 49 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.kl.dk/gateway/Observation/VaskeSigFortsaettes> ;
+         fhir:Reference.reference [ fhir:value "Observation/VaskeSigFortsaettes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "VaskeSigFortsaettes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Follow-up observation documenting that focus on ability to wash himself should be continued for the test person" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation" ;
+         fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation>
+       ]
+     ] ;
+     fhir:ImplementationGuide.definition.page [
+       fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "toc.html" ] ;
+       fhir:ImplementationGuide.definition.page.title [ fhir:value "Table of Contents" ] ;
+       fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ] ;
+       fhir:ImplementationGuide.definition.page.page [
+         fhir:index 0 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Home" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "downloads.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Downloads" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "HomecareNew.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Homecare New" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "NursingNew.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Nursing New" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ]
+     ] ;
+     fhir:ImplementationGuide.definition.parameter [
+       fhir:index 0 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/capabilities" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/examples" ]
+     ], [
+       fhir:index 2 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/extensions" ]
+     ], [
+       fhir:index 3 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/models" ]
+     ], [
+       fhir:index 4 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/operations" ]
+     ], [
+       fhir:index 5 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/profiles" ]
+     ], [
+       fhir:index 6 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/resources" ]
+     ], [
+       fhir:index 7 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/vocabulary" ]
+     ], [
+       fhir:index 8 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/maps" ]
+     ], [
+       fhir:index 9 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/testing" ]
+     ], [
+       fhir:index 10 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/history" ]
+     ], [
+       fhir:index 11 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "fsh-generated/resources" ]
+     ], [
+       fhir:index 12 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/assets" ]
+     ], [
+       fhir:index 13 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/images" ]
+     ], [
+       fhir:index 14 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-tx-cache" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input-cache/txcache" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

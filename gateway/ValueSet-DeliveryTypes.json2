@@ -3,15 +3,15 @@
   "id" : "DeliveryTypes",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet DeliveryTypes</b></p><a name=\"DeliveryTypes\"> </a><a name=\"hcDeliveryTypes\"> </a><a name=\"DeliveryTypes-en-US\"> </a><ul><li>Include codes from<a href=\"http://fhir.kl.dk/term/2.2.0/CodeSystem-CareSocialCodes.html\"><code>http://fhir.kl.dk/term/CodeSystem/CareSocialCodes</code></a> where concept  descends from <a href=\"http://fhir.kl.dk/term/2.2.0/CodeSystem-CareSocialCodes.html#CareSocialCodes-3f79cee2-b148-4f2c-9cbd-387820e74685\">3f79cee2-b148-4f2c-9cbd-387820e74685</a></li></ul></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet DeliveryTypes</b></p><a name=\"DeliveryTypes\"> </a><a name=\"hcDeliveryTypes\"> </a><ul><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-CareSocialCodes.html\"><code>http://fhir.kl.dk/term/CodeSystem/CareSocialCodes</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version &#x1F4E6;3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-CareSocialCodes.html#CareSocialCodes-3f79cee2-b148-4f2c-9cbd-387820e74685\">3f79cee2-b148-4f2c-9cbd-387820e74685</a></li></ul></div>"
   },
   "url" : "http://fhir.kl.dk/gateway/ValueSet/DeliveryTypes",
-  "version" : "1.2.0",
+  "version" : "2.0.0",
   "name" : "DeliveryTypes",
   "title" : "DeliveryTypes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-10-31T19:21:51+01:00",
+  "date" : "2026-12-22T17:38:03+01:00",
   "publisher" : "KL",
   "contact" : [{
     "name" : "KL",

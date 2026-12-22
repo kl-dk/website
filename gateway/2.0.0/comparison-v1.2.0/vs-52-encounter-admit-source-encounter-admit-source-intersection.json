@@ -1,0 +1,9 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-144",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-144",
+  "name" : "IntersectionAdmitSourceAndAdmitSource",
+  "title" : "Intersection of Admit source And Admit source",
+  "status" : "draft",
+  "date" : "2026-12-22T17:34:24+01:00"
+}

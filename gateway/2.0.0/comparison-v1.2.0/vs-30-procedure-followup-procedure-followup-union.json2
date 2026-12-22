@@ -1,0 +1,43 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-86",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-86",
+  "name" : "UnionProcedureFollowUpCodes(SNOMEDCT)AndProcedureFollowUpCodes(SNOMEDCT)",
+  "title" : "Union of Procedure Follow up Codes (SNOMED CT) And Procedure Follow up Codes (SNOMED CT)",
+  "status" : "draft",
+  "date" : "2026-12-22T17:34:24+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "18949003"
+      },
+      {
+        "code" : "30549001"
+      },
+      {
+        "code" : "241031001"
+      },
+      {
+        "code" : "35963001"
+      },
+      {
+        "code" : "225164002"
+      },
+      {
+        "code" : "447346005"
+      },
+      {
+        "code" : "229506003"
+      },
+      {
+        "code" : "274441001"
+      },
+      {
+        "code" : "394725008"
+      },
+      {
+        "code" : "359825008"
+      }]
+    }]
+  }
+}

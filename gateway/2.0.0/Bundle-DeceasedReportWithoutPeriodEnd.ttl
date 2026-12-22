@@ -1,0 +1,101 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/Bundle/DeceasedReportWithoutPeriodEnd> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "DeceasedReportWithoutPeriodEnd"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+     ]
+  ] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.timestamp [ fhir:value "2020-08-14T00:00:00Z"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/Patient/DeceasedCitizenWithoutPeriodEnd" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/Patient/DeceasedCitizenWithoutPeriodEnd>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/CarePlan/PlannedInterventionWithoutPeriodEnd" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/CarePlan/PlannedInterventionWithoutPeriodEnd>
+  ] .
+
+<https://test.fhir.dk/Patient/DeceasedCitizenWithoutPeriodEnd> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "DeceasedCitizenWithoutPeriodEnd"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_DeceasedCitizenWithoutPeriodEnd\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient DeceasedCitizenWithoutPeriodEnd</b></p><a name=\"DeceasedCitizenWithoutPeriodEnd\"> </a><a name=\"hcDeceasedCitizenWithoutPeriodEnd\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-citizen.html\">CareCitizen</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0104909995 (use: official))</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Known status of Patient\">Deceased:</td><td colspan=\"3\">true</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Patient Links\">Links:</td><td colspan=\"3\"><ul><li>Managing Organization: Identifier: <code>urn:oid:1.2.208.176.1.1</code>/123456789012345 (use: official)</li></ul></td></tr></table></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.2" ] ;
+     fhir:Identifier.value [ fhir:value "0104909995" ]
+  ] ;
+  fhir:Patient.deceasedBoolean [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Patient.managingOrganization [
+     fhir:Reference.identifier [
+       fhir:Identifier.use [ fhir:value "official" ] ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.1" ] ;
+       fhir:Identifier.value [ fhir:value "123456789012345" ]
+     ]
+  ] .
+
+<https://test.fhir.dk/CarePlan/PlannedInterventionWithoutPeriodEnd> a fhir:CarePlan ;
+  fhir:Resource.id [ fhir:value "PlannedInterventionWithoutPeriodEnd"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"CarePlan_PlannedInterventionWithoutPeriodEnd\"> </a><p class=\"res-header-id\"><b>Generated Narrative: CarePlan PlannedInterventionWithoutPeriodEnd</b></p><a name=\"PlannedInterventionWithoutPeriodEnd\"> </a><a name=\"hcPlannedInterventionWithoutPeriodEnd\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-planned-intervention.html\">CarePlannedIntervention</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Plan</p><p><b>subject</b>: <a href=\"Bundle-DeceasedReportWithoutPeriodEnd.html#Patient_DeceasedCitizenWithoutPeriodEnd\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0104909995 (use: official))</a></p><p><b>period</b>: 2020-08-14 --&gt; (ongoing)</p><blockquote><p><b>activity</b></p><h3>Details</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Code</b></td><td><b>Status</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:{urn:oid:1.2.208.176.2.21 17312894-b23f-43d9-9723-b725ac25d872}\">Personlig hygiejne</span></td><td>In Progress</td></tr></table></blockquote></div>"
+  ] ;
+  fhir:CarePlan.status [ fhir:value "active"] ;
+  fhir:CarePlan.intent [ fhir:value "plan"] ;
+  fhir:CarePlan.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/DeceasedCitizenWithoutPeriodEnd> ;
+     fhir:Reference.reference [ fhir:value "Patient/DeceasedCitizenWithoutPeriodEnd" ]
+  ] ;
+  fhir:CarePlan.period [
+     fhir:Period.start [ fhir:value "2020-08-14"^^xsd:date ]
+  ] ;
+  fhir:CarePlan.activity [
+     fhir:index 0 ;
+     fhir:CarePlan.activity.detail [
+       fhir:CarePlan.activity.detail.code [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+           fhir:Coding.code [ fhir:value "17312894-b23f-43d9-9723-b725ac25d872" ] ;
+           fhir:Coding.display [ fhir:value "Personlig hygiejne" ]
+         ]
+       ] ;
+       fhir:CarePlan.activity.detail.status [ fhir:value "in-progress" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/Bundle/DeceasedReportWithoutPeriodEnd.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

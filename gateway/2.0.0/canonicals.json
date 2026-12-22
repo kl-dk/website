@@ -1,0 +1,182 @@
+[{
+  "id" : "klgateway",
+  "type" : "CapabilityStatement",
+  "url" : "http://fhir.kl.dk/gateway/CapabilityStatement/klgateway",
+  "version" : "2.0.0",
+  "name" : "RestServer"
+},
+{
+  "id" : "LocallyDefinedInterventions",
+  "type" : "CodeSystem",
+  "url" : "http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions",
+  "version" : "2.0.0",
+  "name" : "LocallyDefinedInterventions"
+},
+{
+  "id" : "kl.dk.fhir.gateway",
+  "type" : "ImplementationGuide",
+  "url" : "http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway",
+  "version" : "2.0.0",
+  "name" : "KLGateway"
+},
+{
+  "id" : "BasedOnInterventionExtension",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/BasedOnInterventionExtension",
+  "version" : "2.0.0",
+  "name" : "BasedOnInterventionExtension"
+},
+{
+  "id" : "DeliveryType",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/DeliveryType",
+  "version" : "2.0.0",
+  "name" : "DeliveryType"
+},
+{
+  "id" : "klgateway-care-citizen",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareCitizen"
+},
+{
+  "id" : "klgateway-care-completed-intervention",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareCompletedIntervention"
+},
+{
+  "id" : "klgateway-care-condition",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareCondition"
+},
+{
+  "id" : "klgateway-care-delivery-report",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareDeliveryReport"
+},
+{
+  "id" : "klgateway-care-follow-up-observation",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareFollowUpObservation"
+},
+{
+  "id" : "klgateway-care-general-encounter",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareGeneralEncounter"
+},
+{
+  "id" : "klgateway-care-goal",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-goal",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareGoal"
+},
+{
+  "id" : "klgateway-care-incremental-delivery",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-incremental-delivery",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareIncrementalDelivery"
+},
+{
+  "id" : "klgateway-care-planned-intervention",
+  "type" : "StructureDefinition",
+  "url" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCarePlannedIntervention"
+},
+{
+  "id" : "ConditionCodesHomeCare",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/ConditionCodesHomeCare",
+  "version" : "2.0.0",
+  "name" : "ConditionCodesHomeCare"
+},
+{
+  "id" : "ConditionCodesNursing",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing",
+  "version" : "2.0.0",
+  "name" : "ConditionCodesNursing"
+},
+{
+  "id" : "DeliveryTypes",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/DeliveryTypes",
+  "version" : "2.0.0",
+  "name" : "DeliveryTypes"
+},
+{
+  "id" : "EncounterClassCodes",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/EncounterClassCodes",
+  "version" : "2.0.0",
+  "name" : "EncounterClassCodes"
+},
+{
+  "id" : "FSIIICareConditions",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/FSIIICareConditions",
+  "version" : "2.0.0",
+  "name" : "FSIIICareConditions"
+},
+{
+  "id" : "FSIIICareGoalTypes",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/FSIIICareGoalTypes",
+  "version" : "2.0.0",
+  "name" : "FSIIICareGoalTypes"
+},
+{
+  "id" : "FSIIICareInterventions",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/FSIIICareInterventions",
+  "version" : "2.0.0",
+  "name" : "FSIIICareInterventions"
+},
+{
+  "id" : "FollowUpCodesFSIII",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/FollowUpCodesFSIII",
+  "version" : "2.0.0",
+  "name" : "FollowUpCodesFSIII"
+},
+{
+  "id" : "HomeCareInterventionsFSIII",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/HomeCareInterventionsFSIII",
+  "version" : "2.0.0",
+  "name" : "HomeCareInterventionsFSIII"
+},
+{
+  "id" : "KLGatewayCareEncounterTypes",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/KLGatewayCareEncounterTypes",
+  "version" : "2.0.0",
+  "name" : "KLGatewayCareEncounterTypes"
+},
+{
+  "id" : "NursingInterventionsFSIII",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/NursingInterventionsFSIII",
+  "version" : "2.0.0",
+  "name" : "NursingInterventionsFSIII"
+},
+{
+  "id" : "SeveritiesFSIII",
+  "type" : "ValueSet",
+  "url" : "http://fhir.kl.dk/gateway/ValueSet/SeveritiesFSIII",
+  "version" : "2.0.0",
+  "name" : "SeveritiesFSIII"
+}]

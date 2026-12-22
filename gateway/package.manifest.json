@@ -1,6 +1,6 @@
 {
-  "version" : "1.2.0",
+  "version" : "2.0.0",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20241031192059",
+  "date" : "20261222173803",
   "name" : "kl.dk.fhir.gateway"
 }

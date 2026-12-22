@@ -28,7 +28,7 @@
               <identifier>
                 <use value="official"/>
                 <system value="urn:oid:1.2.208.176.1.2"/>
-                <value value="0101010101"/>
+                <value value="2509479989"/>
               </identifier>
               <deceasedBoolean value="false"/>
               <managingOrganization>
@@ -42,18 +42,13 @@
           </resource>
         </entry>
         <entry>
-          <fullUrl value="https://test.fhir.dk/Condition/VaskeSigLetteBegraensninger"/>
+          <fullUrl value="https://test.fhir.dk/Condition/PersonligPlejeLetteBegraensninger"/>
           <resource>
             <Condition>
-              <id value="VaskeSigLetteBegraensninger"/>
+              <id value="PersonligPlejeLetteBegraensninger"/>
               <meta>
                 <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"/>
               </meta>
-              <extension url="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-encounter-extension">
-                <valueReference>
-                  <reference value="Encounter/NaesteOpfoelgningsdato"/>
-                </valueReference>
-              </extension>
               <clinicalStatus>
                 <coding>
                   <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
@@ -75,13 +70,15 @@
               <severity>
                 <coding>
                   <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="B2"/>
+                  <code value="fcc16cb1-41f0-4832-b834-110fba0aaabe"/>
+                  <display value="1"/>
                 </coding>
               </severity>
               <code>
                 <coding>
                   <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="J1.1"/>
+                  <code value="feb38b55-c2d7-4d57-99c2-93622eaa0025"/>
+                  <display value="Personlig pleje"/>
                 </coding>
               </code>
               <subject>
@@ -126,91 +123,24 @@
                 <detailCodeableConcept>
                   <coding>
                     <system value="urn:oid:1.2.208.176.2.21"/>
-                    <code value="B2"/>
+                    <code value="fcc16cb1-41f0-4832-b834-110fba0aaabe"/>
                   </coding>
                 </detailCodeableConcept>
               </target>
               <addresses>
-                <reference value="Condition/VaskeSigLetteBegraensninger"/>
+                <reference value="Condition/PersonligPlejeLetteBegraensninger"/>
               </addresses>
             </Goal>
           </resource>
         </entry>
         <entry>
-          <fullUrl value="https://test.fhir.dk/Observation/OpleverIkkeBegraensningerMedVaskeSig"/>
-          <resource>
-            <Observation>
-              <id value="OpleverIkkeBegraensningerMedVaskeSig"/>
-              <meta>
-                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizens-own-observation"/>
-              </meta>
-              <status value="final"/>
-              <code>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="D"/>
-                </coding>
-              </code>
-              <subject>
-                <reference value="Patient/TestPerson"/>
-              </subject>
-              <focus>
-                <reference value="Condition/VaskeSigLetteBegraensninger"/>
-              </focus>
-              <effectiveDateTime value="2020-08-14"/>
-              <valueCodeableConcept>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="D1"/>
-                </coding>
-              </valueCodeableConcept>
-            </Observation>
-          </resource>
-        </entry>
-        <entry>
-          <fullUrl value="https://test.fhir.dk/Observation/UdfoererSelvVaskeSig"/>
-          <resource>
-            <Observation>
-              <id value="UdfoererSelvVaskeSig"/>
-              <meta>
-                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizens-own-observation"/>
-              </meta>
-              <status value="final"/>
-              <code>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="C"/>
-                </coding>
-              </code>
-              <subject>
-                <reference value="Patient/TestPerson"/>
-              </subject>
-              <focus>
-                <reference value="Condition/VaskeSigLetteBegraensninger"/>
-              </focus>
-              <effectiveDateTime value="2020-08-14"/>
-              <valueCodeableConcept>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="C1"/>
-                </coding>
-              </valueCodeableConcept>
-            </Observation>
-          </resource>
-        </entry>
-        <entry>
-          <fullUrl value="https://test.fhir.dk/Condition/ProblemerMedPersonligPleje"/>
+          <fullUrl value="https://test.fhir.dk/Condition/ProblemerMedDagligeAktiviteter"/>
           <resource>
             <Condition>
-              <id value="ProblemerMedPersonligPleje"/>
+              <id value="ProblemerMedDagligeAktiviteter"/>
               <meta>
                 <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"/>
               </meta>
-              <extension url="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-encounter-extension">
-                <valueReference>
-                  <reference value="Encounter/NaesteOpfoelgningsdato"/>
-                </valueReference>
-              </extension>
               <clinicalStatus>
                 <coding>
                   <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
@@ -226,7 +156,8 @@
               <code>
                 <coding>
                   <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="I1.1"/>
+                  <code value="651a82a3-ff4b-44c1-89dd-574363b33e02"/>
+                  <display value="Problemer med daglige aktiviteter"/>
                 </coding>
               </code>
               <subject>
@@ -257,7 +188,8 @@
                   <code>
                     <coding>
                       <system value="urn:oid:1.2.208.176.2.21"/>
-                      <code value="H1.1"/>
+                      <code value="17312894-b23f-43d9-9723-b725ac25d872"/>
+                      <display value="Personlig hygiejne"/>
                     </coding>
                     <coding>
                       <system value="http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions"/>
@@ -292,7 +224,8 @@
                   <code>
                     <coding>
                       <system value="urn:oid:1.2.208.176.2.21"/>
-                      <code value="G1.10"/>
+                      <code value="363f2ea2-6781-497b-969d-71221c676883"/>
+                      <display value="Dialyse"/>
                     </coding>
                   </code>
                   <status value="in-progress"/>
@@ -313,7 +246,7 @@
               <code>
                 <coding>
                   <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="G1.39"/>
+                  <code value="76878386-b3d2-4320-828a-a700e8a66234"/>
                 </coding>
               </code>
               <subject>
@@ -324,34 +257,12 @@
           </resource>
         </entry>
         <entry>
-          <fullUrl value="https://test.fhir.dk/Observation/EgensomsorgBegraensninger"/>
-          <resource>
-            <Observation>
-              <id value="EgensomsorgBegraensninger"/>
-              <meta>
-                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-matter-of-interest-observation"/>
-              </meta>
-              <status value="final"/>
-              <code>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="J1"/>
-                </coding>
-              </code>
-              <subject>
-                <reference value="Patient/TestPerson"/>
-              </subject>
-              <effectiveDateTime value="2020-08-14"/>
-            </Observation>
-          </resource>
-        </entry>
-        <entry>
-          <fullUrl value="https://test.fhir.dk/Encounter/NaesteOpfoelgningsdato"/>
+          <fullUrl value="https://test.fhir.dk/Encounter/NaesteOpfoelgning"/>
           <resource>
             <Encounter>
-              <id value="NaesteOpfoelgningsdato"/>
+              <id value="NaesteOpfoelgning"/>
               <meta>
-                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-encounter"/>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter"/>
               </meta>
               <status value="planned"/>
               <class>
@@ -362,6 +273,7 @@
                 <coding>
                   <system value="http://fhir.kl.dk/term/CodeSystem/CareSocialCodes"/>
                   <code value="9f03dfbb-7a97-45a5-94db-d4c3501714a9"/>
+                  <display value="opfølgning"/>
                 </coding>
               </type>
               <subject>
@@ -370,6 +282,9 @@
               <period>
                 <start value="2020-08-14"/>
               </period>
+              <reasonReference>
+                <reference value="Condition/PersonligPlejeLetteBegraensninger"/>
+              </reasonReference>
             </Encounter>
           </resource>
         </entry>
@@ -392,106 +307,13 @@
                 <reference value="Patient/TestPerson"/>
               </subject>
               <focus>
-                <reference value="Condition/VaskeSigLetteBegraensninger"/>
+                <reference value="Condition/PersonligPlejeLetteBegraensninger"/>
               </focus>
               <effectiveDateTime value="2020-08-14"/>
               <valueCodeableConcept>
                 <coding>
                   <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="E1"/>
-                </coding>
-              </valueCodeableConcept>
-            </Observation>
-          </resource>
-        </entry>
-        <entry>
-          <fullUrl value="https://test.fhir.dk/Observation/PersonligPlejeFortsaettes"/>
-          <resource>
-            <Observation>
-              <id value="PersonligPlejeFortsaettes"/>
-              <meta>
-                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"/>
-              </meta>
-              <status value="final"/>
-              <code>
-                <coding>
-                  <system value="http://snomed.info/sct"/>
-                  <code value="712744002"/>
-                </coding>
-              </code>
-              <subject>
-                <reference value="Patient/TestPerson"/>
-              </subject>
-              <focus>
-                <reference value="Condition/ProblemerMedPersonligPleje"/>
-              </focus>
-              <effectiveDateTime value="2020-08-14"/>
-              <valueCodeableConcept>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="E1"/>
-                </coding>
-              </valueCodeableConcept>
-            </Observation>
-          </resource>
-        </entry>
-        <entry>
-          <fullUrl value="https://test.fhir.dk/Observation/PersonligHygiejneFortsaettes"/>
-          <resource>
-            <Observation>
-              <id value="PersonligHygiejneFortsaettes"/>
-              <meta>
-                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"/>
-              </meta>
-              <status value="final"/>
-              <code>
-                <coding>
-                  <system value="http://snomed.info/sct"/>
-                  <code value="712744002"/>
-                </coding>
-              </code>
-              <subject>
-                <reference value="Patient/TestPerson"/>
-              </subject>
-              <focus>
-                <reference value="CarePlan/PersonligHygiejne"/>
-              </focus>
-              <effectiveDateTime value="2020-08-14"/>
-              <valueCodeableConcept>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="E1"/>
-                </coding>
-              </valueCodeableConcept>
-            </Observation>
-          </resource>
-        </entry>
-        <entry>
-          <fullUrl value="https://test.fhir.dk/Observation/DialyseFortsaettes"/>
-          <resource>
-            <Observation>
-              <id value="DialyseFortsaettes"/>
-              <meta>
-                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"/>
-              </meta>
-              <status value="final"/>
-              <code>
-                <coding>
-                  <system value="http://snomed.info/sct"/>
-                  <code value="712744002"/>
-                </coding>
-              </code>
-              <subject>
-                <reference value="Patient/TestPerson"/>
-              </subject>
-              <focus>
-                <reference value="CarePlan/Dialyse"/>
-              </focus>
-              <effectiveDateTime value="2020-08-14"/>
-              <valueCodeableConcept>
-                <coding>
-                  <system value="urn:oid:1.2.208.176.2.21"/>
-                  <code value="E1"/>
+                  <code value="9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213"/>
                 </coding>
               </valueCodeableConcept>
             </Observation>

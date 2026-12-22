@@ -16,15 +16,15 @@
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/gateway/CodeSystem-"+id+".xml");
   else if (id == "LocallyDefinedInterventions")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/CodeSystem-LocallyDefinedInterventions.html");
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/CodeSystem-LocallyDefinedInterventions.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/gateway/CodeSystem.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from 2.0-milestone\output\crcodesystem.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \gateway\crcodesystem.asp) .
 </body>
 </html>

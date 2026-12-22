@@ -1,0 +1,83 @@
+# kl.dk.fhir.gateway#2.0.0: null(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Downloads](en/downloads.md)
+* [Homecare New](en/HomecareNew.md)
+* [Nursing New](en/NursingNew.md)
+
+## Resources
+
+### CodeSystems
+
+* [LocallyDefinedInterventions](en/CodeSystem-LocallyDefinedInterventions.md)
+
+### ValueSets
+
+* [TilstandeKoderHjemmepleje](en/ValueSet-ConditionCodesHomeCare.md)
+* [TilstandeKoderSygepleje](en/ValueSet-ConditionCodesNursing.md)
+* [DeliveryTypes](en/ValueSet-DeliveryTypes.md)
+* [KontaktKlasseKoder](en/ValueSet-EncounterClassCodes.md)
+* [FSIIICareConditions](en/ValueSet-FSIIICareConditions.md)
+* [FSIIICareGoalTypes](en/ValueSet-FSIIICareGoalTypes.md)
+* [FSIIICareInterventions](en/ValueSet-FSIIICareInterventions.md)
+* [OpfølgningKoderFSIII](en/ValueSet-FollowUpCodesFSIII.md)
+* [HjemmeplejeIndsatserFSIII](en/ValueSet-HomeCareInterventionsFSIII.md)
+* [GatewayKontaktTyper](en/ValueSet-KLGatewayCareEncounterTypes.md)
+* [SygeplejeIndsatserFSIII](en/ValueSet-NursingInterventionsFSIII.md)
+* [FunktionsevneniveauFSIII](en/ValueSet-SeveritiesFSIII.md)
+
+### Resource Profiles
+
+* [CareCitizen](en/StructureDefinition-klgateway-care-citizen.md)
+* [CareCompletedIntervention](en/StructureDefinition-klgateway-care-completed-intervention.md)
+* [CareCondition](en/StructureDefinition-klgateway-care-condition.md)
+* [CareDeliveryReport](en/StructureDefinition-klgateway-care-delivery-report.md)
+* [CareFollowUpObservation](en/StructureDefinition-klgateway-care-follow-up-observation.md)
+* [CareGeneralEncounter](en/StructureDefinition-klgateway-care-general-encounter.md)
+* [CareGoal](en/StructureDefinition-klgateway-care-goal.md)
+* [CareIncrementalDelivery](en/StructureDefinition-klgateway-care-incremental-delivery.md)
+* [CarePlannedIntervention](en/StructureDefinition-klgateway-care-planned-intervention.md)
+
+### Extensions
+
+* [basedOnInterventionExtension](en/StructureDefinition-BasedOnInterventionExtension.md)
+* [DeliveryType](en/StructureDefinition-DeliveryType.md)
+
+### CapabilityStatements
+
+* [RestServer](en/CapabilityStatement-klgateway.md)
+
+### ImplementationGuides
+
+* [KLGateway](en/ImplementationGuide-kl.dk.fhir.gateway.md)
+
+### Examples
+
+* [3c4919f9-aec9-485f-808a-3f9ff6c95786 (Bundle)](en/Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.md)
+* [4768772b-67f3-4468-9a2f-ee9a0254a323 (Bundle)](en/Bundle-4768772b-67f3-4468-9a2f-ee9a0254a323.md)
+* [5c20b1b0-ec06-4d25-89e2-13521ebcf642 (Bundle)](en/Bundle-5c20b1b0-ec06-4d25-89e2-13521ebcf642.md)
+* [616ce3ef-b7e8-46e1-aefc-ff5bde81b153 (Bundle)](en/Bundle-616ce3ef-b7e8-46e1-aefc-ff5bde81b153.md)
+* [832c69db-98b5-4aee-ab00-c24967e89d25 (Bundle)](en/Bundle-832c69db-98b5-4aee-ab00-c24967e89d25.md)
+* [89071c96-e053-40d5-8873-105b7bad40f9 (Bundle)](en/Bundle-89071c96-e053-40d5-8873-105b7bad40f9.md)
+* [8ec154f2-1429-4a41-aca7-f900e1d3bee2 (Bundle)](en/Bundle-8ec154f2-1429-4a41-aca7-f900e1d3bee2.md)
+* [DeceasedReportWithPeriodEnd (Bundle)](en/Bundle-DeceasedReportWithPeriodEnd.md)
+* [DeceasedReportWithoutPeriodEnd (Bundle)](en/Bundle-DeceasedReportWithoutPeriodEnd.md)
+* [TestIncrementalDelivery (Bundle)](en/Bundle-TestIncrementalDelivery.md)
+* [TestPersonReport (Bundle)](en/Bundle-TestPersonReport.md)
+* [bad12c80-85ff-4b36-8396-414a1b58cd0d (Bundle)](en/Bundle-bad12c80-85ff-4b36-8396-414a1b58cd0d.md)
+* [d85460fb-b39e-4cf7-9750-12be44417dfd (Bundle)](en/Bundle-d85460fb-b39e-4cf7-9750-12be44417dfd.md)
+* [Dialyse (CarePlan)](en/CarePlan-Dialyse.md)
+* [PersonligHygiejne (CarePlan)](en/CarePlan-PersonligHygiejne.md)
+* [TidsafgraensetPlads (CarePlan)](en/CarePlan-TidsafgraensetPlads.md)
+* [PersonligPlejeLetteBegraensninger (Condition)](en/Condition-PersonligPlejeLetteBegraensninger.md)
+* [ProblemerMedDagligeAktiviteter (Condition)](en/Condition-ProblemerMedDagligeAktiviteter.md)
+* [LeveringAfDialyse (Encounter)](en/Encounter-LeveringAfDialyse.md)
+* [NaesteOpfoelgning (Encounter)](en/Encounter-NaesteOpfoelgning.md)
+* [ForventetIngenBegraensninger (Goal)](en/Goal-ForventetIngenBegraensninger.md)
+* [VaskeSigFortsaettes (Observation)](en/Observation-VaskeSigFortsaettes.md)
+* [TestPerson (Patient)](en/Patient-TestPerson.md)
+* [TestPersonError (Patient)](en/Patient-TestPersonError.md)
+* [Saarbehandling (Procedure)](en/Procedure-Saarbehandling.md)

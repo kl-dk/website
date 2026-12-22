@@ -1,8 +1,13 @@
-URL,Version,Status,OIDs,Name,Title,Descriptino,Uses,Used,Sources
-http://fhir.kl.dk/gateway/ValueSet/DeliveryTypes,1.2.0,active,,DeliveryTypes,DeliveryTypes,"The delivery context types",,"kl.dk.fhir.term"
-http://fhir.kl.dk/gateway/ValueSet/EncounterClassCodes,1.2.0,active,,EncounterClassCodes,KontaktKlasseKoder,"Codes to describe the mode of delivery of an encounter",,"kl.dk.fhir.term"
-http://fhir.kl.dk/gateway/ValueSet/FSIIICareConditions,1.2.0,active,,FSIIICareConditions,FSIIICareConditions,"Conditions defined by FSIII for nursing and home care",,
-http://fhir.kl.dk/gateway/ValueSet/FSIIICareGoalTypes,1.2.0,active,,FSIIICareGoalTypes,FSIIICareGoalTypes,"Goal Types defined by FSIII for nursing and home care",,"kl.dk.fhir.term"
-http://fhir.kl.dk/gateway/ValueSet/FSIIICareInterventions,1.2.0,active,,FSIIICareInterventions,FSIIICareInterventions,"Interventions defined by FSIII for nursing and home care",,
-http://fhir.kl.dk/gateway/ValueSet/FSIIICareMatterOfInterests,1.2.0,active,,FSIIICareMatterOfInterests,FSIIICareMatterOfInterests,"Matters of Interests (areas) defined by FSIII for nursing and home care",,
-http://fhir.kl.dk/gateway/ValueSet/KLGatewayCareMatterOfInterestValues,1.2.0,active,,KLGatewayCareMatterOfInterestValues,KLGatewayCareMatterOfInterestValues,"Values of Matters of Interests (areas)",,"kl.dk.fhir.term"
+URL,Version,Status,OIDs,Name,Title,Description,Uses,Used,Sources
+http://fhir.kl.dk/gateway/ValueSet/ConditionCodesHomeCare,2.0.0,active,,ConditionCodesHomeCare,TilstandeKoderHjemmepleje,"Danish municipality home care condition codes (funktionsevnetilstande)",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing,2.0.0,active,,ConditionCodesNursing,TilstandeKoderSygepleje,"Danish municipality nursing condition codes",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/DeliveryTypes,2.0.0,active,,DeliveryTypes,DeliveryTypes,"The delivery context types",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/EncounterClassCodes,2.0.0,active,,EncounterClassCodes,KontaktKlasseKoder,"Codes to describe the mode of delivery of an encounter",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/FSIIICareConditions,2.0.0,active,,FSIIICareConditions,FSIIICareConditions,"Conditions defined by FSIII for nursing and home care",,
+http://fhir.kl.dk/gateway/ValueSet/FSIIICareGoalTypes,2.0.0,active,,FSIIICareGoalTypes,FSIIICareGoalTypes,"Goal Types defined by FSIII for nursing and home care",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/FSIIICareInterventions,2.0.0,active,,FSIIICareInterventions,FSIIICareInterventions,"Interventions defined by FSIII for nursing and home care",,
+http://fhir.kl.dk/gateway/ValueSet/FollowUpCodesFSIII,2.0.0,active,,FollowUpCodesFSIII,OpfølgningKoderFSIII,"Follow-up codes used in FSIII",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/HomeCareInterventionsFSIII,2.0.0,active,,HomeCareInterventionsFSIII,HjemmeplejeIndsatserFSIII,"Home Care Interventions as described by FSIII",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/KLGatewayCareEncounterTypes,2.0.0,active,,KLGatewayCareEncounterTypes,GatewayKontaktTyper,"Values for encounter types used in the gateway",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/NursingInterventionsFSIII,2.0.0,active,,NursingInterventionsFSIII,SygeplejeIndsatserFSIII,"Nursing interventions as described by FSIII",,"kl.dk.fhir.term"
+http://fhir.kl.dk/gateway/ValueSet/SeveritiesFSIII,2.0.0,active,,SeveritiesFSIII,FunktionsevneniveauFSIII,"Severities related to conditions in FSIII home care (funktionsniveau)",,"kl.dk.fhir.term"

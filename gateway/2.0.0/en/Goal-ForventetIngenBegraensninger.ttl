@@ -1,0 +1,73 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/Goal/ForventetIngenBegraensninger> a fhir:Goal ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ForventetIngenBegraensninger"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-goal" ;
+       fhir:index -1 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-goal>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Goal ForventetIngenBegraensninger</b></p><a name=\"ForventetIngenBegraensninger\"> </a><a name=\"hcForventetIngenBegraensninger\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-goal.html\">CareGoal</a></p></div><p><b>lifecycleStatus</b>: Planned</p><p><b>category</b>: <span title=\"Codes:{http://fhir.kl.dk/term/CodeSystem/CareSocialCodes ca552020-6ed1-4cdc-b0d4-32697f1f27ad}\">FSIII tilstandsmål</span></p><p><b>description</b>: <span title=\"Codes:{urn:oid:1.2.208.176.2.21 e182c5dc-9f91-474a-92e8-f62be3d498f4}\">Tilstand forsvinder, mindskes eller forbliver uændret</span></p><p><b>subject</b>: <a href=\"Patient-TestPerson.html\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#2509479989 (use: official))</a></p><p><b>start</b>: 2020-08-14</p><h3>Targets</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Measure</b></td><td><b>Detail[x]</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:{http://fhir.kl.dk/term/CodeSystem/CareSocialCodes 66959f77-6e2a-4574-8423-3ff097f8b9fa}\">funktionsevneniveau</span></td><td><span title=\"Codes:{urn:oid:1.2.208.176.2.21 fcc16cb1-41f0-4832-b834-110fba0aaabe}\">1</span></td></tr></table><p><b>addresses</b>: <a href=\"Condition-PersonligPlejeLetteBegraensninger.html\">Condition Personlig pleje</a></p></div>"
+  ] ;
+  fhir:Goal.lifecycleStatus [ fhir:value "planned"] ;
+  fhir:Goal.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://fhir.kl.dk/term/CodeSystem/CareSocialCodes" ] ;
+       fhir:Coding.code [ fhir:value "ca552020-6ed1-4cdc-b0d4-32697f1f27ad" ]
+     ]
+  ] ;
+  fhir:Goal.description [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:Coding.code [ fhir:value "e182c5dc-9f91-474a-92e8-f62be3d498f4" ]
+     ]
+  ] ;
+  fhir:Goal.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/TestPerson> ;
+     fhir:Reference.reference [ fhir:value "Patient/TestPerson" ]
+  ] ;
+  fhir:Goal.startDate [ fhir:value "2020-08-14"^^xsd:date] ;
+  fhir:Goal.target [
+     fhir:index -1 ;
+     fhir:Goal.target.measure [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://fhir.kl.dk/term/CodeSystem/CareSocialCodes" ] ;
+         fhir:Coding.code [ fhir:value "66959f77-6e2a-4574-8423-3ff097f8b9fa" ]
+       ]
+     ] ;
+     fhir:Goal.target.detailCodeableConcept [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+         fhir:Coding.code [ fhir:value "fcc16cb1-41f0-4832-b834-110fba0aaabe" ]
+       ]
+     ]
+  ] ;
+  fhir:Goal.addresses [
+     fhir:index -1 ;
+     fhir:link <http://fhir.kl.dk/gateway/Condition/PersonligPlejeLetteBegraensninger> ;
+     fhir:Reference.reference [ fhir:value "Condition/PersonligPlejeLetteBegraensninger" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/Goal/ForventetIngenBegraensninger.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

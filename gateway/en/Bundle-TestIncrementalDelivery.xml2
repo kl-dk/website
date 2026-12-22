@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="TestIncrementalDelivery"/>
+  <meta>
+    <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-incremental-delivery"/>
+  </meta>
+  <language value="en"/>
+  <type value="collection"/>
+  <timestamp value="2020-08-14T00:00:00Z"/>
+  <entry>
+    <fullUrl value="https://test.fhir.dk/Bundle/TestPersonReport"/>
+    <resource>
+      <Bundle>
+        <id value="TestPersonReport"/>
+        <meta>
+          <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"/>
+        </meta>
+        <language value="en"/>
+        <type value="collection"/>
+        <timestamp value="2020-08-14T00:00:00Z"/>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/Patient/TestPerson"/>
+          <resource>
+            <Patient>
+              <id value="TestPerson"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen"/>
+              </meta>
+              <language value="en"/>
+              <identifier>
+                <use value="official"/>
+                <system value="urn:oid:1.2.208.176.1.2"/>
+                <value value="2509479989"/>
+              </identifier>
+              <deceasedBoolean value="false"/>
+              <managingOrganization>
+                <identifier>
+                  <use value="official"/>
+                  <system value="urn:oid:1.2.208.176.1.1"/>
+                  <value value="123456789012345"/>
+                </identifier>
+              </managingOrganization>
+            </Patient>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/Condition/PersonligPlejeLetteBegraensninger"/>
+          <resource>
+            <Condition>
+              <id value="PersonligPlejeLetteBegraensninger"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"/>
+              </meta>
+              <language value="en"/>
+              <clinicalStatus>
+                <coding>
+                  <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+                  <code value="active"/>
+                </coding>
+              </clinicalStatus>
+              <verificationStatus>
+                <coding>
+                  <system value="http://terminology.hl7.org/CodeSystem/condition-ver-status"/>
+                  <code value="confirmed"/>
+                </coding>
+              </verificationStatus>
+              <category>
+                <coding>
+                  <system value="http://terminology.hl7.org/CodeSystem/condition-category"/>
+                  <code value="problem-list-item"/>
+                </coding>
+              </category>
+              <severity>
+                <coding>
+                  <system value="urn:oid:1.2.208.176.2.21"/>
+                  <code value="fcc16cb1-41f0-4832-b834-110fba0aaabe"/>
+                  <display value="1"/>
+                </coding>
+              </severity>
+              <code>
+                <coding>
+                  <system value="urn:oid:1.2.208.176.2.21"/>
+                  <code value="feb38b55-c2d7-4d57-99c2-93622eaa0025"/>
+                  <display value="Personlig pleje"/>
+                </coding>
+              </code>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <recordedDate value="2020-08-14"/>
+            </Condition>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/Goal/ForventetIngenBegraensninger"/>
+          <resource>
+            <Goal>
+              <id value="ForventetIngenBegraensninger"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-goal"/>
+              </meta>
+              <language value="en"/>
+              <lifecycleStatus value="planned"/>
+              <category>
+                <coding>
+                  <system value="http://fhir.kl.dk/term/CodeSystem/CareSocialCodes"/>
+                  <code value="ca552020-6ed1-4cdc-b0d4-32697f1f27ad"/>
+                </coding>
+              </category>
+              <description>
+                <coding>
+                  <system value="urn:oid:1.2.208.176.2.21"/>
+                  <code value="e182c5dc-9f91-474a-92e8-f62be3d498f4"/>
+                </coding>
+              </description>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <startDate value="2020-08-14"/>
+              <target>
+                <measure>
+                  <coding>
+                    <system value="http://fhir.kl.dk/term/CodeSystem/CareSocialCodes"/>
+                    <code value="66959f77-6e2a-4574-8423-3ff097f8b9fa"/>
+                  </coding>
+                </measure>
+                <detailCodeableConcept>
+                  <coding>
+                    <system value="urn:oid:1.2.208.176.2.21"/>
+                    <code value="fcc16cb1-41f0-4832-b834-110fba0aaabe"/>
+                  </coding>
+                </detailCodeableConcept>
+              </target>
+              <addresses>
+                <reference value="Condition/PersonligPlejeLetteBegraensninger"/>
+              </addresses>
+            </Goal>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/Condition/ProblemerMedDagligeAktiviteter"/>
+          <resource>
+            <Condition>
+              <id value="ProblemerMedDagligeAktiviteter"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"/>
+              </meta>
+              <language value="en"/>
+              <clinicalStatus>
+                <coding>
+                  <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+                  <code value="active"/>
+                </coding>
+              </clinicalStatus>
+              <category>
+                <coding>
+                  <system value="http://terminology.hl7.org/CodeSystem/condition-category"/>
+                  <code value="problem-list-item"/>
+                </coding>
+              </category>
+              <code>
+                <coding>
+                  <system value="urn:oid:1.2.208.176.2.21"/>
+                  <code value="651a82a3-ff4b-44c1-89dd-574363b33e02"/>
+                  <display value="Problemer med daglige aktiviteter"/>
+                </coding>
+              </code>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <recordedDate value="2020-08-14"/>
+            </Condition>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/CarePlan/PersonligHygiejne"/>
+          <resource>
+            <CarePlan>
+              <id value="PersonligHygiejne"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention"/>
+              </meta>
+              <language value="en"/>
+              <status value="active"/>
+              <intent value="plan"/>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <period>
+                <start value="2020-08-14"/>
+              </period>
+              <activity>
+                <detail>
+                  <code>
+                    <coding>
+                      <system value="urn:oid:1.2.208.176.2.21"/>
+                      <code value="17312894-b23f-43d9-9723-b725ac25d872"/>
+                      <display value="Personlig hygiejne"/>
+                    </coding>
+                    <coding>
+                      <system value="http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions"/>
+                      <code value="H1.1.1"/>
+                      <display value="Speciel personlig pleje"/>
+                    </coding>
+                  </code>
+                  <status value="in-progress"/>
+                </detail>
+              </activity>
+            </CarePlan>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/CarePlan/Dialyse"/>
+          <resource>
+            <CarePlan>
+              <id value="Dialyse"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention"/>
+              </meta>
+              <language value="en"/>
+              <status value="active"/>
+              <intent value="plan"/>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <period>
+                <start value="2020-08-14"/>
+              </period>
+              <activity>
+                <detail>
+                  <code>
+                    <coding>
+                      <system value="urn:oid:1.2.208.176.2.21"/>
+                      <code value="363f2ea2-6781-497b-969d-71221c676883"/>
+                      <display value="Dialyse"/>
+                    </coding>
+                  </code>
+                  <status value="in-progress"/>
+                </detail>
+              </activity>
+            </CarePlan>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/Procedure/Saarbehandling"/>
+          <resource>
+            <Procedure>
+              <id value="Saarbehandling"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention"/>
+              </meta>
+              <language value="en"/>
+              <status value="completed"/>
+              <code>
+                <coding>
+                  <system value="urn:oid:1.2.208.176.2.21"/>
+                  <code value="76878386-b3d2-4320-828a-a700e8a66234"/>
+                </coding>
+              </code>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <performedDateTime value="2020-08-14T10:15:00Z"/>
+            </Procedure>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/Encounter/NaesteOpfoelgning"/>
+          <resource>
+            <Encounter>
+              <id value="NaesteOpfoelgning"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter"/>
+              </meta>
+              <language value="en"/>
+              <status value="planned"/>
+              <class>
+                <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+                <code value="HH"/>
+              </class>
+              <type>
+                <coding>
+                  <system value="http://fhir.kl.dk/term/CodeSystem/CareSocialCodes"/>
+                  <code value="9f03dfbb-7a97-45a5-94db-d4c3501714a9"/>
+                  <display value="opfølgning"/>
+                </coding>
+              </type>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <period>
+                <start value="2020-08-14"/>
+              </period>
+              <reasonReference>
+                <reference value="Condition/PersonligPlejeLetteBegraensninger"/>
+              </reasonReference>
+            </Encounter>
+          </resource>
+        </entry>
+        <entry>
+          <fullUrl value="https://test.fhir.dk/Observation/VaskeSigFortsaettes"/>
+          <resource>
+            <Observation>
+              <id value="VaskeSigFortsaettes"/>
+              <meta>
+                <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"/>
+              </meta>
+              <language value="en"/>
+              <status value="final"/>
+              <code>
+                <coding>
+                  <system value="http://snomed.info/sct"/>
+                  <code value="712744002"/>
+                </coding>
+              </code>
+              <subject>
+                <reference value="Patient/TestPerson"/>
+              </subject>
+              <focus>
+                <reference value="Condition/PersonligPlejeLetteBegraensninger"/>
+              </focus>
+              <effectiveDateTime value="2020-08-14"/>
+              <valueCodeableConcept>
+                <coding>
+                  <system value="urn:oid:1.2.208.176.2.21"/>
+                  <code value="9c90b0e5-9c0a-4b72-a18c-76cd6d6c6213"/>
+                </coding>
+              </valueCodeableConcept>
+            </Observation>
+          </resource>
+        </entry>
+      </Bundle>
+    </resource>
+  </entry>
+</Bundle>

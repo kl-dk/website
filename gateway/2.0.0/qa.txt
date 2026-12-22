@@ -1,0 +1,283 @@
+KLGateway : Validation Results
+=========================================
+
+err = 1, warn = 51, info = 14, broken links = 0
+IG Publisher Version: 3.0.11
+Generated Tue Dec 22 17:36:44 CET 2026. FHIR version 4.0.1 for kl.dk.fhir.gateway#2.0.0 (canonical = http://fhir.kl.dk/gateway)
+ Build Errors : 0 / 0 / 0
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786 : 0 / 1 / 6
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-4768772b-67f3-4468-9a2f-ee9a0254a323 : 0 / 1 / 8
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-5c20b1b0-ec06-4d25-89e2-13521ebcf642 : 0 / 1 / 16
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-616ce3ef-b7e8-46e1-aefc-ff5bde81b153 : 0 / 1 / 4
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-832c69db-98b5-4aee-ab00-c24967e89d25 : 0 / 1 / 11
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-89071c96-e053-40d5-8873-105b7bad40f9 : 0 / 2 / 18
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-8ec154f2-1429-4a41-aca7-f900e1d3bee2 : 0 / 2 / 10
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-DeceasedReportWithPeriodEnd : 0 / 2 / 3
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-DeceasedReportWithoutPeriodEnd : 1 / 2 / 3
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-TestIncrementalDelivery : 0 / 12 / 12
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-TestPersonReport : 0 / 3 / 11
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-bad12c80-85ff-4b36-8396-414a1b58cd0d : 0 / 1 / 5
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Bundle-d85460fb-b39e-4cf7-9750-12be44417dfd : 0 / 1 / 8
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\CapabilityStatement-klgateway : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\CarePlan-Dialyse : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\CarePlan-PersonligHygiejne : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\CarePlan-TidsafgraensetPlads : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\CodeSystem-LocallyDefinedInterventions : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Condition-PersonligPlejeLetteBegraensninger : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Condition-ProblemerMedDagligeAktiviteter : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Encounter-LeveringAfDialyse : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Encounter-NaesteOpfoelgning : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Goal-ForventetIngenBegraensninger : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ImplementationGuide-kl.dk.fhir.gateway : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Observation-VaskeSigFortsaettes : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Patient-TestPerson : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Patient-TestPersonError : 0 / 2 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\Procedure-Saarbehandling : 0 / 0 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-BasedOnInterventionExtension : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-DeliveryType : 0 / 1 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-citizen : 0 / 1 / 3
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-completed-intervention : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-condition : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-delivery-report : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-follow-up-observation : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-general-encounter : 0 / 1 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-goal : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-incremental-delivery : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\StructureDefinition-klgateway-care-planned-intervention : 0 / 0 / 2
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-ConditionCodesHomeCare : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-ConditionCodesNursing : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-DeliveryTypes : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-EncounterClassCodes : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-FSIIICareConditions : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-FSIIICareGoalTypes : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-FSIIICareInterventions : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-FollowUpCodesFSIII : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-HomeCareInterventionsFSIII : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-KLGatewayCareEncounterTypes : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-NursingInterventionsFSIII : 0 / 1 / 1
+ C:\Users\KirstineRosenbeckGøe\Projects\temp\ig-builds\kl.dk.fhir.gateway#2.0.0\fsh-generated\resources\ValueSet-SeveritiesFSIII : 0 / 1 / 1
+</table>
+
+== n/a ==
+
+
+== fsh-generated\resources\Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.json ==
+WARNING: Bundle/3c4919f9-aec9-485f-808a-3f9ff6c95786: Bundle.entry[0].resource/*Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\Bundle-4768772b-67f3-4468-9a2f-ee9a0254a323.json ==
+WARNING: Bundle/4768772b-67f3-4468-9a2f-ee9a0254a323: Bundle.entry[0].resource/*Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\Bundle-5c20b1b0-ec06-4d25-89e2-13521ebcf642.json ==
+WARNING: Bundle/5c20b1b0-ec06-4d25-89e2-13521ebcf642: Bundle.entry[0].resource/*Patient/0533e773-c9e6-4cf5-b42d-f3ee07a9c624*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\Bundle-616ce3ef-b7e8-46e1-aefc-ff5bde81b153.json ==
+WARNING: Bundle/616ce3ef-b7e8-46e1-aefc-ff5bde81b153: Bundle.entry[0].resource/*Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\Bundle-832c69db-98b5-4aee-ab00-c24967e89d25.json ==
+WARNING: Bundle/832c69db-98b5-4aee-ab00-c24967e89d25: Bundle.entry[0].resource/*Patient/0533e773-c9e6-4cf5-b42d-f3ee07a9c624*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\Bundle-89071c96-e053-40d5-8873-105b7bad40f9.json ==
+WARNING: Bundle/89071c96-e053-40d5-8873-105b7bad40f9: Bundle.entry[0].resource/*Patient/0533e773-c9e6-4cf5-b42d-f3ee07a9c624*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Bundle/89071c96-e053-40d5-8873-105b7bad40f9: Bundle.entry[15].resource/*Observation/a80bb9e0-5838-4bf1-924b-31f88aecc3c7*/: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated\resources\Bundle-8ec154f2-1429-4a41-aca7-f900e1d3bee2.json ==
+WARNING: Bundle/8ec154f2-1429-4a41-aca7-f900e1d3bee2: Bundle.entry[0].resource/*Patient/0533e773-c9e6-4cf5-b42d-f3ee07a9c624*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Bundle/8ec154f2-1429-4a41-aca7-f900e1d3bee2: Bundle.entry[7].resource/*Observation/58a9388b-87ff-4e09-842a-3109cfce1566*/: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated\resources\Bundle-DeceasedReportWithPeriodEnd.json ==
+WARNING: Bundle/DeceasedReportWithPeriodEnd: Bundle.entry[0].resource/*Patient/DeceasedCitizenWithPeriodEnd*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Bundle/DeceasedReportWithPeriodEnd: Bundle.entry[0].resource/*Patient/DeceasedCitizenWithPeriodEnd*/: Constraint failed: data-about-deceased-citizen-warning: 'Warning: Data about deceased citizen is reported to kl-gateway ((deceased.empty()) or (deceased.ofType(boolean) = false))' (defined in http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen)
+
+
+== fsh-generated\resources\Bundle-DeceasedReportWithoutPeriodEnd.json ==
+WARNING: Bundle/DeceasedReportWithoutPeriodEnd: Bundle.entry[0].resource/*Patient/DeceasedCitizenWithoutPeriodEnd*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Bundle/DeceasedReportWithoutPeriodEnd: Bundle.entry[0].resource/*Patient/DeceasedCitizenWithoutPeriodEnd*/: Constraint failed: data-about-deceased-citizen-warning: 'Warning: Data about deceased citizen is reported to kl-gateway ((deceased.empty()) or (deceased.ofType(boolean) = false))' (defined in http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen)
+ERROR: Bundle/DeceasedReportWithoutPeriodEnd: Bundle: Constraint failed: klgateway-deceased-planned-intervention-period-end: 'If a citizen is deceased, all planned interventions (CarePlan) must have a period.end populated (entry.select(resource as Patient).where(deceased.ofType(boolean) = true).exists() implies
+    entry.select(resource as CarePlan).all(period.end.exists()))' (defined in http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report)
+
+
+== fsh-generated\resources\Bundle-TestIncrementalDelivery.json ==
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[8].resource: Best Practice Recommendation: In general, all observations should have a performer
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[0].resource/*Patient/TestPerson*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[0].resource/*Patient/TestPerson*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[1].resource/*Condition/PersonligPlejeLetteBegraensninger*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[2].resource/*Goal/ForventetIngenBegraensninger*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[3].resource/*Condition/ProblemerMedDagligeAktiviteter*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[4].resource/*CarePlan/PersonligHygiejne*/.activity[0].detail.code.coding[1].code: Unknown Code 'H1.1.1' in the CodeSystem 'http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions' version '2.0.0' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[4].resource/*CarePlan/PersonligHygiejne*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[5].resource/*CarePlan/Dialyse*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[6].resource/*Procedure/Saarbehandling*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[7].resource/*Encounter/NaesteOpfoelgning*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+WARNING: Bundle/TestIncrementalDelivery: Bundle.entry[0].resource/*Bundle/TestPersonReport*/.entry[8].resource/*Observation/VaskeSigFortsaettes*/: Constraint failed: dom-6: 'A resource should have narrative for robust management (text.`div`.exists())' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+
+
+== fsh-generated\resources\Bundle-TestPersonReport.json ==
+WARNING: Bundle/TestPersonReport: Bundle.entry[0].resource/*Patient/TestPerson*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Bundle/TestPersonReport: Bundle.entry[4].resource/*CarePlan/PersonligHygiejne*/.activity[0].detail.code.coding[1].code: Unknown Code 'H1.1.1' in the CodeSystem 'http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions' version '2.0.0' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
+WARNING: Bundle/TestPersonReport: Bundle.entry[8].resource/*Observation/VaskeSigFortsaettes*/: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated\resources\Bundle-bad12c80-85ff-4b36-8396-414a1b58cd0d.json ==
+WARNING: Bundle/bad12c80-85ff-4b36-8396-414a1b58cd0d: Bundle.entry[0].resource/*Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\Bundle-d85460fb-b39e-4cf7-9750-12be44417dfd.json ==
+WARNING: Bundle/d85460fb-b39e-4cf7-9750-12be44417dfd: Bundle.entry[0].resource/*Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b*/.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\CapabilityStatement-klgateway.json ==
+INFORMATION: Resource: The resource CapabilityStatement/klgateway could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\CarePlan-Dialyse.json ==
+
+
+== fsh-generated\resources\CarePlan-PersonligHygiejne.json ==
+WARNING: CarePlan/PersonligHygiejne: CarePlan.activity[0].detail.code.coding[1].code: Unknown Code 'H1.1.1' in the CodeSystem 'http://fhir.kl.dk/gateway/CodeSystem/LocallyDefinedInterventions' version '2.0.0' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
+
+
+== fsh-generated\resources\CarePlan-TidsafgraensetPlads.json ==
+
+
+== fsh-generated\resources\CodeSystem-LocallyDefinedInterventions.json ==
+WARNING: Resource: The resource CodeSystem/LocallyDefinedInterventions should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\Condition-PersonligPlejeLetteBegraensninger.json ==
+
+
+== fsh-generated\resources\Condition-ProblemerMedDagligeAktiviteter.json ==
+
+
+== fsh-generated\resources\Encounter-LeveringAfDialyse.json ==
+
+
+== fsh-generated\resources\Encounter-NaesteOpfoelgning.json ==
+
+
+== fsh-generated\resources\Goal-ForventetIngenBegraensninger.json ==
+
+
+== fsh-generated\resources\ImplementationGuide-kl.dk.fhir.gateway.json ==
+INFORMATION: Resource: The resource ImplementationGuide/kl.dk.fhir.gateway could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\Observation-VaskeSigFortsaettes.json ==
+WARNING: Observation/VaskeSigFortsaettes: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated\resources\Patient-TestPerson.json ==
+WARNING: Patient/TestPerson: Patient.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated\resources\Patient-TestPersonError.json ==
+WARNING: Patient/TestPersonError: Patient.managingOrganization.identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Patient/TestPersonError: Patient: Constraint failed: data-about-deceased-citizen-warning: 'Warning: Data about deceased citizen is reported to kl-gateway ((deceased.empty()) or (deceased.ofType(boolean) = false))' (defined in http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen)
+
+
+== fsh-generated\resources\Procedure-Saarbehandling.json ==
+
+
+== fsh-generated\resources\StructureDefinition-BasedOnInterventionExtension.json ==
+INFORMATION: Resource: The resource StructureDefinition/BasedOnInterventionExtension could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-DeliveryType.json ==
+INFORMATION: Resource: The resource StructureDefinition/DeliveryType could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://fhir.kl.dk/gateway/StructureDefinition/DeliveryType'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-citizen.json ==
+INFORMATION: StructureDefinition/klgateway-care-citizen: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+WARNING: StructureDefinition/klgateway-care-citizen: StructureDefinition.snapshot.element[36].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/address-official'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (from hl7.fhir.uv.extensions.r4#5.4.0), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/address-official' to 'http://hl7.org/fhir/StructureDefinition/address-official|5.4.1'
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-citizen could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-completed-intervention.json ==
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-completed-intervention could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-condition.json ==
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-condition could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-delivery-report.json ==
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-delivery-report could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-follow-up-observation.json ==
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-follow-up-observation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-general-encounter.json ==
+WARNING: StructureDefinition/klgateway-care-general-encounter: StructureDefinition.snapshot.element[84].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0092'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.5.0), 3.0.0 (from hl7.terminology.r4#7.3.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0092' to 'http://terminology.hl7.org/ValueSet/v2-0092|3.0.0'
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-general-encounter could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-goal.json ==
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-goal could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-incremental-delivery.json ==
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-incremental-delivery could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\StructureDefinition-klgateway-care-planned-intervention.json ==
+INFORMATION: Resource: The resource StructureDefinition/klgateway-care-planned-intervention could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-ConditionCodesHomeCare.json ==
+WARNING: Resource: The resource ValueSet/ConditionCodesHomeCare should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-ConditionCodesNursing.json ==
+WARNING: Resource: The resource ValueSet/ConditionCodesNursing should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-DeliveryTypes.json ==
+WARNING: Resource: The resource ValueSet/DeliveryTypes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-EncounterClassCodes.json ==
+WARNING: Resource: The resource ValueSet/EncounterClassCodes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-FSIIICareConditions.json ==
+WARNING: Resource: The resource ValueSet/FSIIICareConditions should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-FSIIICareGoalTypes.json ==
+WARNING: Resource: The resource ValueSet/FSIIICareGoalTypes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-FSIIICareInterventions.json ==
+WARNING: Resource: The resource ValueSet/FSIIICareInterventions should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-FollowUpCodesFSIII.json ==
+WARNING: Resource: The resource ValueSet/FollowUpCodesFSIII should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-HomeCareInterventionsFSIII.json ==
+WARNING: Resource: The resource ValueSet/HomeCareInterventionsFSIII should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-KLGatewayCareEncounterTypes.json ==
+WARNING: Resource: The resource ValueSet/KLGatewayCareEncounterTypes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-NursingInterventionsFSIII.json ==
+WARNING: Resource: The resource ValueSet/NursingInterventionsFSIII should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated\resources\ValueSet-SeveritiesFSIII.json ==
+WARNING: Resource: The resource ValueSet/SeveritiesFSIII should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

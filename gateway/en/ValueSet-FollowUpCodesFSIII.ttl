@@ -1,0 +1,53 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/ValueSet/FollowUpCodesFSIII> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "FollowUpCodesFSIII"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet FollowUpCodesFSIII</b></p><a name=\"FollowUpCodesFSIII\"> </a><a name=\"hcFollowUpCodesFSIII\"> </a><ul><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-ad78224f-b339-462c-9f2c-90b3120605cb\">ad78224f-b339-462c-9f2c-90b3120605cb</a></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.kl.dk/gateway/ValueSet/FollowUpCodesFSIII"] ;
+  fhir:ValueSet.version [ fhir:value "2.0.0"] ;
+  fhir:ValueSet.name [ fhir:value "FollowUpCodesFSIII"] ;
+  fhir:ValueSet.title [ fhir:value "OpfølgningKoderFSIII"] ;
+  fhir:ValueSet.status [ fhir:value "active"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-22T17:38:03+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "KL"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "KL" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.kl.dk" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Follow-up codes used in FSIII"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "ad78224f-b339-462c-9f2c-90b3120605cb" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/ValueSet/FollowUpCodesFSIII.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

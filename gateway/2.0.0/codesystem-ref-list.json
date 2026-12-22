@@ -1,0 +1,36 @@
+{
+  "codeSystems" : [{
+    "url" : "http://fhir.kl.dk/term/CodeSystem/CareSocialCodes",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "CareSocialCodes",
+    "title" : "CareSocialCodes",
+    "description" : "Administrative/technical codes in Local Govenment Denmark (KL), associated with common use cases across areas or kl-core",
+    "uses" : {
+    },
+    "http://fhir.kl.dk/term/3.0.0/ValueSet-KLTargetMeasureCodes.html" : "KLTypeAfObservationPåMål",
+    "ValueSet-KLGatewayCareEncounterTypes.html" : "GatewayKontaktTyper",
+    "http://fhir.kl.dk/term/3.0.0/ValueSet-KLGoalTypeCodes.html" : "KLMålKategoriKoder",
+    "ValueSet-DeliveryTypes.html" : "DeliveryTypes",
+    "ValueSet-EncounterClassCodes.html" : "KontaktKlasseKoder"
+  },
+  {
+    "url" : "urn:oid:1.2.208.176.2.21",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "FSIII",
+    "title" : "FSIII",
+    "description" : "Codes from FSIII",
+    "oids" : ["1.2.208.176.2.21"],
+    "uses" : {
+    },
+    "ValueSet-FollowUpCodesFSIII.html" : "OpfølgningKoderFSIII",
+    "ValueSet-NursingInterventionsFSIII.html" : "SygeplejeIndsatserFSIII",
+    "ValueSet-ConditionCodesHomeCare.html" : "TilstandeKoderHjemmepleje",
+    "ValueSet-ConditionCodesNursing.html" : "TilstandeKoderSygepleje",
+    "ValueSet-SeveritiesFSIII.html" : "FunktionsevneniveauFSIII",
+    "http://fhir.kl.dk/term/3.0.0/ValueSet-KLSeveritiesFSIII.html" : "KLFunktionsevneniveauFSIII",
+    "ValueSet-FSIIICareGoalTypes.html" : "FSIIICareGoalTypes",
+    "ValueSet-HomeCareInterventionsFSIII.html" : "HjemmeplejeIndsatserFSIII"
+  }]
+}

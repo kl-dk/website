@@ -1,0 +1,391 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>SygeplejeIndsatserFSIII -  v2.0.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+    <link href="assets/css/kl-dk.css" rel="stylesheet"/>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"5.22"}
+    h3,h4,h5,h6{--heading-prefix:"5.22"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+        <div id="hl7-nav">
+          <a id="hl7-logo" no-external="true" href="https://www.kl.dk">
+            <img height="50" alt="Visit KL's website" src="assets/images/KL_logo.png"/>
+          </a>
+        </div>
+        <div id="family-nav">
+          <a id="family-logo" no-external="true" href="http://kl.dk/fhir"><img height="50" alt="Visit KL's FHIR website" src="assets/images/KL-fhir-logo.png"/> </a>
+        </div>        
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold"></span>
+            <br/>
+            <span style="display:inline-block;">2.0.0 - release
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+  <li>
+    <a href="HomecareNew.html">Homecare Examples</a>
+  </li>
+  <li>
+    <a href="NursingNew.html">Nursing Examples</a>
+  </li>
+  <li>
+    <a href="downloads.html">Downloads</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>SygeplejeIndsatserFSIII</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-valueset -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the KL Gateway (v2.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version in its permanent home (it will always be available at this URL).  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.kl.dk/gateway/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="ValueSet-NursingInterventionsFSIII.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-NursingInterventionsFSIII.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-NursingInterventionsFSIII.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">ValueSet: SygeplejeIndsatserFSIII
+
+  </h2>
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">http://fhir.kl.dk/gateway/ValueSet/NursingInterventionsFSIII<button title="Click to copy URL" class="btn-copy" data-clipboard-text="http://fhir.kl.dk/gateway/ValueSet/NursingInterventionsFSIII"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">2.0.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="http://fhir.kl.dk/gateway/ValueSet/NursingInterventionsFSIII|2.0.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-12-22
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">NursingInterventionsFSIII</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<div data-fhir="generated">
+<p>Nursing interventions as described by FSIII</p>
+
+</div>
+
+
+  <p>
+    <b>References</b>
+  </p>
+  
+<ul>
+ <li>Included into <a href="ValueSet-FSIIICareInterventions.html">FSIIICareInterventions</a></li>
+</ul>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <a name="definition"> </a>
+
+<!-- Content Logical Definition heading in the fragment -->
+  <h3>Logical Definition (CLD)</h3>
+<div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"></p><a name="NursingInterventionsFSIII"> </a><a name="hcNursingInterventionsFSIII"> </a><p>This value set includes codes based on the following rules:</p>
+<ul><li>Include codes from<a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html"><code>urn:oid:1.2.208.176.2.21</code></a><span title="Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references"> version &#x1F4E6;3.0.0</span> where concept  descends from <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-993d8f7b-fbed-4a78-90d9-6efbfa835114">993d8f7b-fbed-4a78-90d9-6efbfa835114</a></li>
+<li>Include codes from<a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html"><code>urn:oid:1.2.208.176.2.21</code></a><span title="Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references"> version &#x1F4E6;3.0.0</span> where concept  descends from <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-ff47f955-3179-446f-b211-dc29de9456e3">ff47f955-3179-446f-b211-dc29de9456e3</a></li></ul></div>
+
+  <p>&#160;</p>
+  <a name="expansion"> </a>
+  <h3 id="expansion">Expansion</h3>
+
+  <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"/><p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html">codesystem FSIII v3.0.0 (CodeSystem)</a><span class="copy-text-inline"><button data-clipboard-text="urn:oid:1.2.208.176.2.21|3.0.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button></span></p><p>This value set contains 40 concepts</p><table class="codes" data-fhir="generated"><tr><td><b>System</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-021b4fae-e0f2-46a7-ad3e-26044d207e03"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-021b4fae-e0f2-46a7-ad3e-26044d207e03">021b4fae-e0f2-46a7-ad3e-26044d207e03</a></td><td>Parenteral ernæring</td><td><div><p>Indsatsen omfatter klargøring af ordineret ernæringspræparat, herunder tilsætning af vitaminer, samt tilkobling af infusionssæt, tilslutning til og frakobling fra iv-adgang, indstilling af infusionshastighed, skift af forbinding og pleje af iv-adgang og indstikssted.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;021b4fae-e0f2-46a7-ad3e-26044d207e03&quot;, &quot;display&quot;: &quot;Parenteral ernæring&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;021b4fae-e0f2-46a7-ad3e-26044d207e03&quot;/&gt;&lt;display value=&quot;Parenteral ernæring&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-04393d04-a756-41d8-b0b0-f88577526443"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-04393d04-a756-41d8-b0b0-f88577526443">04393d04-a756-41d8-b0b0-f88577526443</a></td><td>Anlæggelse og pleje af kateter</td><td><div><p>Indsatsen omfatter midlertidig eller permanent anlæggelse af kateter, skylning af kateter, tømning og skift af kateterpose, kontrol af kateterballon samt skift af forbinding og pleje af hud ved indstikssted.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;04393d04-a756-41d8-b0b0-f88577526443&quot;, &quot;display&quot;: &quot;Anlæggelse og pleje af kateter&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;04393d04-a756-41d8-b0b0-f88577526443&quot;/&gt;&lt;display value=&quot;Anlæggelse og pleje af kateter&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-0eda48a1-b117-47d8-b4f0-a2e1fc12a053"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-0eda48a1-b117-47d8-b4f0-a2e1fc12a053">0eda48a1-b117-47d8-b4f0-a2e1fc12a053</a></td><td>Sondeernæring</td><td><div><p>Indsatsen omfatter typisk anlæggelse af sonde, indgift af næring og væske via sonde og skift af forbinding og hudpleje ved indstikssted.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;0eda48a1-b117-47d8-b4f0-a2e1fc12a053&quot;, &quot;display&quot;: &quot;Sondeernæring&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;0eda48a1-b117-47d8-b4f0-a2e1fc12a053&quot;/&gt;&lt;display value=&quot;Sondeernæring&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-1219579a-0c73-4777-957c-f2fa78c3cd3e"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-1219579a-0c73-4777-957c-f2fa78c3cd3e">1219579a-0c73-4777-957c-f2fa78c3cd3e</a></td><td>Behandling og pleje af hudproblem</td><td><div><p>Indsatsen omfatter typisk behandling og pleje af hud samt forebyggelse af tryksår og andre sårtyper.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;1219579a-0c73-4777-957c-f2fa78c3cd3e&quot;, &quot;display&quot;: &quot;Behandling og pleje af hudproblem&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;1219579a-0c73-4777-957c-f2fa78c3cd3e&quot;/&gt;&lt;display value=&quot;Behandling og pleje af hudproblem&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-13702705-9e2d-441a-a7cd-15053e6664fd"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-13702705-9e2d-441a-a7cd-15053e6664fd">13702705-9e2d-441a-a7cd-15053e6664fd</a></td><td>Hjælp til hjemmemonitorering relateret til diabetes</td><td><div><p>Indsatsen omfatter opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+<p>Eksempler: Opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;13702705-9e2d-441a-a7cd-15053e6664fd&quot;, &quot;display&quot;: &quot;Hjælp til hjemmemonitorering relateret til diabetes&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;13702705-9e2d-441a-a7cd-15053e6664fd&quot;/&gt;&lt;display value=&quot;Hjælp til hjemmemonitorering relateret til diabetes&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-1cb4bf0a-da39-44fa-b9c8-52093d3ae956"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-1cb4bf0a-da39-44fa-b9c8-52093d3ae956">1cb4bf0a-da39-44fa-b9c8-52093d3ae956</a></td><td>Trakeostomipleje</td><td><div><p>Indsatsen omfatter typisk skift af trakealkanyle, skift af forbinding og pleje af hud ved indstikssted.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;1cb4bf0a-da39-44fa-b9c8-52093d3ae956&quot;, &quot;display&quot;: &quot;Trakeostomipleje&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;1cb4bf0a-da39-44fa-b9c8-52093d3ae956&quot;/&gt;&lt;display value=&quot;Trakeostomipleje&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-23eb1228-e878-4960-8d3c-2c022c66a489"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-23eb1228-e878-4960-8d3c-2c022c66a489">23eb1228-e878-4960-8d3c-2c022c66a489</a></td><td>Kompressionsbehandling</td><td><div><p>Indsatsen omfatter typisk anlæggelse og aftagning af kompressionsforbinding eller kompressionsærmer, -handsker og -strømper, vejledning i venepumpeøvelser samt hudpleje.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;23eb1228-e878-4960-8d3c-2c022c66a489&quot;, &quot;display&quot;: &quot;Kompressionsbehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;23eb1228-e878-4960-8d3c-2c022c66a489&quot;/&gt;&lt;display value=&quot;Kompressionsbehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-2793feb9-a99e-4157-81bb-9ce9d8ae0657"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-2793feb9-a99e-4157-81bb-9ce9d8ae0657">2793feb9-a99e-4157-81bb-9ce9d8ae0657</a></td><td>Ernæringsindsats</td><td><div><p>Indsatsen omfatter typisk løbende vægtkontrol, kostvejledning og støtte til indtagelse af mad og drikke.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;2793feb9-a99e-4157-81bb-9ce9d8ae0657&quot;, &quot;display&quot;: &quot;Ernæringsindsats&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;2793feb9-a99e-4157-81bb-9ce9d8ae0657&quot;/&gt;&lt;display value=&quot;Ernæringsindsats&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-27ff5930-0a20-4b48-b22e-aa0a01175702"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-27ff5930-0a20-4b48-b22e-aa0a01175702">27ff5930-0a20-4b48-b22e-aa0a01175702</a></td><td>Behandling og pleje af mave-tarmproblem</td><td><div><p>Indsatsen omfatter typisk vejledning om kost, væskeindtag, fysisk aktivitet og gode toiletvaner samt vurdering af medicinsk behandling.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;27ff5930-0a20-4b48-b22e-aa0a01175702&quot;, &quot;display&quot;: &quot;Behandling og pleje af mave-tarmproblem&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;27ff5930-0a20-4b48-b22e-aa0a01175702&quot;/&gt;&lt;display value=&quot;Behandling og pleje af mave-tarmproblem&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-2db1c5e7-9744-4faf-b874-4edab43e17b6"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-2db1c5e7-9744-4faf-b874-4edab43e17b6">2db1c5e7-9744-4faf-b874-4edab43e17b6</a></td><td>Drænpleje</td><td><div><p>Indsatsen omfatter sikring af afløb, tømning og skylning af dræn, skift af forbinding og pleje af hud ved indstikssted.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;2db1c5e7-9744-4faf-b874-4edab43e17b6&quot;, &quot;display&quot;: &quot;Drænpleje&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;2db1c5e7-9744-4faf-b874-4edab43e17b6&quot;/&gt;&lt;display value=&quot;Drænpleje&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-3198a6ba-879c-4d2e-914b-560ba1e0d63a"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-3198a6ba-879c-4d2e-914b-560ba1e0d63a">3198a6ba-879c-4d2e-914b-560ba1e0d63a</a></td><td>Respirationsbehandling</td><td><div><p>Indsatsen omfatter typisk behandling med fx CPAP-, PEEP- eller BIPAP-maske og vejledning i vejrtrækningsteknikker og mundpleje.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;3198a6ba-879c-4d2e-914b-560ba1e0d63a&quot;, &quot;display&quot;: &quot;Respirationsbehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;3198a6ba-879c-4d2e-914b-560ba1e0d63a&quot;/&gt;&lt;display value=&quot;Respirationsbehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-34b8b9a0-41bf-4dce-88f6-409de21fb175"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-34b8b9a0-41bf-4dce-88f6-409de21fb175">34b8b9a0-41bf-4dce-88f6-409de21fb175</a></td><td>Undersøgelser og måling af værdier</td><td><div><p>Indsatsen omfatter lægeordineret undersøgelse af urin og afføring og målinger af fx blodsukker, temperatur, blodtryk og puls.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;34b8b9a0-41bf-4dce-88f6-409de21fb175&quot;, &quot;display&quot;: &quot;Undersøgelser og måling af værdier&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;34b8b9a0-41bf-4dce-88f6-409de21fb175&quot;/&gt;&lt;display value=&quot;Undersøgelser og måling af værdier&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-363f2ea2-6781-497b-969d-71221c676883"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-363f2ea2-6781-497b-969d-71221c676883">363f2ea2-6781-497b-969d-71221c676883</a></td><td>Dialyse</td><td><div><p>Indsatsen omfatter enten håndtering af posedialyse fx klargøring af dialysemaskine, klargøring af posevæsker, til- og frakobling af poser og behandling og pleje af indstikssted og dialysekateter eller observation efter hæmodialyse.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;363f2ea2-6781-497b-969d-71221c676883&quot;, &quot;display&quot;: &quot;Dialyse&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;363f2ea2-6781-497b-969d-71221c676883&quot;/&gt;&lt;display value=&quot;Dialyse&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-399fb4f4-b1e0-48a1-8d92-05f5c5ba7d3b"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-399fb4f4-b1e0-48a1-8d92-05f5c5ba7d3b">399fb4f4-b1e0-48a1-8d92-05f5c5ba7d3b</a></td><td>Væske per os</td><td><div><p>Indsatsen omfatter støtte til indtagelse af væske, herunder fx registrering af væskeindtag i væskeskema samt udregning af væskebalance.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;399fb4f4-b1e0-48a1-8d92-05f5c5ba7d3b&quot;, &quot;display&quot;: &quot;Væske per os&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;399fb4f4-b1e0-48a1-8d92-05f5c5ba7d3b&quot;/&gt;&lt;display value=&quot;Væske per os&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-3ba23b7c-4004-4b09-a133-1087e513a926"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-3ba23b7c-4004-4b09-a133-1087e513a926">3ba23b7c-4004-4b09-a133-1087e513a926</a></td><td>Hjælp til hjemmemonitorering relateret til hjerte</td><td><div><p>Indsatsen omfatter opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+<p>Eksempler: Opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;3ba23b7c-4004-4b09-a133-1087e513a926&quot;, &quot;display&quot;: &quot;Hjælp til hjemmemonitorering relateret til hjerte&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;3ba23b7c-4004-4b09-a133-1087e513a926&quot;/&gt;&lt;display value=&quot;Hjælp til hjemmemonitorering relateret til hjerte&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-58091c74-aa47-4c34-acd5-96fbb4f2ebd8"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-58091c74-aa47-4c34-acd5-96fbb4f2ebd8">58091c74-aa47-4c34-acd5-96fbb4f2ebd8</a></td><td>Stomipleje</td><td><div><p>Indsatsen omfatter typisk skift af pladesystem og pose/tømning af pose samt hudpleje.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;58091c74-aa47-4c34-acd5-96fbb4f2ebd8&quot;, &quot;display&quot;: &quot;Stomipleje&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;58091c74-aa47-4c34-acd5-96fbb4f2ebd8&quot;/&gt;&lt;display value=&quot;Stomipleje&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-6260adb6-38a0-42e3-9505-01bc3da5af94"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-6260adb6-38a0-42e3-9505-01bc3da5af94">6260adb6-38a0-42e3-9505-01bc3da5af94</a></td><td>Psykisk pleje og støtte</td><td><div><p>Indsatsen omfatter typisk støtte til at mestre dagligdagen ved psykiske og psykiatriske udfordringer, bevare livskvalitet, forbedre mulighederne for livsudfoldelse og forebygge forværring, håndtering og accept af psykiatriske symptomer, diagnoser, behandling og afledte problemer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;6260adb6-38a0-42e3-9505-01bc3da5af94&quot;, &quot;display&quot;: &quot;Psykisk pleje og støtte&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;6260adb6-38a0-42e3-9505-01bc3da5af94&quot;/&gt;&lt;display value=&quot;Psykisk pleje og støtte&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-63a47ab5-2266-42f1-b974-0c9021d73671"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-63a47ab5-2266-42f1-b974-0c9021d73671">63a47ab5-2266-42f1-b974-0c9021d73671</a></td><td>Udtagelse af kapillærblodprøver og veneblodprøver</td><td><div><p>Indsatsen omfatter udtagelse af ikke lægeordinerede blodprøver. Det vil typisk dreje sig om kapillærblodprøver som blodsukker, Hgb, og CRP i forbindelse med udredning af akut påvirket borger, samt venøse blodprøver som væsketal, som den er afgrænset i kommunal sygepleje i bekendtgørelse om sygeplejerskers forbeholdte virksomhedsområde og orientering af patientens egen eller behandlende læge.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;63a47ab5-2266-42f1-b974-0c9021d73671&quot;, &quot;display&quot;: &quot;Udtagelse af kapillærblodprøver og veneblodprøver&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;63a47ab5-2266-42f1-b974-0c9021d73671&quot;/&gt;&lt;display value=&quot;Udtagelse af kapillærblodprøver og veneblodprøver&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-7511b78b-1417-4215-9c28-70b4adaee0f8"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-7511b78b-1417-4215-9c28-70b4adaee0f8">7511b78b-1417-4215-9c28-70b4adaee0f8</a></td><td>Hjælp til hjemmemonitorering relateret til sår</td><td><div><p>Indsatsen omfatter opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+<p>Eksempler: Opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;7511b78b-1417-4215-9c28-70b4adaee0f8&quot;, &quot;display&quot;: &quot;Hjælp til hjemmemonitorering relateret til sår&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;7511b78b-1417-4215-9c28-70b4adaee0f8&quot;/&gt;&lt;display value=&quot;Hjælp til hjemmemonitorering relateret til sår&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-76878386-b3d2-4320-828a-a700e8a66234"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-76878386-b3d2-4320-828a-a700e8a66234">76878386-b3d2-4320-828a-a700e8a66234</a></td><td>Sårbehandling</td><td><div><p>Indsatsen omfatter typisk skift af forbinding, sårbehandling og hudpleje. Indsatsen kan fx også omfatte trykaflastning, VAC-behandling samt fjernelse af suturer og agraffer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;76878386-b3d2-4320-828a-a700e8a66234&quot;, &quot;display&quot;: &quot;Sårbehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;76878386-b3d2-4320-828a-a700e8a66234&quot;/&gt;&lt;display value=&quot;Sårbehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-800ff360-e737-4ba0-a384-c2f107c77369"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-800ff360-e737-4ba0-a384-c2f107c77369">800ff360-e737-4ba0-a384-c2f107c77369</a></td><td>Hjælp til hjemmemonitorering relateret til KOL</td><td><div><p>Indsatsen omfatter opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+<p>Eksempler: Opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;800ff360-e737-4ba0-a384-c2f107c77369&quot;, &quot;display&quot;: &quot;Hjælp til hjemmemonitorering relateret til KOL&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;800ff360-e737-4ba0-a384-c2f107c77369&quot;/&gt;&lt;display value=&quot;Hjælp til hjemmemonitorering relateret til KOL&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-81ad7190-f253-47c2-a7c9-3d61dd4f7275"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-81ad7190-f253-47c2-a7c9-3d61dd4f7275">81ad7190-f253-47c2-a7c9-3d61dd4f7275</a></td><td>Medicindispensering</td><td><div><p>Indsatsen omfatter bestilling, modtagelse, kontrol, opbevaring, klargøring og bortskaffelse af medicin samt dokumentation, opfølgning på medicinsk behandling og receptfornyelser. Ved medicin forstås ordinerede lægemidler, naturlægemidler og kosttilskud. Klargøring omfatter typisk ophældning, optrækning, opløsning eller blanding af medicin. Indsatsen omfatter både medicin, der modtages maskinelt dosisdispenseret og medicin, der dispenseres (manuelt) umiddelbart før administration.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;81ad7190-f253-47c2-a7c9-3d61dd4f7275&quot;, &quot;display&quot;: &quot;Medicindispensering&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;81ad7190-f253-47c2-a7c9-3d61dd4f7275&quot;/&gt;&lt;display value=&quot;Medicindispensering&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-967855e5-386d-4c00-8e42-de05a8672e6d"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-967855e5-386d-4c00-8e42-de05a8672e6d">967855e5-386d-4c00-8e42-de05a8672e6d</a></td><td>Cirkulationsbehandling</td><td><div><p>Indsatsen omfatter typisk måling af vægt, venepumpeøvelser og evt. anlæggelse af stumpforbinding efter amputation.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;967855e5-386d-4c00-8e42-de05a8672e6d&quot;, &quot;display&quot;: &quot;Cirkulationsbehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;967855e5-386d-4c00-8e42-de05a8672e6d&quot;/&gt;&lt;display value=&quot;Cirkulationsbehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-999e4908-106e-49b8-bc5f-8f9778df8a8d"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-999e4908-106e-49b8-bc5f-8f9778df8a8d">999e4908-106e-49b8-bc5f-8f9778df8a8d</a></td><td>Subkutan væskebehandling</td><td><div><p>Indsatsen omfatter typisk anlæggelse af subkutan kanyle, samt tilkobling af infusionssæt, tilslutning og afkobling af infusionsvæsker, indstilling af infusionshastighed og pleje af hud ved indstikssted.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;999e4908-106e-49b8-bc5f-8f9778df8a8d&quot;, &quot;display&quot;: &quot;Subkutan væskebehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;999e4908-106e-49b8-bc5f-8f9778df8a8d&quot;/&gt;&lt;display value=&quot;Subkutan væskebehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-9c413b5d-9ddb-4298-8f78-f9459c6f142c"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-9c413b5d-9ddb-4298-8f78-f9459c6f142c">9c413b5d-9ddb-4298-8f78-f9459c6f142c</a></td><td>Ordination af medicin</td><td><div><p>Indsatsen omfatter ordination af medicin uden lægeordination, som den er afgrænset i kommunal sygepleje i bekendtgørelse om sygeplejerskers forbeholdte virksomhedsområde og orientering af patientens egen eller behandlende læge.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;9c413b5d-9ddb-4298-8f78-f9459c6f142c&quot;, &quot;display&quot;: &quot;Ordination af medicin&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;9c413b5d-9ddb-4298-8f78-f9459c6f142c&quot;/&gt;&lt;display value=&quot;Ordination af medicin&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-a0c9f295-7608-4d80-b6e7-fb37908b330a"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-a0c9f295-7608-4d80-b6e7-fb37908b330a">a0c9f295-7608-4d80-b6e7-fb37908b330a</a></td><td>Nonfarmakologisk smertelindring</td><td><div><p>Indsatsen omfatter nonfarmakologisk behandling/lindring af smerter, fx vejledning i visualiseringsøvelser, massage og kulde-/varmebehandling.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;a0c9f295-7608-4d80-b6e7-fb37908b330a&quot;, &quot;display&quot;: &quot;Nonfarmakologisk smertelindring&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;a0c9f295-7608-4d80-b6e7-fb37908b330a&quot;/&gt;&lt;display value=&quot;Nonfarmakologisk smertelindring&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-b0c840e3-dc65-461e-b176-a3b540cca7ce"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-b0c840e3-dc65-461e-b176-a3b540cca7ce">b0c840e3-dc65-461e-b176-a3b540cca7ce</a></td><td>Syning af overfladiske hudsår udenfor ansigtet</td><td><div><p>Indsatsen omfatter syning af overfladiske hudsår udenfor ansigtet uden lægeordination og fjernelse af sutur i ansigtet, som den er afgrænset i kommunal sygepleje i bekendtgørelse om sygeplejerskers forbeholdte virksomhedsområde og orientering af patientens egen eller behandlende læge.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;b0c840e3-dc65-461e-b176-a3b540cca7ce&quot;, &quot;display&quot;: &quot;Syning af overfladiske hudsår udenfor ansigtet&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;b0c840e3-dc65-461e-b176-a3b540cca7ce&quot;/&gt;&lt;display value=&quot;Syning af overfladiske hudsår udenfor ansigtet&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-b2634ff3-544b-46e8-8908-b056b3c4e27c"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-b2634ff3-544b-46e8-8908-b056b3c4e27c">b2634ff3-544b-46e8-8908-b056b3c4e27c</a></td><td>Supplerende udredning</td><td><div><p>Indsatsen omfatter en supplerende og mere dybtgående udredning af en konkret helbredstilstand, fx en ernærings-, hukommelsesproblematik, fald eller smerter.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;b2634ff3-544b-46e8-8908-b056b3c4e27c&quot;, &quot;display&quot;: &quot;Supplerende udredning&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;b2634ff3-544b-46e8-8908-b056b3c4e27c&quot;/&gt;&lt;display value=&quot;Supplerende udredning&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-bce1125d-3f4e-4be4-b1eb-f26b7454b2d2"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-bce1125d-3f4e-4be4-b1eb-f26b7454b2d2">bce1125d-3f4e-4be4-b1eb-f26b7454b2d2</a></td><td>Iltbehandling</td><td><div><p>Indsatsen omfatter saturationsmåling, indstilling af iltmængde iht. ordination, skift og rengøring af iltkatetre og andet udstyr samt vejledning i korrekt håndtering af iltudstyr.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bce1125d-3f4e-4be4-b1eb-f26b7454b2d2&quot;, &quot;display&quot;: &quot;Iltbehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bce1125d-3f4e-4be4-b1eb-f26b7454b2d2&quot;/&gt;&lt;display value=&quot;Iltbehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-d2d42368-9d6d-4ca2-affe-f7116da86e1b"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-d2d42368-9d6d-4ca2-affe-f7116da86e1b">d2d42368-9d6d-4ca2-affe-f7116da86e1b</a></td><td>Medicinadministration</td><td><div><p>Indsatsen omfatter udlevering og/eller tilføring af medicin. Ved medicin forstås ordinerede lægemidler, naturlægemidler og kosttilskud. Når medicinadministration og medicindispensering effektueres i en og samme handling, som det fx er tilfældet med øjendrypning og injektion, registreres det som medicinadministration.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;d2d42368-9d6d-4ca2-affe-f7116da86e1b&quot;, &quot;display&quot;: &quot;Medicinadministration&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;d2d42368-9d6d-4ca2-affe-f7116da86e1b&quot;/&gt;&lt;display value=&quot;Medicinadministration&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-d67e7cd7-2b3a-4cb7-9309-b799a94ddd6d"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-d67e7cd7-2b3a-4cb7-9309-b799a94ddd6d">d67e7cd7-2b3a-4cb7-9309-b799a94ddd6d</a></td><td>Hjælp til hjemmemonitorering - andet</td><td><div><p>Indsatsen omfatter opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+<p>Eksempler: Opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;d67e7cd7-2b3a-4cb7-9309-b799a94ddd6d&quot;, &quot;display&quot;: &quot;Hjælp til hjemmemonitorering - andet&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;d67e7cd7-2b3a-4cb7-9309-b799a94ddd6d&quot;/&gt;&lt;display value=&quot;Hjælp til hjemmemonitorering - andet&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-e3eabbbe-b1a2-499f-beff-cca6e28c5e5c"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-e3eabbbe-b1a2-499f-beff-cca6e28c5e5c">e3eabbbe-b1a2-499f-beff-cca6e28c5e5c</a></td><td>Intravenøs væskebehandling</td><td><div><p>Indsatsen omfatter typisk tilkobling af infusionssæt, til- og frakobling af infusionsvæsker, indstilling af infusionshastighed samt behandling og pleje af indstikssted.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;e3eabbbe-b1a2-499f-beff-cca6e28c5e5c&quot;, &quot;display&quot;: &quot;Intravenøs væskebehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;e3eabbbe-b1a2-499f-beff-cca6e28c5e5c&quot;/&gt;&lt;display value=&quot;Intravenøs væskebehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-e6c95074-ce45-488a-af8b-b6b39d20808f"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-e6c95074-ce45-488a-af8b-b6b39d20808f">e6c95074-ce45-488a-af8b-b6b39d20808f</a></td><td>Inkontinensbehandling</td><td><div><p>Indsatsen omfatter typisk kontinensudredning, bækkenbundstræning, vejledning i blære- og tarmtømning, toiletvaner og brug af kontinenshjælpemidler.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;e6c95074-ce45-488a-af8b-b6b39d20808f&quot;, &quot;display&quot;: &quot;Inkontinensbehandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;e6c95074-ce45-488a-af8b-b6b39d20808f&quot;/&gt;&lt;display value=&quot;Inkontinensbehandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-e8e49a3f-9b29-4486-9274-1c8bcd478c5e"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-e8e49a3f-9b29-4486-9274-1c8bcd478c5e">e8e49a3f-9b29-4486-9274-1c8bcd478c5e</a></td><td>Sekretsugning</td><td><div><p>Indsatsen omfatter sugning af mundhule og svælg, udførelse af eller støtte til mundhygiejne og instruktion i korrekt hosteteknik.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;e8e49a3f-9b29-4486-9274-1c8bcd478c5e&quot;, &quot;display&quot;: &quot;Sekretsugning&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;e8e49a3f-9b29-4486-9274-1c8bcd478c5e&quot;/&gt;&lt;display value=&quot;Sekretsugning&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-f0d23296-29c5-4dc4-942e-3ce4cfdf6741"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-f0d23296-29c5-4dc4-942e-3ce4cfdf6741">f0d23296-29c5-4dc4-942e-3ce4cfdf6741</a></td><td>Intravenøs medicinsk behandling</td><td><div><p>Indsatsen omfatter dispensering og administration af medicin, der skal gives intravenøst. Ved medicin forstås ordinerede lægemidler, naturlægemidler og kosttilskud. Indsatsen omfatter typisk behandling og pleje af iv-adgang og indstikssted samt indgift af medicin. Indsatsen kan også omfatte anlæggelse af iv-adgang.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;f0d23296-29c5-4dc4-942e-3ce4cfdf6741&quot;, &quot;display&quot;: &quot;Intravenøs medicinsk behandling&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;f0d23296-29c5-4dc4-942e-3ce4cfdf6741&quot;/&gt;&lt;display value=&quot;Intravenøs medicinsk behandling&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-fdf43795-6499-4a5b-a1d9-d045975682b2"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-fdf43795-6499-4a5b-a1d9-d045975682b2">fdf43795-6499-4a5b-a1d9-d045975682b2</a></td><td>Personlig pleje</td><td><div><p>Indsatsen anvendes i de tilfælde, hvor komplekse og/eller kritiske situationer omkring borger og/eller i hjemmet kræver et særligt kompetenceniveau til at løse opgaven.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;fdf43795-6499-4a5b-a1d9-d045975682b2&quot;, &quot;display&quot;: &quot;Personlig pleje&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;fdf43795-6499-4a5b-a1d9-d045975682b2&quot;/&gt;&lt;display value=&quot;Personlig pleje&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-0899186c-200c-4048-8cda-929b4d629343"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-0899186c-200c-4048-8cda-929b4d629343">0899186c-200c-4048-8cda-929b4d629343</a></td><td>Koordinering</td><td><div><p>Ydelsen omfatter en systematisk koordinering af kommunale og tværsektorielle aktørers indsatser til borgeren, fx hjemmehjælp, sygepleje, træningsenhed, praktiserende læge, ambulatorium og sygehus.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;0899186c-200c-4048-8cda-929b4d629343&quot;, &quot;display&quot;: &quot;Koordinering&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;0899186c-200c-4048-8cda-929b4d629343&quot;/&gt;&lt;display value=&quot;Koordinering&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-96546362-359b-401f-8760-f2c54f62d804"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-96546362-359b-401f-8760-f2c54f62d804">96546362-359b-401f-8760-f2c54f62d804</a></td><td>Sygeplejefaglig udredning</td><td><div><p>Ydelsen omfatter en systematisk udredning af om en borger har aktuelle problemer eller risici indenfor de 12 sygeplejefaglige problemområder, tildeling af indsatser, udarbejdelse af handlingsanvisninger og stillingtagen til opgaveoverdragelse. Der skal foretages en sygeplejefaglig udredning, før en (ny) indsats kan iværksættes.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;96546362-359b-401f-8760-f2c54f62d804&quot;, &quot;display&quot;: &quot;Sygeplejefaglig udredning&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;96546362-359b-401f-8760-f2c54f62d804&quot;/&gt;&lt;display value=&quot;Sygeplejefaglig udredning&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-ccbed25e-da29-4c4e-9f6c-0b3132125336"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-ccbed25e-da29-4c4e-9f6c-0b3132125336">ccbed25e-da29-4c4e-9f6c-0b3132125336</a></td><td>Generel 0-ydelse</td><td><div><p>Ydelsen kan anvendes kommunalt eller tværkommunalt i en periode, fx ved/i forbindelse med tiltag iht. puljemidler, som fx kan være opfølgende hjemmebesøg eller systematisk faldforebyggelse.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;ccbed25e-da29-4c4e-9f6c-0b3132125336&quot;, &quot;display&quot;: &quot;Generel 0-ydelse&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;ccbed25e-da29-4c4e-9f6c-0b3132125336&quot;/&gt;&lt;display value=&quot;Generel 0-ydelse&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-f2ac3b5e-ff62-4510-88ce-7a916fc24a90"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-f2ac3b5e-ff62-4510-88ce-7a916fc24a90">f2ac3b5e-ff62-4510-88ce-7a916fc24a90</a></td><td>Opfølgning</td><td><div><p>Ydelsen omfatter en systematisk opfølgning på borgerens kommunale sygeplejetilstande.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;f2ac3b5e-ff62-4510-88ce-7a916fc24a90&quot;, &quot;display&quot;: &quot;Opfølgning&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;f2ac3b5e-ff62-4510-88ce-7a916fc24a90&quot;/&gt;&lt;display value=&quot;Opfølgning&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Description of the above table(s)</a>.
+  </p>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.kl.dk">KL</a>.  
+          Package kl.dk.fhir.gateway#2.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-22 17:32:00 +0100">
+    2026-12-22
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -16,17 +16,17 @@
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/gateway/Patient-"+id+".xml");
   else if (id == "TestPersonError")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/Patient-TestPersonError.html");
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/Patient-TestPersonError.html");
   else if (id == "TestPerson")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/Patient-TestPerson.html");
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/Patient-TestPerson.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/gateway/Patient.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from 2.0-milestone\output\crpatient.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \gateway\crpatient.asp) .
 </body>
 </html>

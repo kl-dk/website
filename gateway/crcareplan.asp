@@ -16,17 +16,19 @@
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/gateway/CarePlan-"+id+".xml");
   else if (id == "PersonligHygiejne")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/CarePlan-PersonligHygiejne.html");
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/CarePlan-PersonligHygiejne.html");
+  else if (id == "TidsafgraensetPlads")
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/CarePlan-TidsafgraensetPlads.html");
   else if (id == "Dialyse")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/CarePlan-Dialyse.html");
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/CarePlan-Dialyse.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/gateway/CarePlan.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from 2.0-milestone\output\crcareplan.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \gateway\crcareplan.asp) .
 </body>
 </html>

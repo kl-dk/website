@@ -1,0 +1,320 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/Bundle/4768772b-67f3-4468-9a2f-ee9a0254a323> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "4768772b-67f3-4468-9a2f-ee9a0254a323"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report>
+     ]
+  ] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.timestamp [ fhir:value "2021-02-10T13:34:56Z"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/Condition/f8a70023-0688-4a93-9b74-21e5089dc365" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/Condition/f8a70023-0688-4a93-9b74-21e5089dc365>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/Condition/9c818a37-6525-49bb-bcea-5fe5df01f6f4" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/Condition/9c818a37-6525-49bb-bcea-5fe5df01f6f4>
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/Procedure/442929fc-46ab-446c-80ad-5ab70410f32d" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/Procedure/442929fc-46ab-446c-80ad-5ab70410f32d>
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/Procedure/6e1323cf-d73f-4394-ad4b-4a370c281495" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/Procedure/6e1323cf-d73f-4394-ad4b-4a370c281495>
+  ], [
+     fhir:index 5 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/CarePlan/9a07e8ad-4e71-42c7-a67f-96f5944f51a6" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/CarePlan/9a07e8ad-4e71-42c7-a67f-96f5944f51a6>
+  ], [
+     fhir:index 6 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://test.fhir.dk/Encounter/6e7188a7-048d-4060-96fe-7ae7b4201739" ] ;
+     fhir:Bundle.entry.resource <https://test.fhir.dk/Encounter/6e7188a7-048d-4060-96fe-7ae7b4201739>
+  ] .
+
+<https://test.fhir.dk/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "17911a9f-69ff-4041-8dd0-6fc96864d04b"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizen>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_17911a9f-69ff-4041-8dd0-6fc96864d04b\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient 17911a9f-69ff-4041-8dd0-6fc96864d04b</b></p><a name=\"17911a9f-69ff-4041-8dd0-6fc96864d04b\"> </a><a name=\"hc17911a9f-69ff-4041-8dd0-6fc96864d04b\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-citizen.html\">CareCitizen</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0101570001 (use: official))</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Known status of Patient\">Deceased:</td><td colspan=\"3\">false</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Patient Links\">Links:</td><td colspan=\"3\"><ul><li>Managing Organization: Identifier: <code>urn:oid:1.2.208.176.1.1</code>/123456789012345 (use: official)</li></ul></td></tr></table></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.use [ fhir:value "official" ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.2" ] ;
+     fhir:Identifier.value [ fhir:value "0101570001" ]
+  ] ;
+  fhir:Patient.deceasedBoolean [ fhir:value "false"^^xsd:boolean] ;
+  fhir:Patient.managingOrganization [
+     fhir:Reference.identifier [
+       fhir:Identifier.use [ fhir:value "official" ] ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.1" ] ;
+       fhir:Identifier.value [ fhir:value "123456789012345" ]
+     ]
+  ] .
+
+<https://test.fhir.dk/Condition/f8a70023-0688-4a93-9b74-21e5089dc365> a fhir:Condition ;
+  fhir:Resource.id [ fhir:value "f8a70023-0688-4a93-9b74-21e5089dc365"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Condition_f8a70023-0688-4a93-9b74-21e5089dc365\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Condition f8a70023-0688-4a93-9b74-21e5089dc365</b></p><a name=\"f8a70023-0688-4a93-9b74-21e5089dc365\"> </a><a name=\"hcf8a70023-0688-4a93-9b74-21e5089dc365\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-condition.html\">CareCondition</a></p></div><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}\">Active</span></p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-category problem-list-item}\">Problem List Item</span></p><p><b>code</b>: <span title=\"Codes:{urn:oid:1.2.208.176.2.21 dae40f60-8dab-4bd3-ab72-b07d0f278692}\">Respirationsproblemer</span></p><p><b>subject</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Patient_17911a9f-69ff-4041-8dd0-6fc96864d04b\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0101570001 (use: official))</a></p><p><b>recordedDate</b>: 2021-02-10</p></div>"
+  ] ;
+  fhir:Condition.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ]
+     ]
+  ] ;
+  fhir:Condition.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-category" ] ;
+       fhir:Coding.code [ fhir:value "problem-list-item" ]
+     ]
+  ] ;
+  fhir:Condition.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:Coding.code [ fhir:value "dae40f60-8dab-4bd3-ab72-b07d0f278692" ] ;
+       fhir:Coding.display [ fhir:value "Respirationsproblemer" ]
+     ]
+  ] ;
+  fhir:Condition.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b> ;
+     fhir:Reference.reference [ fhir:value "Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b" ]
+  ] ;
+  fhir:Condition.recordedDate [ fhir:value "2021-02-10"^^xsd:date] .
+
+<https://test.fhir.dk/Condition/9c818a37-6525-49bb-bcea-5fe5df01f6f4> a fhir:Condition ;
+  fhir:Resource.id [ fhir:value "9c818a37-6525-49bb-bcea-5fe5df01f6f4"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Condition_9c818a37-6525-49bb-bcea-5fe5df01f6f4\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Condition 9c818a37-6525-49bb-bcea-5fe5df01f6f4</b></p><a name=\"9c818a37-6525-49bb-bcea-5fe5df01f6f4\"> </a><a name=\"hc9c818a37-6525-49bb-bcea-5fe5df01f6f4\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-condition.html\">CareCondition</a></p></div><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}\">Active</span></p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/condition-category problem-list-item}\">Problem List Item</span></p><p><b>code</b>: <span title=\"Codes:{urn:oid:1.2.208.176.2.21 92caace8-60e3-4861-80ac-6e372a700e1d}\">Problemer med mobilitet og bevægelse</span></p><p><b>subject</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Patient_17911a9f-69ff-4041-8dd0-6fc96864d04b\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0101570001 (use: official))</a></p><p><b>recordedDate</b>: 2021-02-10</p></div>"
+  ] ;
+  fhir:Condition.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ]
+     ]
+  ] ;
+  fhir:Condition.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/condition-category" ] ;
+       fhir:Coding.code [ fhir:value "problem-list-item" ]
+     ]
+  ] ;
+  fhir:Condition.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:Coding.code [ fhir:value "92caace8-60e3-4861-80ac-6e372a700e1d" ] ;
+       fhir:Coding.display [ fhir:value "Problemer med mobilitet og bevægelse" ]
+     ]
+  ] ;
+  fhir:Condition.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b> ;
+     fhir:Reference.reference [ fhir:value "Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b" ]
+  ] ;
+  fhir:Condition.recordedDate [ fhir:value "2021-02-10"^^xsd:date] .
+
+<https://test.fhir.dk/Procedure/442929fc-46ab-446c-80ad-5ab70410f32d> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "442929fc-46ab-446c-80ad-5ab70410f32d"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_442929fc-46ab-446c-80ad-5ab70410f32d\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Procedure 442929fc-46ab-446c-80ad-5ab70410f32d</b></p><a name=\"442929fc-46ab-446c-80ad-5ab70410f32d\"> </a><a name=\"hc442929fc-46ab-446c-80ad-5ab70410f32d\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-completed-intervention.html\">CareCompletedIntervention</a></p></div><p><b>status</b>: Completed</p><p><b>code</b>: <span title=\"Codes:{urn:oid:1.2.208.176.2.21 34b8b9a0-41bf-4dce-88f6-409de21fb175}\">Undersøgelser og måling af værdier</span></p><p><b>subject</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Patient_17911a9f-69ff-4041-8dd0-6fc96864d04b\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0101570001 (use: official))</a></p><p><b>performed</b>: 2021-02-10 13:00:00+0000</p><p><b>reasonReference</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Condition_f8a70023-0688-4a93-9b74-21e5089dc365\">Condition Respirationsproblemer</a></p></div>"
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:Coding.code [ fhir:value "34b8b9a0-41bf-4dce-88f6-409de21fb175" ] ;
+       fhir:Coding.display [ fhir:value "Undersøgelser og måling af værdier" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b> ;
+     fhir:Reference.reference [ fhir:value "Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b" ]
+  ] ;
+  fhir:Procedure.performedDateTime [ fhir:value "2021-02-10T13:00:00Z"^^xsd:dateTime] ;
+  fhir:Procedure.reasonReference [
+     fhir:index 0 ;
+     fhir:link <http://fhir.kl.dk/gateway/Condition/f8a70023-0688-4a93-9b74-21e5089dc365> ;
+     fhir:Reference.reference [ fhir:value "Condition/f8a70023-0688-4a93-9b74-21e5089dc365" ]
+  ] .
+
+<https://test.fhir.dk/Procedure/6e1323cf-d73f-4394-ad4b-4a370c281495> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "6e1323cf-d73f-4394-ad4b-4a370c281495"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_6e1323cf-d73f-4394-ad4b-4a370c281495\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Procedure 6e1323cf-d73f-4394-ad4b-4a370c281495</b></p><a name=\"6e1323cf-d73f-4394-ad4b-4a370c281495\"> </a><a name=\"hc6e1323cf-d73f-4394-ad4b-4a370c281495\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-completed-intervention.html\">CareCompletedIntervention</a></p></div><p><b>status</b>: Completed</p><p><b>code</b>: <span title=\"Codes:{urn:oid:1.2.208.176.2.21 b2634ff3-544b-46e8-8908-b056b3c4e27c}\">Supplerende udredning</span></p><p><b>subject</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Patient_17911a9f-69ff-4041-8dd0-6fc96864d04b\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0101570001 (use: official))</a></p><p><b>performed</b>: 2021-02-10 13:00:00+0000</p><p><b>reasonReference</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Condition_f8a70023-0688-4a93-9b74-21e5089dc365\">Condition Respirationsproblemer</a></p></div>"
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:Coding.code [ fhir:value "b2634ff3-544b-46e8-8908-b056b3c4e27c" ] ;
+       fhir:Coding.display [ fhir:value "Supplerende udredning" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b> ;
+     fhir:Reference.reference [ fhir:value "Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b" ]
+  ] ;
+  fhir:Procedure.performedDateTime [ fhir:value "2021-02-10T13:00:00Z"^^xsd:dateTime] ;
+  fhir:Procedure.reasonReference [
+     fhir:index 0 ;
+     fhir:link <http://fhir.kl.dk/gateway/Condition/f8a70023-0688-4a93-9b74-21e5089dc365> ;
+     fhir:Reference.reference [ fhir:value "Condition/f8a70023-0688-4a93-9b74-21e5089dc365" ]
+  ] .
+
+<https://test.fhir.dk/CarePlan/9a07e8ad-4e71-42c7-a67f-96f5944f51a6> a fhir:CarePlan ;
+  fhir:Resource.id [ fhir:value "9a07e8ad-4e71-42c7-a67f-96f5944f51a6"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"CarePlan_9a07e8ad-4e71-42c7-a67f-96f5944f51a6\"> </a><p class=\"res-header-id\"><b>Generated Narrative: CarePlan 9a07e8ad-4e71-42c7-a67f-96f5944f51a6</b></p><a name=\"9a07e8ad-4e71-42c7-a67f-96f5944f51a6\"> </a><a name=\"hc9a07e8ad-4e71-42c7-a67f-96f5944f51a6\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-planned-intervention.html\">CarePlannedIntervention</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Plan</p><p><b>subject</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Patient_17911a9f-69ff-4041-8dd0-6fc96864d04b\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0101570001 (use: official))</a></p><p><b>period</b>: 2021-02-10 --&gt; (ongoing)</p><blockquote><p><b>activity</b></p><h3>Details</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Code</b></td><td><b>ReasonReference</b></td><td><b>Status</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:{urn:oid:1.2.208.176.2.21 3198a6ba-879c-4d2e-914b-560ba1e0d63a}\">Respirationsbehandling</span></td><td><a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Condition_f8a70023-0688-4a93-9b74-21e5089dc365\">Condition Respirationsproblemer</a></td><td>In Progress</td></tr></table></blockquote></div>"
+  ] ;
+  fhir:CarePlan.status [ fhir:value "active"] ;
+  fhir:CarePlan.intent [ fhir:value "plan"] ;
+  fhir:CarePlan.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b> ;
+     fhir:Reference.reference [ fhir:value "Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b" ]
+  ] ;
+  fhir:CarePlan.period [
+     fhir:Period.start [ fhir:value "2021-02-10"^^xsd:date ]
+  ] ;
+  fhir:CarePlan.activity [
+     fhir:index 0 ;
+     fhir:CarePlan.activity.detail [
+       fhir:CarePlan.activity.detail.code [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+           fhir:Coding.code [ fhir:value "3198a6ba-879c-4d2e-914b-560ba1e0d63a" ] ;
+           fhir:Coding.display [ fhir:value "Respirationsbehandling" ]
+         ]
+       ] ;
+       fhir:CarePlan.activity.detail.reasonReference [
+         fhir:index 0 ;
+         fhir:link <http://fhir.kl.dk/gateway/Condition/f8a70023-0688-4a93-9b74-21e5089dc365> ;
+         fhir:Reference.reference [ fhir:value "Condition/f8a70023-0688-4a93-9b74-21e5089dc365" ]
+       ] ;
+       fhir:CarePlan.activity.detail.status [ fhir:value "in-progress" ]
+     ]
+  ] .
+
+<https://test.fhir.dk/Encounter/6e7188a7-048d-4060-96fe-7ae7b4201739> a fhir:Encounter ;
+  fhir:Resource.id [ fhir:value "6e7188a7-048d-4060-96fe-7ae7b4201739"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_6e7188a7-048d-4060-96fe-7ae7b4201739\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter 6e7188a7-048d-4060-96fe-7ae7b4201739</b></p><a name=\"6e7188a7-048d-4060-96fe-7ae7b4201739\"> </a><a name=\"hc6e7188a7-048d-4060-96fe-7ae7b4201739\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-general-encounter.html\">CareGeneralEncounter</a></p></div><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-HH\">ActCode: HH</a> (home health)</p><p><b>type</b>: <span title=\"Codes:{http://fhir.kl.dk/term/CodeSystem/CareSocialCodes 9f03dfbb-7a97-45a5-94db-d4c3501714a9}\">opfølgning</span></p><p><b>subject</b>: <a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Patient_17911a9f-69ff-4041-8dd0-6fc96864d04b\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0101570001 (use: official))</a></p><p><b>period</b>: 2021-02-12 --&gt; (ongoing)</p><p><b>reasonReference</b>: </p><ul><li><a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Condition_f8a70023-0688-4a93-9b74-21e5089dc365\">Condition Respirationsproblemer</a></li><li><a href=\"Bundle-3c4919f9-aec9-485f-808a-3f9ff6c95786.html#Condition_9c818a37-6525-49bb-bcea-5fe5df01f6f4\">Condition Problemer med mobilitet og bevægelse</a></li></ul></div>"
+  ] ;
+  fhir:Encounter.status [ fhir:value "planned"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "HH" ]
+  ] ;
+  fhir:Encounter.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://fhir.kl.dk/term/CodeSystem/CareSocialCodes" ] ;
+       fhir:Coding.code [ fhir:value "9f03dfbb-7a97-45a5-94db-d4c3501714a9" ] ;
+       fhir:Coding.display [ fhir:value "opfølgning" ]
+     ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:link <http://fhir.kl.dk/gateway/Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b> ;
+     fhir:Reference.reference [ fhir:value "Patient/17911a9f-69ff-4041-8dd0-6fc96864d04b" ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2021-02-12"^^xsd:date ]
+  ] ;
+  fhir:Encounter.reasonReference [
+     fhir:index 0 ;
+     fhir:link <http://fhir.kl.dk/gateway/Condition/f8a70023-0688-4a93-9b74-21e5089dc365> ;
+     fhir:Reference.reference [ fhir:value "Condition/f8a70023-0688-4a93-9b74-21e5089dc365" ]
+  ], [
+     fhir:index 1 ;
+     fhir:link <http://fhir.kl.dk/gateway/Condition/9c818a37-6525-49bb-bcea-5fe5df01f6f4> ;
+     fhir:Reference.reference [ fhir:value "Condition/9c818a37-6525-49bb-bcea-5fe5df01f6f4" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/Bundle/4768772b-67f3-4468-9a2f-ee9a0254a323.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

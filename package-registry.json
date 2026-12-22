@@ -44,16 +44,16 @@
     "canonical" : "http://fhir.kl.dk/gateway",
     "category" : "Clinical Registries",
     "ci-build" : "https://build.fhir.org/ig/hl7dk/kl-gateway/branches/main/",
-    "version-count" : 2,
+    "version-count" : 3,
     "latest" : {
-      "version" : "1.2.0",
-      "date" : "2024-10-31",
-      "path" : "http://fhir.kl.dk/gateway/1.2.0"
+      "version" : "2.0.0",
+      "date" : "2026-12-22",
+      "path" : "http://fhir.kl.dk/gateway/2.0.0"
     },
     "milestone" : {
-      "version" : "1.2.0",
-      "date" : "2024-10-31",
-      "path" : "http://fhir.kl.dk/gateway/1.2.0"
+      "version" : "2.0.0",
+      "date" : "2026-12-22",
+      "path" : "http://fhir.kl.dk/gateway/2.0.0"
     }
   },
   {

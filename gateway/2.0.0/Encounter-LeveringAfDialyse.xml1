@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="LeveringAfDialyse"/>
+  <meta>
+    <profile value="http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter"/>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Encounter LeveringAfDialyse</b></p><a name="LeveringAfDialyse"> </a><a name="hcLeveringAfDialyse"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-klgateway-care-general-encounter.html">CareGeneralEncounter</a></p></div><p><b>basedOnInterventionExtension</b>: <a href="CarePlan-Dialyse.html">CarePlan: status = active; intent = plan; period = 2020-08-14 --&gt; (ongoing)</a></p><p><b>status</b>: Finished</p><p><b>class</b>: <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-HH">ActCode: HH</a> (home health)</p><p><b>type</b>: <span title="Codes:{http://fhir.kl.dk/term/CodeSystem/CareSocialCodes 4530b499-d74b-4d2e-9df9-247047fb231d}">udførelse af indsats</span></p><p><b>subject</b>: <a href="Patient-TestPerson.html">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#2509479989 (use: official))</a></p><p><b>period</b>: 2020-08-16 --&gt; (ongoing)</p></div>
+  </text>
+  <extension url="http://fhir.kl.dk/gateway/StructureDefinition/BasedOnInterventionExtension">
+    <valueReference>
+      <reference value="CarePlan/Dialyse"/>
+    </valueReference>
+  </extension>
+  <status value="finished"/>
+  <class>
+    <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+    <code value="HH"/>
+  </class>
+  <type>
+    <coding>
+      <system value="http://fhir.kl.dk/term/CodeSystem/CareSocialCodes"/>
+      <code value="4530b499-d74b-4d2e-9df9-247047fb231d"/>
+      <display value="udførelse af indsats"/>
+    </coding>
+  </type>
+  <subject>
+    <reference value="Patient/TestPerson"/>
+  </subject>
+  <period>
+    <start value="2020-08-16"/>
+  </period>
+</Encounter>

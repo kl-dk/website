@@ -1,0 +1,418 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>FSIIICareConditions -  v2.0.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+    <link href="assets/css/kl-dk.css" rel="stylesheet"/>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"5.14"}
+    h3,h4,h5,h6{--heading-prefix:"5.14"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+        <div id="hl7-nav">
+          <a id="hl7-logo" no-external="true" href="https://www.kl.dk">
+            <img height="50" alt="Visit KL's website" src="assets/images/KL_logo.png"/>
+          </a>
+        </div>
+        <div id="family-nav">
+          <a id="family-logo" no-external="true" href="http://kl.dk/fhir"><img height="50" alt="Visit KL's FHIR website" src="assets/images/KL-fhir-logo.png"/> </a>
+        </div>        
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold"></span>
+            <br/>
+            <span style="display:inline-block;">2.0.0 - release
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+  <li>
+    <a href="HomecareNew.html">Homecare Examples</a>
+  </li>
+  <li>
+    <a href="NursingNew.html">Nursing Examples</a>
+  </li>
+  <li>
+    <a href="downloads.html">Downloads</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>FSIIICareConditions</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-valueset -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the KL Gateway (v2.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version in its permanent home (it will always be available at this URL).  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.kl.dk/gateway/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="ValueSet-FSIIICareConditions.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-FSIIICareConditions.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-FSIIICareConditions.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">ValueSet: FSIIICareConditions
+
+  </h2>
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">http://fhir.kl.dk/gateway/ValueSet/FSIIICareConditions<button title="Click to copy URL" class="btn-copy" data-clipboard-text="http://fhir.kl.dk/gateway/ValueSet/FSIIICareConditions"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">2.0.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="http://fhir.kl.dk/gateway/ValueSet/FSIIICareConditions|2.0.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-12-22
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">FSIIICareConditions</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<div data-fhir="generated">
+<p>Conditions defined by FSIII for nursing and home care</p>
+
+</div>
+
+
+  <p>
+    <b>References</b>
+  </p>
+  
+<ul>
+ <li><a href="StructureDefinition-klgateway-care-condition.html">CareCondition</a></li>
+</ul>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <a name="definition"> </a>
+
+<!-- Content Logical Definition heading in the fragment -->
+  <h3>Logical Definition (CLD)</h3>
+<div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"></p><a name="FSIIICareConditions"> </a><a name="hcFSIIICareConditions"> </a><p>This value set includes codes based on the following rules:</p>
+<ul><li>Import all the codes that are contained in <a href="ValueSet-ConditionCodesNursing.html">TilstandeKoderSygepleje</a></li>
+<li>Import all the codes that are contained in <a href="ValueSet-ConditionCodesHomeCare.html">TilstandeKoderHjemmepleje</a></li></ul></div>
+
+  <p>&#160;</p>
+  <a name="expansion"> </a>
+  <h3 id="expansion">Expansion</h3>
+
+  <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"/><div style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px"><p>Expansion performed internally based on:</p><ul><li><a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html">codesystem FSIII v3.0.0 (CodeSystem)</a><span class="copy-text-inline"><button data-clipboard-text="urn:oid:1.2.208.176.2.21|3.0.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button></span></li><li><a href="ValueSet-ConditionCodesHomeCare.html">valueset TilstandeKoderHjemmepleje v2.0.0 (ValueSet)</a><span class="copy-text-inline"><button data-clipboard-text="http://fhir.kl.dk/gateway/ValueSet/ConditionCodesHomeCare|2.0.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button></span></li><li><a href="ValueSet-ConditionCodesNursing.html">valueset TilstandeKoderSygepleje v2.0.0 (ValueSet)</a><span class="copy-text-inline"><button data-clipboard-text="http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing|2.0.0" title="Click to Copy URL" class="btn-copy" aria-label="copy"> </button></span></li></ul></div><p>This value set contains 36 concepts</p><table class="codes" data-fhir="generated"><tr><td><b>System</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-651a82a3-ff4b-44c1-89dd-574363b33e02"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-651a82a3-ff4b-44c1-89dd-574363b33e02">651a82a3-ff4b-44c1-89dd-574363b33e02</a></td><td>Problemer med daglige aktiviteter</td><td><div><p>Vælges ved problemer med koordinering og planlægning af daglige aktiviteter.</p>
+<p>Eksempler: Ved behov for hjælp til koordinering og planlægning  af daglige aktiviteter eller ved behov for anden støtte til planlægning og koordinering af dagligdagen.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;651a82a3-ff4b-44c1-89dd-574363b33e02&quot;, &quot;display&quot;: &quot;Problemer med daglige aktiviteter&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;651a82a3-ff4b-44c1-89dd-574363b33e02&quot;/&gt;&lt;display value=&quot;Problemer med daglige aktiviteter&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-92caace8-60e3-4861-80ac-6e372a700e1d"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-92caace8-60e3-4861-80ac-6e372a700e1d">92caace8-60e3-4861-80ac-6e372a700e1d</a></td><td>Problemer med mobilitet og bevægelse</td><td><div><p>Vælges ved problemer med mobilitet, balance og motoriske funktioner.</p>
+<p>Eksempler: Bevægelseshæmning, ufrivillige bevægelser, nedsat muskelstyrke, immobilitet, kontrakturer, faldtendens og balanceproblemer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;92caace8-60e3-4861-80ac-6e372a700e1d&quot;, &quot;display&quot;: &quot;Problemer med mobilitet og bevægelse&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;92caace8-60e3-4861-80ac-6e372a700e1d&quot;/&gt;&lt;display value=&quot;Problemer med mobilitet og bevægelse&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-42b04f2b-3208-4cce-b52a-a5b293ce8846"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-42b04f2b-3208-4cce-b52a-a5b293ce8846">42b04f2b-3208-4cce-b52a-a5b293ce8846</a></td><td>Problemer med vægt</td><td><div><p>Vælges ved problemer med vægt.</p>
+<p>Eksempler: Højt/lavt BMI og uhensigstmæssig(t) vægttab eller vægtstigning.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;42b04f2b-3208-4cce-b52a-a5b293ce8846&quot;, &quot;display&quot;: &quot;Problemer med vægt&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;42b04f2b-3208-4cce-b52a-a5b293ce8846&quot;/&gt;&lt;display value=&quot;Problemer med vægt&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-bc65b137-9f5a-4889-82c2-c6764e5507f0"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-bc65b137-9f5a-4889-82c2-c6764e5507f0">bc65b137-9f5a-4889-82c2-c6764e5507f0</a></td><td>Problemer med ernæring</td><td><div><p>Vælges ved problemer med at indtage en korrekt mængde væske eller optage ernæring og vitaminer/mineraler eller ved ernæringsbetingede stofskifteproblematikker.</p>
+<p>Eksempler: hypo- eller hyperglykæmi, tygge -/synkebesvær, småtspisende og nedsat hudturgor.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bc65b137-9f5a-4889-82c2-c6764e5507f0&quot;, &quot;display&quot;: &quot;Problemer med ernæring&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bc65b137-9f5a-4889-82c2-c6764e5507f0&quot;/&gt;&lt;display value=&quot;Problemer med ernæring&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-1ee0cce8-b082-464a-a19c-808e7cb082eb"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-1ee0cce8-b082-464a-a19c-808e7cb082eb">1ee0cce8-b082-464a-a19c-808e7cb082eb</a></td><td>Problemer med hud og slimhinder</td><td><div><p>Vælges ved problemer med hud og slimhinder, som ikke er sår.</p>
+<p>Eksempler:  Kløe, kradsemærker, udslæt, skællende hud, eksem eller andre fund i hudens/slimhindernes farve og struktur.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;1ee0cce8-b082-464a-a19c-808e7cb082eb&quot;, &quot;display&quot;: &quot;Problemer med hud og slimhinder&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;1ee0cce8-b082-464a-a19c-808e7cb082eb&quot;/&gt;&lt;display value=&quot;Problemer med hud og slimhinder&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-24d20243-e3f1-4258-a4de-450774fea13c"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-24d20243-e3f1-4258-a4de-450774fea13c">24d20243-e3f1-4258-a4de-450774fea13c</a></td><td>Problemer med andre sår</td><td><div><p>Vælges ved traumatiske sår og ved ulcus, der ikke er tryksår eller diabetiske sår.</p>
+<p>Eksempler: Sår som følge af traume samt ulcus, der opstår grundet cirkulatorisk insufficiens eller cancer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;24d20243-e3f1-4258-a4de-450774fea13c&quot;, &quot;display&quot;: &quot;Problemer med andre sår&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;24d20243-e3f1-4258-a4de-450774fea13c&quot;/&gt;&lt;display value=&quot;Problemer med andre sår&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-bb0ea5fa-3462-40de-9047-a16fc4815a47"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-bb0ea5fa-3462-40de-9047-a16fc4815a47">bb0ea5fa-3462-40de-9047-a16fc4815a47</a></td><td>Problemer med tryksår</td><td><div><p>Vælges ved problemer med sår, der er opstået som følge af tryk og/eller shear.</p>
+<p>Eksempler: Tryksår stadie 1-4, hospitalserhvervede tryksår, liggesår.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bb0ea5fa-3462-40de-9047-a16fc4815a47&quot;, &quot;display&quot;: &quot;Problemer med tryksår&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bb0ea5fa-3462-40de-9047-a16fc4815a47&quot;/&gt;&lt;display value=&quot;Problemer med tryksår&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-fea2c964-eee3-485d-9d07-83a750d843e8"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-fea2c964-eee3-485d-9d07-83a750d843e8">fea2c964-eee3-485d-9d07-83a750d843e8</a></td><td>Problemer med diabetisk sår</td><td><div><p>Vælges ved problemer med diabetiske sår.</p>
+<p>Eksempler: Neuropatiske fodsår, eller iskæmiske fodsår forårsaget af type 1 eller type 2 diabetes.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;fea2c964-eee3-485d-9d07-83a750d843e8&quot;, &quot;display&quot;: &quot;Problemer med diabetisk sår&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;fea2c964-eee3-485d-9d07-83a750d843e8&quot;/&gt;&lt;display value=&quot;Problemer med diabetisk sår&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-68dcfecb-3b30-4392-bfb2-325174220323"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-68dcfecb-3b30-4392-bfb2-325174220323">68dcfecb-3b30-4392-bfb2-325174220323</a></td><td>Problemer med kommunikation</td><td><div><p>Vælges ved problemer med at kommunikere mundtligt og skriftligt samt anvende udstyr til kommunikationsformål.</p>
+<p>Eksempler: Nedsat evne til at formulere behov og oplevelser, verbalt eller nonverbalt, gøre sig forståelig, kommunikere og/eller forstå andres kommunikation, anvende udstyr til kommunikationsformål fx telefon, nødkald eller anden teknologi.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;68dcfecb-3b30-4392-bfb2-325174220323&quot;, &quot;display&quot;: &quot;Problemer med kommunikation&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;68dcfecb-3b30-4392-bfb2-325174220323&quot;/&gt;&lt;display value=&quot;Problemer med kommunikation&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-5cc0c081-4b5a-4465-8635-7515768fbadc"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-5cc0c081-4b5a-4465-8635-7515768fbadc">5cc0c081-4b5a-4465-8635-7515768fbadc</a></td><td>Problemer med socialt samvær</td><td><div><p>Vælges ved problemer med at håndtere socialt samvær eller overholde sociale normer.</p>
+<p>Eksempler: Håndtere og etablere socialt samvær herunder aktiviteter i familien, foreninger og andre relationer, interagere med andre eller etablere og opretholde relationer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;5cc0c081-4b5a-4465-8635-7515768fbadc&quot;, &quot;display&quot;: &quot;Problemer med socialt samvær&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;5cc0c081-4b5a-4465-8635-7515768fbadc&quot;/&gt;&lt;display value=&quot;Problemer med socialt samvær&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-b754ce15-4de8-4ac6-8224-57432fd7cd6a"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-b754ce15-4de8-4ac6-8224-57432fd7cd6a">b754ce15-4de8-4ac6-8224-57432fd7cd6a</a></td><td>Problemer med trivsel</td><td><div><p>Vælges ved problemer med psykiske eller psykiatriske symptomer og evnen til at håndtere følelser.</p>
+<p>Eksempler: Vedvarende tristhed, sorg, savn, apati, rastløshed, vrede, ængstelighed, aggressivitet, stress, tankeforstyrrelser, tvangshandlinger.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;b754ce15-4de8-4ac6-8224-57432fd7cd6a&quot;, &quot;display&quot;: &quot;Problemer med trivsel&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;b754ce15-4de8-4ac6-8224-57432fd7cd6a&quot;/&gt;&lt;display value=&quot;Problemer med trivsel&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-f7710e83-a2d3-4c17-bcf6-bd084aec2efb"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-f7710e83-a2d3-4c17-bcf6-bd084aec2efb">f7710e83-a2d3-4c17-bcf6-bd084aec2efb</a></td><td>Problemer med misbrug</td><td><div><p>Vælges ved problemer med vedvarende og skadeligt brug af medicin, alkohol eller stoffer.</p>
+<p>Eksempler: Abstinenssymptomer og psykiske eller sociale følger af et misbrug.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;f7710e83-a2d3-4c17-bcf6-bd084aec2efb&quot;, &quot;display&quot;: &quot;Problemer med misbrug&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;f7710e83-a2d3-4c17-bcf6-bd084aec2efb&quot;/&gt;&lt;display value=&quot;Problemer med misbrug&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-3dac3b51-364e-47c0-a043-15b6d7a6c405"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-3dac3b51-364e-47c0-a043-15b6d7a6c405">3dac3b51-364e-47c0-a043-15b6d7a6c405</a></td><td>Cirkulationsproblemer</td><td><div><p>Vælges ved cirkulationsproblemer og uhensigtsmæssige kredsløbsforstyrelser.</p>
+<p>Eksempler: Bleg og kold hud, ødemer, hypertension, hypotension, hjertearytmier, bradycardi eller takycardi.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;3dac3b51-364e-47c0-a043-15b6d7a6c405&quot;, &quot;display&quot;: &quot;Cirkulationsproblemer&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;3dac3b51-364e-47c0-a043-15b6d7a6c405&quot;/&gt;&lt;display value=&quot;Cirkulationsproblemer&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-dae40f60-8dab-4bd3-ab72-b07d0f278692"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-dae40f60-8dab-4bd3-ab72-b07d0f278692">dae40f60-8dab-4bd3-ab72-b07d0f278692</a></td><td>Respirationsproblemer</td><td><div><p>Vælges ved respirationsproblemer og uhensigtsmæssig vejrtrækning.</p>
+<p>Eksempler: Ændringer i respirationen, nedsat eller manglende hostekraft,  ekspektoratdannelse, cyanose eller nedsat saturation.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;dae40f60-8dab-4bd3-ab72-b07d0f278692&quot;, &quot;display&quot;: &quot;Respirationsproblemer&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;dae40f60-8dab-4bd3-ab72-b07d0f278692&quot;/&gt;&lt;display value=&quot;Respirationsproblemer&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-7dc00935-32e7-46f2-b12a-8d6adfc5ad77"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-7dc00935-32e7-46f2-b12a-8d6adfc5ad77">7dc00935-32e7-46f2-b12a-8d6adfc5ad77</a></td><td>Problemer med seksualitet, køn og kropsopfattelse</td><td><div><p>Vælges ved problemer ift. seksualitet, køn og kropsopfattelse.</p>
+<p>Eksempler: Nedsat, manglende eller øget seksuel lyst, erektionssvigt, impotens, samlejesmerter og ændringer i kropsopfattelse som følge af fx masektomi eller ar.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;7dc00935-32e7-46f2-b12a-8d6adfc5ad77&quot;, &quot;display&quot;: &quot;Problemer med seksualitet, køn og kropsopfattelse&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;7dc00935-32e7-46f2-b12a-8d6adfc5ad77&quot;/&gt;&lt;display value=&quot;Problemer med seksualitet, køn og kropsopfattelse&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-5b6f5ce1-24b0-486d-8bbb-f9711fec92dd"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-5b6f5ce1-24b0-486d-8bbb-f9711fec92dd">5b6f5ce1-24b0-486d-8bbb-f9711fec92dd</a></td><td>Problemer med smerter</td><td><div><p>Vælges ved problemer med smerter.</p>
+<p>Eksempler: Nervesmerter, fantomsmerter,  kroniske, akutte og periodevise smerter.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;5b6f5ce1-24b0-486d-8bbb-f9711fec92dd&quot;, &quot;display&quot;: &quot;Problemer med smerter&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;5b6f5ce1-24b0-486d-8bbb-f9711fec92dd&quot;/&gt;&lt;display value=&quot;Problemer med smerter&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-d80c56ae-e9f6-44e9-bd2d-103e10a7fef2"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-d80c56ae-e9f6-44e9-bd2d-103e10a7fef2">d80c56ae-e9f6-44e9-bd2d-103e10a7fef2</a></td><td>Problemer med sanser</td><td><div><p>Vælges ved problemer med synssans, lugtesans, smagssans, hørelse  og følesans.</p>
+<p>Eksempler: Symptomer på behandlingskrævende øjensygdomme, manglende eller ændret lugte - og smagssans, ændret eller manglende hørelse og ændringer i følesans.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;d80c56ae-e9f6-44e9-bd2d-103e10a7fef2&quot;, &quot;display&quot;: &quot;Problemer med sanser&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;d80c56ae-e9f6-44e9-bd2d-103e10a7fef2&quot;/&gt;&lt;display value=&quot;Problemer med sanser&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-f5a9fb78-bd27-4d98-821a-757cd65fab53"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-f5a9fb78-bd27-4d98-821a-757cd65fab53">f5a9fb78-bd27-4d98-821a-757cd65fab53</a></td><td>Problemer med søvn og hvile</td><td><div><p>Vælges ved hvile - og søvnproblemer.</p>
+<p>Eksempler: Påvirket søvnkvalitet, indslumringsproblemer, utilstrækkelig eller uhensigstsmæssigt søvn - og hvilemønster.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;f5a9fb78-bd27-4d98-821a-757cd65fab53&quot;, &quot;display&quot;: &quot;Problemer med søvn og hvile&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;f5a9fb78-bd27-4d98-821a-757cd65fab53&quot;/&gt;&lt;display value=&quot;Problemer med søvn og hvile&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-6d72e1df-2873-48b2-a59d-6ee355b0e929"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-6d72e1df-2873-48b2-a59d-6ee355b0e929">6d72e1df-2873-48b2-a59d-6ee355b0e929</a></td><td>Problemer med sundhedskompetence</td><td><div><p>Vælges ved problemer med at finde, forstå, vurdere og bruge informationer til at tage beslutninger om sundhed og handle herefter.</p>
+<p>Eksempler: Manglende samarbejde og kontakt med sundhedsvæsenet og utilstrækkelig indsigt i egne helbredsproblemer, sygdomme og behandling.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;6d72e1df-2873-48b2-a59d-6ee355b0e929&quot;, &quot;display&quot;: &quot;Problemer med sundhedskompetence&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;6d72e1df-2873-48b2-a59d-6ee355b0e929&quot;/&gt;&lt;display value=&quot;Problemer med sundhedskompetence&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-e1dcf02e-6df5-487d-b596-3d499545468f"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-e1dcf02e-6df5-487d-b596-3d499545468f">e1dcf02e-6df5-487d-b596-3d499545468f</a></td><td>Problemer med hukommelse</td><td><div><p>Vælges ved problemer med at kunne registrere, lagre og genkalde sig informationer.</p>
+<p>Eksempler: Glemsomhed, forvirring vedrørende tid og sted, vanskelighed med at finde ting.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;e1dcf02e-6df5-487d-b596-3d499545468f&quot;, &quot;display&quot;: &quot;Problemer med hukommelse&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;e1dcf02e-6df5-487d-b596-3d499545468f&quot;/&gt;&lt;display value=&quot;Problemer med hukommelse&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-e671cc6c-a24b-4a50-82bf-8f3f6ab09c9a"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-e671cc6c-a24b-4a50-82bf-8f3f6ab09c9a">e671cc6c-a24b-4a50-82bf-8f3f6ab09c9a</a></td><td>Kognitive problemer</td><td><div><p>Vælges ved problemer med målrettet tænkning samt forstå, ræssonere og reflektere.</p>
+<p>Eksempler: Manglende evne til beslutningstagning, fastlægge rækkefølge af handlinger, lære nye færdigheder, skabe struktur, følelsesregulering.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;e671cc6c-a24b-4a50-82bf-8f3f6ab09c9a&quot;, &quot;display&quot;: &quot;Kognitive problemer&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;e671cc6c-a24b-4a50-82bf-8f3f6ab09c9a&quot;/&gt;&lt;display value=&quot;Kognitive problemer&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-ae911e37-1ed5-4c30-9622-c73640f1c606"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-ae911e37-1ed5-4c30-9622-c73640f1c606">ae911e37-1ed5-4c30-9622-c73640f1c606</a></td><td>Problemer med vandladning</td><td><div><p>Vælges ved problemer med vandladning, kontinens og nyrerne.</p>
+<p>Eksempler: Symptomer på anomaliteter i blærens funktion, væsentlige ændringer i urinens konsistens, lugt og udseende og utilstrækkelig evne  til udskillelse af affaldsstoffer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;ae911e37-1ed5-4c30-9622-c73640f1c606&quot;, &quot;display&quot;: &quot;Problemer med vandladning&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;ae911e37-1ed5-4c30-9622-c73640f1c606&quot;/&gt;&lt;display value=&quot;Problemer med vandladning&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-bc239b8b-119e-41b4-ae53-4a51fb45e001"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-bc239b8b-119e-41b4-ae53-4a51fb45e001">bc239b8b-119e-41b4-ae53-4a51fb45e001</a></td><td>Problemer med mave og tarm</td><td><div><p>Vælges ved problemer med mave og tarm.</p>
+<p>Eksempler: Symptomer på anomaliteter i mave - og tarmfunktion og væsentlige ændringer i afføringens konsistens, lugt, udseende og hyppighed.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bc239b8b-119e-41b4-ae53-4a51fb45e001&quot;, &quot;display&quot;: &quot;Problemer med mave og tarm&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bc239b8b-119e-41b4-ae53-4a51fb45e001&quot;/&gt;&lt;display value=&quot;Problemer med mave og tarm&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-41c201d5-6d3d-4576-b3d2-510a9b105631"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-41c201d5-6d3d-4576-b3d2-510a9b105631">41c201d5-6d3d-4576-b3d2-510a9b105631</a></td><td>Spise og drikke</td><td><div><p>Evnen til og behovet for støtte til at indtage fødevarer og væsker.</p>
+<p>Eksempler: Indtage føde og væske, herunder besvær med at synke og bearbejde føde og væske, at føre mad og drikke til munden.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;41c201d5-6d3d-4576-b3d2-510a9b105631&quot;, &quot;display&quot;: &quot;Spise og drikke&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;41c201d5-6d3d-4576-b3d2-510a9b105631&quot;/&gt;&lt;display value=&quot;Spise og drikke&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-98cfcc91-682e-4777-bfa5-6dcae59ff77f"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-98cfcc91-682e-4777-bfa5-6dcae59ff77f">98cfcc91-682e-4777-bfa5-6dcae59ff77f</a></td><td>Sundhedskompetence</td><td><div><p>Evnen til og behovet for støtte til at finde, forstå, vurdere og bruge informationer til at tage beslutninger om sundhed og handle herefter.</p>
+<p>Eksempler: Hensigtsmæssige kost- og motionsvaner,  samarbejde og kontakt med sundhedsvæsenet, indsigt i eget helbred og behandling.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;98cfcc91-682e-4777-bfa5-6dcae59ff77f&quot;, &quot;display&quot;: &quot;Sundhedskompetence&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;98cfcc91-682e-4777-bfa5-6dcae59ff77f&quot;/&gt;&lt;display value=&quot;Sundhedskompetence&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-feb38b55-c2d7-4d57-99c2-93622eaa0025"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-feb38b55-c2d7-4d57-99c2-93622eaa0025">feb38b55-c2d7-4d57-99c2-93622eaa0025</a></td><td>Personlig pleje</td><td><div><p>Evnen til og behovet for støtte til at udføre hygiejne og soignere sig og holde sig ren.</p>
+<p>Eksempler: Vaske sig, vaske hår, børste tænder, udføre hudpleje, af- og påklædning samt klare toilet.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;feb38b55-c2d7-4d57-99c2-93622eaa0025&quot;, &quot;display&quot;: &quot;Personlig pleje&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;feb38b55-c2d7-4d57-99c2-93622eaa0025&quot;/&gt;&lt;display value=&quot;Personlig pleje&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-293bd85b-d9b4-4e2c-83d9-d3df32ce9d82"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-293bd85b-d9b4-4e2c-83d9-d3df32ce9d82">293bd85b-d9b4-4e2c-83d9-d3df32ce9d82</a></td><td>Indkøb</td><td><div><p>Evnen til og behovet for støtte til at planlægge indkøb og få købt varer.</p>
+<p>Eksempler: Skrive indkøbsseddel, foretage indkøb, bære og stille varer på plads. Bestille og fortage indkøb af fx tøj og sko.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;293bd85b-d9b4-4e2c-83d9-d3df32ce9d82&quot;, &quot;display&quot;: &quot;Indkøb&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;293bd85b-d9b4-4e2c-83d9-d3df32ce9d82&quot;/&gt;&lt;display value=&quot;Indkøb&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-75bfc8db-a220-4801-a8c7-5e968e94d44b"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-75bfc8db-a220-4801-a8c7-5e968e94d44b">75bfc8db-a220-4801-a8c7-5e968e94d44b</a></td><td>Lave mad</td><td><div><p>Evnen til og behovet for støtte til madlavning.</p>
+<p>Eksempler: Planlægge, tilberede og servere enkle eller sammensatte måltider til sig selv, bestille madudbringning.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;75bfc8db-a220-4801-a8c7-5e968e94d44b&quot;, &quot;display&quot;: &quot;Lave mad&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;75bfc8db-a220-4801-a8c7-5e968e94d44b&quot;/&gt;&lt;display value=&quot;Lave mad&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-a7ac8429-513f-43cd-bc69-96a8d0e0f0ff"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-a7ac8429-513f-43cd-bc69-96a8d0e0f0ff">a7ac8429-513f-43cd-bc69-96a8d0e0f0ff</a></td><td>Lave husligt arbejde</td><td><div><p>Evnen til og behovet for støtte til husligt arbejde og opgaver i hjemmet.</p>
+<p>Eksempler: Holde bolig ren og ryddelig, vaske tøj og tørre tøj.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;a7ac8429-513f-43cd-bc69-96a8d0e0f0ff&quot;, &quot;display&quot;: &quot;Lave husligt arbejde&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;a7ac8429-513f-43cd-bc69-96a8d0e0f0ff&quot;/&gt;&lt;display value=&quot;Lave husligt arbejde&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-d39cd035-eb12-4a18-8a68-f43d4c0c62ef"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-d39cd035-eb12-4a18-8a68-f43d4c0c62ef">d39cd035-eb12-4a18-8a68-f43d4c0c62ef</a></td><td>Forflytte sig</td><td><div><p>Evnen til og behovet for støtte til at flytte sin krop mellem forskellige sidde -eller liggeflader.</p>
+<p>Eksempler: Flytte sig i sengen, mellem seng, stol, toilet og/eller kørestol.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;d39cd035-eb12-4a18-8a68-f43d4c0c62ef&quot;, &quot;display&quot;: &quot;Forflytte sig&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;d39cd035-eb12-4a18-8a68-f43d4c0c62ef&quot;/&gt;&lt;display value=&quot;Forflytte sig&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-d8aa5f09-cd9c-4996-a853-1c95ee98f25c"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-d8aa5f09-cd9c-4996-a853-1c95ee98f25c">d8aa5f09-cd9c-4996-a853-1c95ee98f25c</a></td><td>Mobilitet og bevægelse</td><td><div><p>Evnen til og behovet for støtte til at bevæge sig omkring indendørs og udendørs samt løfte, bære og flytte ting.</p>
+<p>Eksempler: Gå og færden indendørs og udendørs, gå på trapper,  anvende transportmidler, løfte, håndtere og bære ting, som en del af hverdagslivet.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;d8aa5f09-cd9c-4996-a853-1c95ee98f25c&quot;, &quot;display&quot;: &quot;Mobilitet og bevægelse&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;d8aa5f09-cd9c-4996-a853-1c95ee98f25c&quot;/&gt;&lt;display value=&quot;Mobilitet og bevægelse&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-08267627-cf37-49e9-ae2a-4cafdca51ba0"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-08267627-cf37-49e9-ae2a-4cafdca51ba0">08267627-cf37-49e9-ae2a-4cafdca51ba0</a></td><td>Kommunikation</td><td><div><p>Evnen til og behovet for støtte til at kommunikere mundtligt og skriftligt samt anvende udstyr til kommunikationsformål.</p>
+<p>Eksempler: Udtrykke mundtlige og skriftlige meddelelser, anvende udstyr til kommunikationsformål fx telefon, nødkald, skærmbesøg samt anden teknologi.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;08267627-cf37-49e9-ae2a-4cafdca51ba0&quot;, &quot;display&quot;: &quot;Kommunikation&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;08267627-cf37-49e9-ae2a-4cafdca51ba0&quot;/&gt;&lt;display value=&quot;Kommunikation&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-a3ac7928-77c9-425c-a7f1-1248a3764d0a"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-a3ac7928-77c9-425c-a7f1-1248a3764d0a">a3ac7928-77c9-425c-a7f1-1248a3764d0a</a></td><td>Hukommelse</td><td><div><p>Evnen til og behovet for støtte til at huske, lagre og genkalde informationer efter behov.</p>
+<p>Eksempler: Huske information, der er gemt i både kortids- og langtidshukommelsen, huske aftaler, steder og personer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;a3ac7928-77c9-425c-a7f1-1248a3764d0a&quot;, &quot;display&quot;: &quot;Hukommelse&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;a3ac7928-77c9-425c-a7f1-1248a3764d0a&quot;/&gt;&lt;display value=&quot;Hukommelse&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-d7687a4e-d848-4931-940e-8ef338eb3f85"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-d7687a4e-d848-4931-940e-8ef338eb3f85">d7687a4e-d848-4931-940e-8ef338eb3f85</a></td><td>Kognitive funktioner</td><td><div><p>Evnen til og behovet for støtte til kompleks målrettet tænkning samt forstå, ræsonnere, reflektere.</p>
+<p>Eksempler: Beslutningstagen, fastlægge rækkefølge af handlinger, lære nye færdigheder, skabe struktur, følelsesregulering, impulskontrol.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;d7687a4e-d848-4931-940e-8ef338eb3f85&quot;, &quot;display&quot;: &quot;Kognitive funktioner&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;d7687a4e-d848-4931-940e-8ef338eb3f85&quot;/&gt;&lt;display value=&quot;Kognitive funktioner&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-ea9d19bc-d513-4f4b-936f-8f0a405ae134"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-ea9d19bc-d513-4f4b-936f-8f0a405ae134">ea9d19bc-d513-4f4b-936f-8f0a405ae134</a></td><td>Trivsel</td><td><div><p>Evnen til og behovet for støtte til håndtering af egen livssituation og følelser forbundet hermed.</p>
+<p>Eksempler: Sorg, ensomhed, nedgang i generel trivsel, mistrivsel og andre udfordringer.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;ea9d19bc-d513-4f4b-936f-8f0a405ae134&quot;, &quot;display&quot;: &quot;Trivsel&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;ea9d19bc-d513-4f4b-936f-8f0a405ae134&quot;/&gt;&lt;display value=&quot;Trivsel&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-urn:oid:1.2.208.176.2.21-ff8312dc-442a-43f8-831a-faa18918c1ee"> </a><code>urn:oid:1.2.208.176.2.21</code></td><td style="white-space:nowrap">  <a href="http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-ff8312dc-442a-43f8-831a-faa18918c1ee">ff8312dc-442a-43f8-831a-faa18918c1ee</a></td><td>Energi og handlekraft</td><td><div><p>Evnen til og behovet for støtte til at kunne igangsætte en aktivitet og afslutte den.</p>
+<p>Eksempler: Energiforvaltning, tage initiativ,  omsætte tanke eller følelse til handling, tage initiativ til at igangsætte en aktivitet.</p>
+</div></td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;urn:oid:1.2.208.176.2.21&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;ff8312dc-442a-43f8-831a-faa18918c1ee&quot;, &quot;display&quot;: &quot;Energi og handlekraft&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;urn:oid:1.2.208.176.2.21&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;ff8312dc-442a-43f8-831a-faa18918c1ee&quot;/&gt;&lt;display value=&quot;Energi og handlekraft&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Description of the above table(s)</a>.
+  </p>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2021+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.kl.dk">KL</a>.  
+          Package kl.dk.fhir.gateway#2.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-22 17:32:00 +0100">
+    2026-12-22
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -1,0 +1,9 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-111",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/80dd82e7-d34d-4d7b-aba3-d750ff7bcde7-111",
+  "name" : "IntersectionObservationCategoryCodesAndObservationCategoryCodes",
+  "title" : "Intersection of Observation Category Codes And Observation Category Codes",
+  "status" : "draft",
+  "date" : "2026-12-22T17:34:24+01:00"
+}

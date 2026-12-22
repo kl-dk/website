@@ -1,15 +1,16 @@
 {
   "resourceType" : "ImplementationGuide",
   "id" : "kl.dk.fhir.gateway",
+  "language" : "en",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide kl.dk.fhir.gateway</b></p><a name=\"kl.dk.fhir.gateway\"> </a><a name=\"hckl.dk.fhir.gateway\"> </a><a name=\"kl.dk.fhir.gateway-en-US\"> </a><h2>KLGateway</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway</pre></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide kl.dk.fhir.gateway</b></p><a name=\"kl.dk.fhir.gateway\"> </a><a name=\"hckl.dk.fhir.gateway\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: en</p></div><h2>KLGateway</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway</pre></div>"
   },
   "url" : "http://fhir.kl.dk/gateway/ImplementationGuide/kl.dk.fhir.gateway",
-  "version" : "1.2.0",
+  "version" : "2.0.0",
   "name" : "KLGateway",
   "status" : "active",
-  "date" : "2024-10-31T19:21:51+01:00",
+  "date" : "2026-12-22T17:38:03+01:00",
   "publisher" : "KL",
   "contact" : [{
     "name" : "KL",
@@ -29,7 +30,7 @@
     }],
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "6.0.2"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7ext",
@@ -39,299 +40,24 @@
     }],
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.1.0"
+    "version" : "5.4.1"
   },
   {
     "id" : "hl7_fhir_dk_core",
     "uri" : "http://hl7.dk/fhir/core/ImplementationGuide/hl7.fhir.dk.core",
     "packageId" : "hl7.fhir.dk.core",
-    "version" : "3.2.0"
+    "version" : "3.8.0"
   },
   {
     "id" : "kl_dk_fhir_term",
     "uri" : "http://fhir.kl.dk/term/ImplementationGuide/kl.dk.fhir.term",
     "packageId" : "kl.dk.fhir.term",
-    "version" : "2.2.0"
+    "version" : "3.0.0"
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2021+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "release"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://fhir.kl.dk/gateway/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools#0.2.0"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -391,7 +117,7 @@
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -402,11 +128,33 @@
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -607,6 +355,17 @@
         "valueString" : "true"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "i18n-default-lang"
+      },
+      {
+        "url" : "value",
+        "valueString" : "en"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     }],
     "resource" : [{
       "extension" : [{
@@ -617,7 +376,7 @@
         "reference" : "StructureDefinition/BasedOnInterventionExtension"
       },
       "name" : "basedOnInterventionExtension",
-      "description" : "Extension for pointing to the intervention describing why this encounter is taking place (will be part of R5 and comming FHIR versions without needing the extension)",
+      "description" : "Extension for pointing to the intervention describing why this encounter is taking place (will be part of R5 and coming FHIR versions without needing the extension)",
       "exampleBoolean" : false
     },
     {
@@ -630,18 +389,6 @@
       },
       "name" : "CareCitizen",
       "description" : "Administrative information about a citizen receiving care or care related services.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/klgateway-care-citizens-own-observation"
-      },
-      "name" : "CareCitizensOwnObservation",
-      "description" : "Measurements and simple assertions made about a patient by the patient.",
       "exampleBoolean" : false
     },
     {
@@ -677,43 +424,7 @@
         "reference" : "StructureDefinition/klgateway-care-delivery-report"
       },
       "name" : "CareDeliveryReport",
-      "description" : "Deliver report to deliver for each citizen.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/klgateway-care-encounter"
-      },
-      "name" : "CareEncounter",
-      "description" : "Encounter for following up on conditions, care plans, or observations.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/klgateway-care-finding-context-at-risk-extension"
-      },
-      "name" : "CareFindingContextAtRiskExtension",
-      "description" : "Context at risk for a given matter of interest given as a condition code.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/klgateway-care-follow-up-encounter-extension"
-      },
-      "name" : "CareFollowUpEncounterExtension",
-      "description" : "Encounter for following up on this information.",
+      "description" : "Delivery report to deliver for each citizen.",
       "exampleBoolean" : false
     },
     {
@@ -725,7 +436,7 @@
         "reference" : "StructureDefinition/klgateway-care-follow-up-observation"
       },
       "name" : "CareFollowUpObservation",
-      "description" : "Structured result or outcome of a follow up.",
+      "description" : "Structured result or outcome of a follow-up.",
       "exampleBoolean" : false
     },
     {
@@ -770,18 +481,6 @@
         "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/klgateway-care-matter-of-interest-observation"
-      },
-      "name" : "CareMatterOfInterestObservation",
-      "description" : "Matter or area of interest in relation to the care of the citizen.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      }],
-      "reference" : {
         "reference" : "StructureDefinition/klgateway-care-planned-intervention"
       },
       "name" : "CarePlannedIntervention",
@@ -794,10 +493,10 @@
         "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "Bundle/3304e5f8-4b3f-4c19-8c68-e36c573f3f98"
+        "reference" : "Bundle/DeceasedReportWithoutPeriodEnd"
       },
-      "name" : "DeliveryReport-JensHansen-1",
-      "description" : "Reporting of Jens Hansen after first encounter with Home Care Assessor at the hospital",
+      "name" : "DeceasedReportWithoutPeriodEnd",
+      "description" : "Delivery report for deceased citizen with planned intervention lacking period.end (violates invariant)",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
     },
     {
@@ -806,10 +505,10 @@
         "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "Bundle/b1c5348b-fe9f-4afc-96ff-8c42b6c6c7ff"
+        "reference" : "Bundle/DeceasedReportWithPeriodEnd"
       },
-      "name" : "DeliveryReport-JensHansen-2",
-      "description" : "Reporting of Jens Hansen after second encounter with Home Care Assessor updating follow-up date",
+      "name" : "DeceasedReportWithPeriodEnd",
+      "description" : "Delivery report for deceased citizen with planned intervention having period.end (complies with invariant)",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
     },
     {
@@ -822,18 +521,6 @@
       },
       "name" : "DeliveryReport-JensHansen-2",
       "description" : "Reporting of Jens Hansen after second encounter with Home Care Assessor updating follow-up date",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/643c3e42-ab90-4354-9b98-f01b4740d3d9"
-      },
-      "name" : "DeliveryReport-JensHansen-3",
-      "description" : "Reporting of Jens Hansen after first encounter with Home Care Assessor at the hospital",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
     },
     {
@@ -878,34 +565,10 @@
         "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "Bundle/d54206de-c95b-4c53-9517-6eb155dca99a"
-      },
-      "name" : "DeliveryReport-PeterOlsen-1",
-      "description" : "Reporting of Peter Olsen after first encounter with the Acute Team",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
         "reference" : "Bundle/4768772b-67f3-4468-9a2f-ee9a0254a323"
       },
       "name" : "DeliveryReport-PeterOlsen-1",
       "description" : "Reporting of Peter Olsen after first encounter with the Acute Team",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/abc81b1f-b3ba-41f0-9f4b-2fc4df5aaabb"
-      },
-      "name" : "DeliveryReport-PeterOlsen-2",
-      "description" : "Reporting of Peter Olsen after second encounter with the Acute Team",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
     },
     {
@@ -926,34 +589,10 @@
         "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "Bundle/0c1112c3-77b5-4d85-965c-0c26228ec7ef"
-      },
-      "name" : "DeliveryReport-PeterOlsen-3",
-      "description" : "Reporting of Peter Olsen after third encounter with the Acute Team",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
         "reference" : "Bundle/3c4919f9-aec9-485f-808a-3f9ff6c95786"
       },
       "name" : "DeliveryReport-PeterOlsen-3",
       "description" : "Reporting of Peter Olsen after third encounter with the Acute Team",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/374484d0-00cb-4b63-94d1-a0d984afc339"
-      },
-      "name" : "DeliveryReport-PeterOlsen-4",
-      "description" : "Reporting of Peter Olsen after first encounter with home nursing",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
     },
     {
@@ -974,34 +613,10 @@
         "valueString" : "Bundle"
       }],
       "reference" : {
-        "reference" : "Bundle/cc93afc5-7849-4895-84eb-00bb5c129c0b"
-      },
-      "name" : "DeliveryReport-PeterOlsen-5",
-      "description" : "Reporting of Peter Olsen after second encounter with home nursing",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
         "reference" : "Bundle/616ce3ef-b7e8-46e1-aefc-ff5bde81b153"
       },
       "name" : "DeliveryReport-PeterOlsen-5",
       "description" : "Reporting of Peter Olsen after second encounter with home nursing",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      }],
-      "reference" : {
-        "reference" : "Bundle/1652f2a9-510a-4cd3-8fc4-8b69d0ffedae"
-      },
-      "name" : "DeliveryReport-PeterOlsen-6",
-      "description" : "Reporting of Peter Olsen after first encounter with training",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-delivery-report"
     },
     {
@@ -1039,42 +654,6 @@
       "name" : "Dialyse",
       "description" : "Planned intervention doing dialysis according to FSIII on the test person",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/DialyseFortsaettes"
-      },
-      "name" : "DialyseFortsaettes",
-      "description" : "Follow-up observation documenting that the planned intervention on dialysis should be continued for the test person",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/EgensomsorgBegraensninger"
-      },
-      "name" : "EgensomsorgBegraensninger",
-      "description" : "An observation that self-care is an area that is a matter of interest regarding the test person",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-matter-of-interest-observation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/EgensomsorgBegraensningerOmkringKropspleje"
-      },
-      "name" : "EgensomsorgBegraensningerOmkringKropspleje",
-      "description" : "An observation that self-care is an area that is a matter of interest regarding the test person with potential problems around bodily care",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-matter-of-interest-observation"
     },
     {
       "extension" : [{
@@ -1130,10 +709,34 @@
         "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "ValueSet/FSIIICareMatterOfInterests"
+        "reference" : "ValueSet/SeveritiesFSIII"
       },
-      "name" : "FSIIICareMatterOfInterests",
-      "description" : "Matters of Interests (areas) defined by FSIII for nursing and home care",
+      "name" : "FunktionsevneniveauFSIII",
+      "description" : "Severities related to conditions in FSIII home care (funktionsniveau)",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/KLGatewayCareEncounterTypes"
+      },
+      "name" : "GatewayKontaktTyper",
+      "description" : "Values for encounter types used in the gateway",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/HomeCareInterventionsFSIII"
+      },
+      "name" : "HjemmeplejeIndsatserFSIII",
+      "description" : "Home Care Interventions as described by FSIII",
       "exampleBoolean" : false
     },
     {
@@ -1146,18 +749,6 @@
       },
       "name" : "klgateway",
       "description" : "The Care Gateway (henceforth gateway) is a service that recieves care delivery reports from the municipalities and asynchronously forwards them other data sources such as FLIS and SEI2. Care delivery reports follows the FHIR format specified in the KL-Gateway FHIR Implementation Guide (IG).",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/KLGatewayCareMatterOfInterestValues"
-      },
-      "name" : "KLGatewayCareMatterOfInterestValues",
-      "description" : "Values of Matters of Interests (areas)",
       "exampleBoolean" : false
     },
     {
@@ -1211,26 +802,14 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Encounter"
+        "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "Encounter/NaesteOpfoelgningsdato"
+        "reference" : "ValueSet/FollowUpCodesFSIII"
       },
-      "name" : "NaesteOpfoelgningsdato",
-      "description" : "Encounter documenting the next date for a follow-up",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-encounter"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/OpleverIkkeBegraensningerMedVaskeSig"
-      },
-      "name" : "OpleverIkkeBegraensningerMedVaskeSig",
-      "description" : "Citizens own observation regarding the importance of the limitations on the ability to wash himself",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizens-own-observation"
+      "name" : "OpfølgningKoderFSIII",
+      "description" : "Follow-up codes used in FSIII",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1247,26 +826,14 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
+        "valueString" : "Condition"
       }],
       "reference" : {
-        "reference" : "Observation/PersonligHygiejneFortsaettes"
+        "reference" : "Condition/PersonligPlejeLetteBegraensninger"
       },
-      "name" : "PersonligHygiejneFortsaettes",
-      "description" : "Follow-up observation documenting that the planned intervention on personal hygiene should be continued for the test person",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/PersonligPlejeFortsaettes"
-      },
-      "name" : "PersonligPlejeFortsaettes",
-      "description" : "Follow-up observation documenting that focus on personal care should be continued for the test person",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"
+      "name" : "PersonligPlejeLetteBegraensninger",
+      "description" : "Assessed ability for the test person to wash himself",
+      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"
     },
     {
       "extension" : [{
@@ -1274,9 +841,9 @@
         "valueString" : "Condition"
       }],
       "reference" : {
-        "reference" : "Condition/ProblemerMedPersonligPleje"
+        "reference" : "Condition/ProblemerMedDagligeAktiviteter"
       },
-      "name" : "ProblemerMedPersonligPleje",
+      "name" : "ProblemerMedDagligeAktiviteter",
       "description" : "Assessed ability for the test person to perform personal care",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"
     },
@@ -1291,6 +858,18 @@
       "name" : "Saarbehandling",
       "description" : "Completed intervention doing wound treatment according to FSIII on the test person",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-completed-intervention"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/NursingInterventionsFSIII"
+      },
+      "name" : "SygeplejeIndsatserFSIII",
+      "description" : "Nursing interventions as described by FSIII",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1343,14 +922,38 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
+        "valueString" : "CarePlan"
       }],
       "reference" : {
-        "reference" : "Observation/UdfoererSelvVaskeSig"
+        "reference" : "CarePlan/TidsafgraensetPlads"
       },
-      "name" : "UdfoererSelvVaskeSig",
-      "description" : "Citizens own observation regarding abililty to wash himself",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-citizens-own-observation"
+      "name" : "TidsafgraensetPlads",
+      "description" : "Planned intervention for a time-limited temporary stay (Tidsafgrænset plads under Ældrelovsindsats) according to FSIII on the test person",
+      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-planned-intervention"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ConditionCodesHomeCare"
+      },
+      "name" : "TilstandeKoderHjemmepleje",
+      "description" : "Danish municipality home care condition codes (funktionsevnetilstande)",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/ConditionCodesNursing"
+      },
+      "name" : "TilstandeKoderSygepleje",
+      "description" : "Danish municipality nursing condition codes",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1363,98 +966,27 @@
       "name" : "VaskeSigFortsaettes",
       "description" : "Follow-up observation documenting that focus on ability to wash himself should be continued for the test person",
       "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-follow-up-observation"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      }],
-      "reference" : {
-        "reference" : "Condition/VaskeSigLetteBegraensninger"
-      },
-      "name" : "VaskeSigLetteBegraensninger",
-      "description" : "Assessed ability for the test person to wash himself",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      }],
-      "reference" : {
-        "reference" : "Condition/VaskeSigLetteBegraensningerNy"
-      },
-      "name" : "VaskeSigLetteBegraensningerNy",
-      "description" : "Assessed ability for the test person to wash himself - new way of defining followUp Encounter",
-      "exampleCanonical" : "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-condition"
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "Homecare.html"
-        }],
-        "nameUrl" : "Homecare.html",
-        "title" : "Homecare",
-        "generation" : "markdown"
-      },
-      {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "HomecareNew.html"
-        }],
         "nameUrl" : "HomecareNew.html",
         "title" : "Homecare New",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "indexOld.html"
-        }],
-        "nameUrl" : "indexOld.html",
-        "title" : "Index Old",
-        "generation" : "markdown"
-      },
-      {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "Nursing.html"
-        }],
-        "nameUrl" : "Nursing.html",
-        "title" : "Nursing",
-        "generation" : "markdown"
-      },
-      {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "NursingNew.html"
-        }],
         "nameUrl" : "NursingNew.html",
         "title" : "Nursing New",
         "generation" : "markdown"
@@ -1510,7 +1042,7 @@
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

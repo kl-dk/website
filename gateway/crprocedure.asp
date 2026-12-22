@@ -16,15 +16,15 @@
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/gateway/Procedure-"+id+".xml");
   else if (id == "Saarbehandling")
-    Response.Redirect("http://fhir.kl.dk/gateway/1.2.0/Procedure-Saarbehandling.html");
+    Response.Redirect("https://fhir.kl.dk/gateway/2.0.0/Procedure-Saarbehandling.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/gateway/Procedure.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from 2.0-milestone\output\crprocedure.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \gateway\crprocedure.asp) .
 </body>
 </html>

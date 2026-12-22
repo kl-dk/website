@@ -7,44 +7,52 @@
 
 <http://fhir.kl.dk/gateway/Encounter/LeveringAfDialyse> a fhir:Encounter ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "LeveringAfDialyse"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter"^^xsd:anyURI ;
+  fhir:Resource.id [ fhir:value "LeveringAfDialyse"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter" ;
+       fhir:index 0 ;
        fhir:link <http://fhir.kl.dk/gateway/StructureDefinition/klgateway-care-general-encounter>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "extensions" ] ;
-     fhir:div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Encounter LeveringAfDialyse</b></p><a name=\"LeveringAfDialyse\"> </a><a name=\"hcLeveringAfDialyse\"> </a><a name=\"LeveringAfDialyse-en-US\"> </a><p><b>basedOnInterventionExtension</b>: <a href=\"CarePlan-Dialyse.html\">CarePlan: status = active; intent = plan; period = 2020-08-14 --&gt; (ongoing)</a></p><p><b>status</b>: Finished</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/5.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-HH\">ActCode HH</a>: home health</p><p><b>type</b>: <span title=\"Codes:{http://fhir.kl.dk/term/CodeSystem/CareSocialCodes 784275f1-6822-4a88-b361-d958007d5253}\">udførelse af planlagt indsats</span></p><p><b>subject</b>: <a href=\"Patient-TestPerson.html\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#0101010101 (use: official, ))</a></p><p><b>period</b>: 2020-08-16 --&gt; (ongoing)</p></div>"
-  ] ; # 
-  fhir:extension ( [
-     fhir:url [ fhir:v "http://fhir.kl.dk/gateway/StructureDefinition/BasedOnInterventionExtension"^^xsd:anyURI ] ;
-     fhir:value [
-       a fhir:Reference ;
-       fhir:link <http://fhir.kl.dk/gateway/CarePlan/Dialyse> ;
-       fhir:reference [ fhir:v "CarePlan/Dialyse" ]
      ]
-  ] ) ; # 
-  fhir:status [ fhir:v "finished"] ; # 
-  fhir:class [
-     fhir:system [ fhir:v "http://terminology.hl7.org/CodeSystem/v3-ActCode"^^xsd:anyURI ] ;
-     fhir:code [ fhir:v "HH" ]
-  ] ; # 
-  fhir:type ( [
-     fhir:coding ( [
-       fhir:system [ fhir:v "http://fhir.kl.dk/term/CodeSystem/CareSocialCodes"^^xsd:anyURI ] ;
-       fhir:code [ fhir:v "784275f1-6822-4a88-b361-d958007d5253" ] ;
-       fhir:display [ fhir:v "udførelse af planlagt indsats" ]
-     ] )
-  ] ) ; # 
-  fhir:subject [
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Encounter LeveringAfDialyse</b></p><a name=\"LeveringAfDialyse\"> </a><a name=\"hcLeveringAfDialyse\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-klgateway-care-general-encounter.html\">CareGeneralEncounter</a></p></div><p><b>basedOnInterventionExtension</b>: <a href=\"CarePlan-Dialyse.html\">CarePlan: status = active; intent = plan; period = 2020-08-14 --&gt; (ongoing)</a></p><p><b>status</b>: Finished</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-HH\">ActCode: HH</a> (home health)</p><p><b>type</b>: <span title=\"Codes:{http://fhir.kl.dk/term/CodeSystem/CareSocialCodes 4530b499-d74b-4d2e-9df9-247047fb231d}\">udførelse af indsats</span></p><p><b>subject</b>: <a href=\"Patient-TestPerson.html\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#2509479989 (use: official))</a></p><p><b>period</b>: 2020-08-16 --&gt; (ongoing)</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://fhir.kl.dk/gateway/StructureDefinition/BasedOnInterventionExtension" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <http://fhir.kl.dk/gateway/CarePlan/Dialyse> ;
+       fhir:Reference.reference [ fhir:value "CarePlan/Dialyse" ]
+     ]
+  ] ;
+  fhir:Encounter.status [ fhir:value "finished"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "HH" ]
+  ] ;
+  fhir:Encounter.type [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://fhir.kl.dk/term/CodeSystem/CareSocialCodes" ] ;
+       fhir:Coding.code [ fhir:value "4530b499-d74b-4d2e-9df9-247047fb231d" ] ;
+       fhir:Coding.display [ fhir:value "udførelse af indsats" ]
+     ]
+  ] ;
+  fhir:Encounter.subject [
      fhir:link <http://fhir.kl.dk/gateway/Patient/TestPerson> ;
-     fhir:reference [ fhir:v "Patient/TestPerson" ]
-  ] ; # 
-  fhir:period [
-     fhir:start [ fhir:v "2020-08-16"^^xsd:date ]
-  ] . # 
+     fhir:Reference.reference [ fhir:value "Patient/TestPerson" ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2020-08-16"^^xsd:date ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/Encounter/LeveringAfDialyse.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

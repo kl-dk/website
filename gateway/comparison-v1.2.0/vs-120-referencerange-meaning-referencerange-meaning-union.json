@@ -1,0 +1,9 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e339ff60-acb7-469b-aa81-2f2170fa14fe-122",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e339ff60-acb7-469b-aa81-2f2170fa14fe-122",
+  "name" : "UnionObservationReferenceRangeMeaningCodesAndObservationReferenceRangeMeaningCodes",
+  "title" : "Union of Observation Reference Range Meaning Codes And Observation Reference Range Meaning Codes",
+  "status" : "draft",
+  "date" : "2026-12-22T17:39:23+01:00"
+}

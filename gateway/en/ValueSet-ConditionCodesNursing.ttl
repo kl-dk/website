@@ -1,0 +1,152 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ConditionCodesNursing"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet ConditionCodesNursing</b></p><a name=\"ConditionCodesNursing\"> </a><a name=\"hcConditionCodesNursing\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-fa6aa904-d06e-4029-b4c4-13ead04ace27\">fa6aa904-d06e-4029-b4c4-13ead04ace27</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-55670b1e-7a36-46b2-8712-b7536237f22d\">55670b1e-7a36-46b2-8712-b7536237f22d</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-25dcedb3-7149-4ef9-a2c3-be30267441fb\">25dcedb3-7149-4ef9-a2c3-be30267441fb</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-1bb534f3-e526-41a9-b9c3-6157ea19c915\">1bb534f3-e526-41a9-b9c3-6157ea19c915</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-3f00a76f-8e7b-4b13-80cc-f2ceef4e51d1\">3f00a76f-8e7b-4b13-80cc-f2ceef4e51d1</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-5bfe4bda-2358-41da-946e-1fdaa33d5fe8\">5bfe4bda-2358-41da-946e-1fdaa33d5fe8</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-01150cdb-6098-48ce-bb61-60967f6bcc37\">01150cdb-6098-48ce-bb61-60967f6bcc37</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-cc377732-7f14-49b7-8940-1aa07b8884e7\">cc377732-7f14-49b7-8940-1aa07b8884e7</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-94e9c867-fbc8-4d35-8596-e6b8765b12e8\">94e9c867-fbc8-4d35-8596-e6b8765b12e8</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-8c539fd9-7f31-4b4e-8b30-8298c8ab640f\">8c539fd9-7f31-4b4e-8b30-8298c8ab640f</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-9162d29a-1c7f-4585-8145-8fb4f1a999e3\">9162d29a-1c7f-4585-8145-8fb4f1a999e3</a></li><li>Include codes from<a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to 3.0.0, the version found through the package references\"> version ?3.0.0</span> where concept  descends from <a href=\"http://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html#FSIII-045fa500-35b0-46b7-97dd-adb60888a8ea\">045fa500-35b0-46b7-97dd-adb60888a8ea</a></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing"] ;
+  fhir:ValueSet.version [ fhir:value "2.0.0"] ;
+  fhir:ValueSet.name [ fhir:value "ConditionCodesNursing"] ;
+  fhir:ValueSet.title [ fhir:value "TilstandeKoderSygepleje"] ;
+  fhir:ValueSet.status [ fhir:value "active"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-22T17:38:03+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "KL"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "KL" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.kl.dk" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Danish municipality nursing condition codes"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "fa6aa904-d06e-4029-b4c4-13ead04ace27" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "55670b1e-7a36-46b2-8712-b7536237f22d" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "25dcedb3-7149-4ef9-a2c3-be30267441fb" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "1bb534f3-e526-41a9-b9c3-6157ea19c915" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "3f00a76f-8e7b-4b13-80cc-f2ceef4e51d1" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "5bfe4bda-2358-41da-946e-1fdaa33d5fe8" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "01150cdb-6098-48ce-bb61-60967f6bcc37" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "cc377732-7f14-49b7-8940-1aa07b8884e7" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "94e9c867-fbc8-4d35-8596-e6b8765b12e8" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "8c539fd9-7f31-4b4e-8b30-8298c8ab640f" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "9162d29a-1c7f-4585-8145-8fb4f1a999e3" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "045fa500-35b0-46b7-97dd-adb60888a8ea" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/gateway/ValueSet/ConditionCodesNursing.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

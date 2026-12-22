@@ -1,0 +1,9 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "e339ff60-acb7-469b-aa81-2f2170fa14fe-3",
+  "url" : "http://hl7.org/fhir/comparison/CodeSystem/e339ff60-acb7-469b-aa81-2f2170fa14fe-3",
+  "name" : "IntersectionLocallyDefinedInterventionsAndLocallyDefinedInterventions",
+  "title" : "Intersection of LocallyDefinedInterventions And LocallyDefinedInterventions",
+  "status" : "active",
+  "date" : "2026-12-22T17:39:23+01:00"
+}
