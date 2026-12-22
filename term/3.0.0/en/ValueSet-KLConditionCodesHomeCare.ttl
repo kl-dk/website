@@ -1,0 +1,80 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/term/ValueSet/KLConditionCodesHomeCare> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "KLConditionCodesHomeCare"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet KLConditionCodesHomeCare</b></p><a name=\"KLConditionCodesHomeCare\"> </a><a name=\"hcKLConditionCodesHomeCare\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href=\"CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?3.0.0</span> where concept  descends from <a href=\"CodeSystem-FSIII.html#FSIII-43c2b7f0-5e55-4627-8fcf-bdaf5a9d84ac\">43c2b7f0-5e55-4627-8fcf-bdaf5a9d84ac</a></li><li>Include codes from<a href=\"CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?3.0.0</span> where concept  descends from <a href=\"CodeSystem-FSIII.html#FSIII-1c850a09-aa49-4fae-9354-f932f13e030b\">1c850a09-aa49-4fae-9354-f932f13e030b</a></li><li>Include codes from<a href=\"CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?3.0.0</span> where concept  descends from <a href=\"CodeSystem-FSIII.html#FSIII-462f9352-0129-4d8e-8c75-a6dfed78ddcf\">462f9352-0129-4d8e-8c75-a6dfed78ddcf</a></li><li>Include codes from<a href=\"CodeSystem-FSIII.html\"><code>urn:oid:1.2.208.176.2.21</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?3.0.0</span> where concept  descends from <a href=\"CodeSystem-FSIII.html#FSIII-4571f168-a92a-4caf-8dc8-35f45c2a1cb4\">4571f168-a92a-4caf-8dc8-35f45c2a1cb4</a></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.kl.dk/term/ValueSet/KLConditionCodesHomeCare"] ;
+  fhir:ValueSet.version [ fhir:value "3.0.0"] ;
+  fhir:ValueSet.name [ fhir:value "KLConditionCodesHomeCare"] ;
+  fhir:ValueSet.title [ fhir:value "KLTilstandeKoderHjemmepleje"] ;
+  fhir:ValueSet.status [ fhir:value "active"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-22T15:50:44+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "Kommunernes Landsforening"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Kommunernes Landsforening" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://kl.dk" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Danish municipality home care condition codes (funktionsevnetilstande)"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "43c2b7f0-5e55-4627-8fcf-bdaf5a9d84ac" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "1c850a09-aa49-4fae-9354-f932f13e030b" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "462f9352-0129-4d8e-8c75-a6dfed78ddcf" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.21" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "4571f168-a92a-4caf-8dc8-35f45c2a1cb4" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/term/ValueSet/KLConditionCodesHomeCare.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

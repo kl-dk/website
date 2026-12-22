@@ -1,0 +1,9 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "52e698bd-9397-40d8-b051-57e2a68f1255-14",
+  "url" : "http://hl7.org/fhir/comparison/CodeSystem/52e698bd-9397-40d8-b051-57e2a68f1255-14",
+  "name" : "UnionKLCommonproprietaryAndKLCommonproprietary",
+  "title" : "Union of KLLokaleKoder And KLLokaleKoder",
+  "status" : "active",
+  "date" : "2026-12-22T15:51:51+01:00"
+}

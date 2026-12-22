@@ -1,0 +1,26 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "52e698bd-9397-40d8-b051-57e2a68f1255-113",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/52e698bd-9397-40d8-b051-57e2a68f1255-113",
+  "name" : "UnionKLInterventionsAndKLInterventions",
+  "title" : "Union of KLIndsatser And KLIndsatser",
+  "status" : "active",
+  "date" : "2026-12-22T15:51:51+01:00",
+  "compose" : {
+    "include" : [{
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLNursingInterventionsFSIII"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLHomeCareInterventionsFSIII"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLTrainingInterventionsFSIII"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLPreventionInterventionsFSIII"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLInterventionsFFB"]
+    }]
+  }
+}

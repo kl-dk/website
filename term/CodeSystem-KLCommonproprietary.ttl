@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,32 +7,36 @@
 
 <http://fhir.kl.dk/term/CodeSystem/KLCommonproprietary> a fhir:CodeSystem ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "KLCommonproprietary"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem KLCommonproprietary</b></p><a name=\"KLCommonproprietary\"> </a><a name=\"hcKLCommonproprietary\"> </a><p>This case-sensitive code system <code>http://fhir.kl.dk/term/CodeSystem/KLCommonproprietary</code> provides <b>a fragment</b> that includes following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td></tr></table></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.kl.dk/term/CodeSystem/KLCommonproprietary"^^xsd:anyURI ;
-     fhir:l <http://fhir.kl.dk/term/CodeSystem/KLCommonproprietary>
-  ] ; # 
-  fhir:version [ fhir:v "2.4.0"] ; # 
-  fhir:name [ fhir:v "KLCommonproprietary"] ; # 
-  fhir:title [ fhir:v "KLLokaleKoder"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:experimental [ fhir:v false] ; # 
-  fhir:date [ fhir:v "2026-04-21T22:08:40+02:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "Kommunernes Landsforening"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "Kommunernes Landsforening" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "http://kl.dk" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "Proprietary codes associated with KLCommonCareSocial, partial list, ID's likely to change."] ; # 
-  fhir:caseSensitive [ fhir:v true] ; # 
-  fhir:content [ fhir:v "fragment"] . # 
+  fhir:Resource.id [ fhir:value "KLCommonproprietary"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem KLCommonproprietary</b></p><a name=\"KLCommonproprietary\"> </a><a name=\"hcKLCommonproprietary\"> </a><p>This case-sensitive code system <code>http://fhir.kl.dk/term/CodeSystem/KLCommonproprietary</code> provides <b>a fragment</b> that includes following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://fhir.kl.dk/term/CodeSystem/KLCommonproprietary"] ;
+  fhir:CodeSystem.version [ fhir:value "3.0.0"] ;
+  fhir:CodeSystem.name [ fhir:value "KLCommonproprietary"] ;
+  fhir:CodeSystem.title [ fhir:value "KLLokaleKoder"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-22T15:54:35+01:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Kommunernes Landsforening"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Kommunernes Landsforening" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://kl.dk" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Proprietary codes associated with KLCommonCareSocial, partial list, ID's likely to change."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "fragment"] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/term/CodeSystem/KLCommonproprietary.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

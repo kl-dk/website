@@ -6,16 +6,16 @@
     "canonical" : "http://fhir.kl.dk/term",
     "category" : "Terminology",
     "ci-build" : "http://build.fhir.org/ig/hl7dk/kl-term/",
-    "version-count" : 7,
+    "version-count" : 8,
     "latest" : {
-      "version" : "2.4.0",
-      "date" : "2026-04-21",
-      "path" : "http://fhir.kl.dk/term/2.4.0"
+      "version" : "3.0.0",
+      "date" : "2026-12-22",
+      "path" : "http://fhir.kl.dk/term/3.0.0"
     },
     "milestone" : {
-      "version" : "2.4.0",
-      "date" : "2026-04-21",
-      "path" : "http://fhir.kl.dk/term/2.4.0"
+      "version" : "3.0.0",
+      "date" : "2026-12-22",
+      "path" : "http://fhir.kl.dk/term/3.0.0"
     }
   },
   {

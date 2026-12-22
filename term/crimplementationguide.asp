@@ -16,15 +16,15 @@
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/term/ImplementationGuide-"+id+".xml");
   else if (id == "kl.dk.fhir.term")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/index.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/index.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/term/ImplementationGuide.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from term#2.4.0-milestone\output\crimplementationguide.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \term\crimplementationguide.asp) .
 </body>
 </html>

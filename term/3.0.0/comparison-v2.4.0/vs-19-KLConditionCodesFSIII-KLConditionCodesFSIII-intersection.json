@@ -1,0 +1,23 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "52e698bd-9397-40d8-b051-57e2a68f1255-51",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/52e698bd-9397-40d8-b051-57e2a68f1255-51",
+  "name" : "IntersectionKLConditionCodesFSIIIAndKLConditionCodesFSIII",
+  "title" : "Intersection of KLTilstandKoderFSIII And KLTilstandKoderFSIII",
+  "status" : "active",
+  "date" : "2026-12-22T15:51:51+01:00",
+  "compose" : {
+    "include" : [{
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLConditionCodesHomeCare"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLConditionCodesNursing"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLConditionCodesTheraphy"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLConditionCodesPrevention"]
+    }]
+  }
+}

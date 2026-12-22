@@ -1,0 +1,28 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "52e698bd-9397-40d8-b051-57e2a68f1255-171",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/52e698bd-9397-40d8-b051-57e2a68f1255-171",
+  "name" : "IntersectionKLTheraphyAreasFSIIIAndKLTheraphyAreasFSIII",
+  "title" : "Intersection of KLTræningOmråderFSIII And KLTræningOmråderFSIII",
+  "status" : "active",
+  "date" : "2026-12-22T15:51:51+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "b9c4561d-20bc-48c9-a727-fea719424a86"
+      },
+      {
+        "code" : "e3242303-2506-4a09-ac65-59dfd06cb489"
+      },
+      {
+        "code" : "df62498e-7ad1-4f01-93ce-a0441f879a2c"
+      },
+      {
+        "code" : "1dae1e1e-306e-48f2-b9e1-2a180301d8dd"
+      },
+      {
+        "code" : "aec684bd-c2ea-4ff0-8eb7-6d2cf67fb863"
+      }]
+    }]
+  }
+}

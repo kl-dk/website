@@ -1,0 +1,53 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.kl.dk/term/ValueSet/KLNeedsAssessmentCodesFFB> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "KLNeedsAssessmentCodesFFB"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet KLNeedsAssessmentCodesFFB</b></p><a name=\"KLNeedsAssessmentCodesFFB\"> </a><a name=\"hcKLNeedsAssessmentCodesFFB\"> </a><ul><li>Include codes from<a href=\"CodeSystem-FFB.html\"><code>urn:oid:1.2.208.176.2.22</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?3.0.0</span> where concept  descends from <a href=\"CodeSystem-FFB.html#FFB-7ac451dc-773b-4877-baaf-1e6b1d5c8e28\">7ac451dc-773b-4877-baaf-1e6b1d5c8e28</a></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.kl.dk/term/ValueSet/KLNeedsAssessmentCodesFFB"] ;
+  fhir:ValueSet.version [ fhir:value "3.0.0"] ;
+  fhir:ValueSet.name [ fhir:value "KLNeedsAssessmentCodesFFB"] ;
+  fhir:ValueSet.title [ fhir:value "KLStøttebehovsvurderingskoderFFB"] ;
+  fhir:ValueSet.status [ fhir:value "active"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-22T15:54:35+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "Kommunernes Landsforening"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Kommunernes Landsforening" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://kl.dk" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Needs assesment codes as defined in FFB"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "urn:oid:1.2.208.176.2.22" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "descendent-of" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "7ac451dc-773b-4877-baaf-1e6b1d5c8e28" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/term/ValueSet/KLNeedsAssessmentCodesFFB.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

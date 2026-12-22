@@ -6,13 +6,23 @@
     "sequence" : "ci-build"
   },
   {
+    "version" : "3.0.0",
+    "path" : "http://fhir.kl.dk/term/3.0.0",
+    "status" : "release",
+    "sequence" : "Releases",
+    "fhirversion" : "4.0.1",
+    "date" : "2026-12-22",
+    "current" : true,
+    "desc" : "Finalizes the FSIII simplification: only FK-klassifikation UUIDs are supported, with legacy and invalidated codes removed. Also adds 8 new codes for revised temporary and respite stays (retaining 4 existing codes for transition). Other code systems are unchanged.",
+    "descmd" : "Version 3.0.0 of KLs terminology IG.\r\n\r\nThe CodeSystem FSIII has been migrated from FK-klassifikation (EksternTest) on December 8th, 2026. The rest of the code systems are unchanged from the 2.4.0 release.\r\n\r\nThis release marks the final implementation of the FSIII simplification (forenklingen). From now on, legacy human-readable codes are no longer supported; only UUIDs from FK-klassifikation are accepted, and all concepts invalidated by the simplification have been removed from both the FSIII CodeSystem and the affected FSIII ValueSets.\r\n\r\nIn addition, FSIII has been updated to reflect the revision of temporary and respite stays outside the home (ophold uden for hjemmet og lignende koder relateret til revisionen af indsatser under ÆL §§ 16 og 17 og SEL § 84, stk. 1 og 2), adding 8 new codes. The four existing codes related to midlertidigt ophold and aflastningsophold uden for hjemmet that these 8 codes are meant to replace remain supported in this version to allow for a transition period."
+  },
+  {
     "version" : "2.4.0",
     "path" : "http://fhir.kl.dk/term/2.4.0",
     "status" : "release",
     "sequence" : "Releases",
     "fhirversion" : "4.0.1",
     "date" : "2026-04-21",
-    "current" : true,
     "desc" : "One new concept added to CareSocialCodes",
     "descmd" : "Version 2.4.0 of KLs terminology IG.\r\n\r\nCareSocialCodes have been migrated from FK-klassifikation (EksternTest) April 20th 2026. The rest of the code systems are the same as in the 2.3.0 release. CareSocialCodes has been updated with one new codes needed to support enconter classification in FK-Gateway."
   },

@@ -1,0 +1,76 @@
+# kl.dk.fhir.term#3.0.0: KL Terminologi(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Artifacts Summary](en/artifacts.md)
+
+## Resources
+
+### CodeSystems
+
+* [CareSocialCodes](en/CodeSystem-CareSocialCodes.md)
+* [FBOE](en/CodeSystem-FBOE.md)
+* [FFB](en/CodeSystem-FFB.md)
+* [FSIII](en/CodeSystem-FSIII.md)
+* [KLLokaleKoder](en/CodeSystem-KLCommonproprietary.md)
+* [LTT](en/CodeSystem-LTT.md)
+* [NPU](en/CodeSystem-NPU.md)
+
+### ValueSets
+
+* [CancellationTypes](en/ValueSet-CancellationTypes.md)
+* [KLIndsatsforløbTypekoder](en/ValueSet-KLCarePlanCategoryCodes.md)
+* [KLMåltypeKoder](en/ValueSet-KLChangeValueCodes.md)
+* [KLMåltypekoderFFB](en/ValueSet-KLChangeValueCodesFFB.md)
+* [KLMåltypeKoderFSIII](en/ValueSet-KLChangeValueCodesFSIII.md)
+* [KLKomplikationskoderSCT](en/ValueSet-KLComplicationCodesSCT.md)
+* [KLTilstandADKoderFFB](en/ValueSet-KLConditionADCodesFFB.md)
+* [KLTilstandKoder](en/ValueSet-KLConditionCodes.md)
+* [KLTilstandKoderFFB](en/ValueSet-KLConditionCodesFFB.md)
+* [KLTilstandKoderFSIII](en/ValueSet-KLConditionCodesFSIII.md)
+* [KLTilstandeKoderHjemmepleje](en/ValueSet-KLConditionCodesHomeCare.md)
+* [KLTilstandeKoderSygepleje](en/ValueSet-KLConditionCodesNursing.md)
+* [KLTilstandKoderForebyggelse](en/ValueSet-KLConditionCodesPrevention.md)
+* [KLTilstandKoderTræning](en/ValueSet-KLConditionCodesTheraphy.md)
+* [KLTilstandFFKoderFFB](en/ValueSet-KLConditionFFCodesFFB.md)
+* [KLTilstandOKoderFFB](en/ValueSet-KLConditionOCodesFFB.md)
+* [KLTilstandeOgMålgrupperFFB](en/ValueSet-KLConditionsAndTargetGroupsFFB.md)
+* [KLBorgerIndforståetMedHenvendelseKoder](en/ValueSet-KLConsentToLiasing.md)
+* [KLKontaktTyper](en/ValueSet-KLEncounterTypes.md)
+* [KLVurderingTypekoder](en/ValueSet-KLEvaluationTypeCodes.md)
+* [KLVurderingTypekoderSCT](en/ValueSet-KLEvaluationTypeCodesSCT.md)
+* [KLOpfølgningKodes](en/ValueSet-KLFollowUpCodes.md)
+* [KLOpfølgningKoderFFB](en/ValueSet-KLFollowUpCodesFFB.md)
+* [KLOpfølgningKoderFSIII](en/ValueSet-KLFollowUpCodesFSIII.md)
+* [KLMålKategoriKoder](en/ValueSet-KLGoalTypeCodes.md)
+* [KLHjemmeplejeOmråderFSIII](en/ValueSet-KLHomeCareAreasFSIII.md)
+* [KLHjemmeplejeIndsatserFSIII](en/ValueSet-KLHomeCareInterventionsFSIII.md)
+* [KLOplysningKoder](en/ValueSet-KLInformationCodes.md)
+* [KLOplysningsaktivitetsOgVurderingskoder](en/ValueSet-KLInformationGatheringInvestigationCodes.md)
+* [KLOplysningsaktivitetsTypeKoder](en/ValueSet-KLInformationGatheringTypeCodes.md)
+* [KLIndsatser](en/ValueSet-KLInterventions.md)
+* [KLYdelserFFB](en/ValueSet-KLInterventionsFFB.md)
+* [KLIndsatserFSIII](en/ValueSet-KLInterventionsFSIII.md)
+* [KLKildeTilOplysningFFB](en/ValueSet-KLMatterOfInterestInformerFFB.md)
+* [KLIngenOplysningerKoder](en/ValueSet-KLMatterOfInterestValues.md)
+* [KLStøttebehovsvurderingskoderFFB](en/ValueSet-KLNeedsAssessmentCodesFFB.md)
+* [KLSygeplejeOmråderFSIII](en/ValueSet-KLNursingAreasFSIII.md)
+* [KLSygeplejeIndsatserFSIII](en/ValueSet-KLNursingInterventionsFSIII.md)
+* [KLObservationskoder](en/ValueSet-KLObservationCodes.md)
+* [KLForebyggelseOmråderFSIII](en/ValueSet-KLPreventionAreasFSIII.md)
+* [KLForebyggelseIndsatserFSIII](en/ValueSet-KLPreventionInterventionsFSIII.md)
+* [KLTilbudsKoderFFB](en/ValueSet-KLServiceCodesFFB.md)
+* [KLServiceTyper](en/ValueSet-KLServicesTypes.md)
+* [KLSværhedgrader](en/ValueSet-KLSeverities.md)
+* [KLFunktionsevneniveauFFB](en/ValueSet-KLSeveritiesFFB.md)
+* [KLFunktionsevneniveauFSIII](en/ValueSet-KLSeveritiesFSIII.md)
+* [KLMålgrupperFFB](en/ValueSet-KLTargetGroupsFFB.md)
+* [KLTypeAfObservationPåMål](en/ValueSet-KLTargetMeasureCodes.md)
+* [KLTemaerFFB](en/ValueSet-KLThemesFFB.md)
+* [KLTræningOmråderFSIII](en/ValueSet-KLTheraphyAreasFSIII.md)
+* [KLTræningIndsatserFSIII](en/ValueSet-KLTrainingInterventionsFSIII.md)
+
+### ImplementationGuides
+
+* [KL Terminologi](en/ImplementationGuide-kl.dk.fhir.term.md)

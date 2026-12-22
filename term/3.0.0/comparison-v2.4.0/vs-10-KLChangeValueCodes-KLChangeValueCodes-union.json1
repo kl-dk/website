@@ -1,0 +1,17 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "52e698bd-9397-40d8-b051-57e2a68f1255-29",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/52e698bd-9397-40d8-b051-57e2a68f1255-29",
+  "name" : "UnionKLChangeValueCodesAndKLChangeValueCodes",
+  "title" : "Union of KLMåltypeKoder And KLMåltypeKoder",
+  "status" : "active",
+  "date" : "2026-12-22T15:51:51+01:00",
+  "compose" : {
+    "include" : [{
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLChangeValueCodesFSIII"]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLChangeValueCodesFFB"]
+    }]
+  }
+}

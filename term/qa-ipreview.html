@@ -1,15 +1,16 @@
-<html>
-  <head>
+<html lang="en">
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
     <title>IP Review</title>
     <link rel="stylesheet" href="fhir.css"/>
   </head>
   <body>
+    <h1>IP Review</h1>
     <h2>Unattributed Code Systems</h2>
     <ul></ul>
     <h2>Copyright Fragment</h2>
     <p>
-This fragment is available on       <a href="index.html">index.html</a>
+This fragment is available on       <a href="en/index.html">en/index.html</a>
     </p>
     <div>
       <p>This publication includes IP covered under the following statements.</p>
@@ -19,8 +20,8 @@ This fragment is available on       <a href="index.html">index.html</a>
         <li>
 This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact           <a href="https://www.snomed.org/get-snomed">https://www.snomed.org/get-snomed</a>
  or           <a href="mailto:info@snomed.org">info@snomed.org</a>
-.          <div onClick="if (document.getElementById('ipp2_1').innerHTML != '') {document.getElementById('ipp_1').innerHTML = document.getElementById('ipp2_1').innerHTML; document.getElementById('ipp2_1').innerHTML = ''}" id="ipp_1" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+.          <div id="ipp_1" data-fhir="generated">
+             <button data-fhir-target="ipp_1" data-fhir-action="show-usage" data-fhir-source="ipp2_1" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -49,7 +50,16 @@ This material contains content that is copyright of SNOMED International. Implem
     <ul>
       <li>
 
-          IG &copy; 2022+ Kommunernes Landsforening.  Package kl.dk.fhir.term#2.4.0 based on FHIR 4.0.1. Generated 2026-04-21
+
+
+
+          IG &copy; 2022+ Kommunernes Landsforening.  
+          Package kl.dk.fhir.term#3.0.0 based on FHIR 4.0.1.
+          Generated 
+  
+    2026-12-22
+  
+
           
           
                       Links: Table of Contents |
@@ -57,851 +67,64 @@ This material contains content that is copyright of SNOMED International. Implem
                  
                 
           
-         (        <a href="toc.html">src</a>
+         (        <a href="en/toc.html">src</a>
 )
       </li>
       <li>
 
-          hl7.fhir.us.hai: Healthcare Associated Infection Implementation Guide  &reg;&copy; HL7 |
+            &reg;&copy; HL7 |
              
-                CC0
+                Creative Commons 0
          (        <a href="searchform.html">src</a>
 )
       </li>
       <li>
- 116 i Serviceloven" ] ;
-      ( fhir:concept [
-fhir:code [ fhir:v "2e43fc47-573b-498d-adc7-6d9b6edb8f15" ] ;
-fhir:display [ fhir:v "Boligindretning" ] ;
-fhir:definition [ fhir:v "Indsatsen dækker hjælp til indretning af bolig til personer med varigt nedsat fysisk eller psykisk funktionsevne, således at boligen bliver bedre egnet som opholdssted for den pågældende. I ganske særlige tilfælde kan der ydes hjælp til anskaffelse af anden bolig. \n\nEksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil." ]       ] )     ] )
-  ] [
-fhir:code [ fhir:v "F" ] ;
-fhir:display [ fhir:v "Generelle oplysninger" ] ;
-fhir:definition [ fhir:v "Generelle oplysninger" ] ;
-    ( fhir:concept [
-fhir:code [ fhir:v "F3" ] ;
-fhir:display [ fhir:v "Ressourcer" ] ;
-fhir:definition [ fhir:v "Fysiske som psykiske kræfter eksempelvis i form af fysiske sundhed og styrke samt psykiske sundhed og styrke, herunder tanker, måder at forholde sig til situationer og andre mennesker på." ]     ] [
-fhir:code [ fhir:v "F2" ] ;
-fhir:display [ fhir:v "Motivation" ] ;
-fhir:definition [ fhir:v "Beskriver den drivkraft, der får mennesker til at handle, som de gør. Motivation er en proces, hvor en målrettet aktivitet initieres og fastholdes." ]     ] [
-fhir:code [ fhir:v "F1" ] ;
-fhir:display [ fhir:v "Mestring" ] ;
-fhir:definition [ fhir:v "De strategier og den adfærd, hvor en person bevidst eller ubevidst mindsker sin sandsynlighed for at blive udsat for sygdom, funktionsnedsættelse, sociale problemer eller ulykker. (Også gældende i forhold til familie og netværk)." ]     ] [
-fhir:code [ fhir:v "F7" ] ;
-fhir:display [ fhir:v "Livshistorie" ] ;
-fhir:definition [ fhir:v "En beskrivelse af borgerens oplevelse af væsentlige begivenheder, interesser og gøremål igennem livet." ]     ] [
-fhir:code [ fhir:v "F6" ] ;
-fhir:display [ fhir:v "Uddannelse og job" ] ;
-fhir:definition [ fhir:v "Uddannelses- og/eller erhvervsmæssige baggrund. Ex folkeskole, erhvervsuddannelse, universitetsuddannelse. Erhvervsmæssige baggrund er det eller de sidste jobs personen har haft på arbejdsmarkedet." ]     ] [
-fhir:code [ fhir:v "F8" ] ;
-fhir:display [ fhir:v "Netværk" ] ;
-fhir:definition [ fhir:v "Personer som er tæt på borgeren, og som giver praktisk og/eller følelsesmæssigt støtte og omsorg overfor borgeren. Netværk kan være offentligt eller privat. Et offentligt netværk består af personlige hjælpere, sundhedspersonale og andre professionelle primært omsorgsgivere. Privat netværk er familie, slægtning, venner og bekendtskaber." ]     ] [
-fhir:code [ fhir:v "F9" ] ;
-fhir:display [ fhir:v "Helbredsoplysninger" ] ;
-fhir:definition [ fhir:v "Helbredsoplysninger: Aktuelle eller tidligere sygdomme og handicap der har betydning for borgerens situation. Sundhedsfaglige kontakter: Medarbejder eller enheder indenfor sundhedsvæsenet borgeren er tilknyttet, fx øjenlæge, tandlæge, fodterapeut eller afdeling/ambulatorium." ]     ] [
-fhir:code [ fhir:v "F5" ] ;
-fhir:display [ fhir:v "Vaner" ] ;
-fhir:definition [ fhir:v "Regelmæssig adfærd som borgeren har tillært gennem stadig gentagelse og udførelse helt eller delvist ubevidst.Vaner er fx døgnrytmen, måden at blive tiltalt på, kontakt med medmennesker og relationer, måde at anskue verden på." ]     ] [
-fhir:code [ fhir:v "F12" ] ;
-fhir:display [ fhir:v "Boligens indretning" ] ;
-fhir:definition [ fhir:v "En beskrivelse af boligens fysiske rammer og omgivelser, der har betydning for borgerens hverdagsliv og funktionsevne." ]     ] [
-fhir:code [ fhir:v "F10" ] ;
-fhir:display [ fhir:v "Hjælpemidler" ] ;
-fhir:definition [ fhir:v "Udstyr, produkter og teknologi som anvendes af borgeren i daglige aktiviteter, inkl. sådanne som er tilpasset eller særligt fremstillet til, implanteret i, placeret på eller nær personen, som anvender dem. (Inkl. almindelige genstande og hjælpemidler og teknologi til personlig anvendelse)." ]     ] [
-fhir:code [ fhir:v "F4" ] ;
-fhir:display [ fhir:v "Roller" ] ;
-fhir:definition [ fhir:v "De roller som er særligt vigtige for borgeren i forhold til familie, arbejde og samfund." ]     ] )
-  ] [
-fhir:code [ fhir:v "D" ] ;
-fhir:display [ fhir:v "Betydning" ] ;
-fhir:definition [ fhir:v "Betydning" ] ;
-    ( fhir:concept [
-fhir:code [ fhir:v "D2" ] ;
-fhir:display [ fhir:v "Oplever begrænsninger" ] ;
-fhir:definition [ fhir:v "Oplever begrænsninger" ]     ] [
-fhir:code [ fhir:v "D1" ] ;
-fhir:display [ fhir:v "Oplever ikke begrænsninger" ] ;
-fhir:definition [ fhir:v "Oplever ikke begrænsninger" ]     ] )
-  ] [
-fhir:code [ fhir:v "A" ] ;
-fhir:display [ fhir:v "Henvendelse/henvisning fra" ] ;
-fhir:definition [ fhir:v "Henvendelse/henvisning fra" ] ;
-    ( fhir:concept [
-fhir:code [ fhir:v "A4" ] ;
-fhir:display [ fhir:v "Hjemmeplejen" ] ;
-fhir:definition [ fhir:v "Hjemmeplejen" ]     ] [
-fhir:code [ fhir:v "A8" ] ;
-fhir:display [ fhir:v "Anden kommune" ] ;
-fhir:definition [ fhir:v "Anden kommune" ]     ] [
-fhir:code [ fhir:v "A9" ] ;
-fhir:display [ fhir:v "Egen læge/vagtlæge" ] ;
-fhir:definition [ fhir:v "Egen læge/vagtlæge" ]     ] [
-fhir:code [ fhir:v "A14" ] ;
-fhir:display [ fhir:v "Sygehus - akutmodtagelse" ] ;
-fhir:definition [ fhir:v "Sygehus - akutmodtagelse" ]     ] [
-fhir:code [ fhir:v "A11" ] ;
-fhir:display [ fhir:v "Sygehus - kirurgisk" ] ;
-fhir:definition [ fhir:v "Sygehus - kirurgisk" ]     ] [
-fhir:code [ fhir:v "A10" ] ;
-fhir:display [ fhir:v "Speciallæge" ] ;
-fhir:definition [ fhir:v "Speciallæge" ]     ] [
-fhir:code [ fhir:v "A6" ] ;
-fhir:display [ fhir:v "Træning" ] ;
-fhir:definition [ fhir:v "Træning" ]     ] [
-fhir:code [ fhir:v "A3" ] ;
-fhir:display [ fhir:v "Sagsbehandler, anden forvaltning" ] ;
-fhir:definition [ fhir:v "Sagsbehandler, anden forvaltning" ]     ] [
-fhir:code [ fhir:v "A12" ] ;
-fhir:display [ fhir:v "Sygehus - medicinsk" ] ;
-fhir:definition [ fhir:v "Sygehus - medicinsk" ]     ] [
-fhir:code [ fhir:v "A5" ] ;
-fhir:display [ fhir:v "Hjemmesygeplejen" ] ;
-fhir:definition [ fhir:v "Hjemmesygeplejen" ]     ] [
-fhir:code [ fhir:v "A13" ] ;
-fhir:display [ fhir:v "Sygehus - psykiatrisk" ] ;
-fhir:definition [ fhir:v "Sygehus - psykiatrisk" ]     ] [
-fhir:code [ fhir:v "A7" ] ;
-fhir:display [ fhir:v "Sundhedsfremme og forebyggelse" ] ;
-fhir:definition [ fhir:v "Sundhedsfremme og forebyggelse" ]     ] [
-fhir:code [ fhir:v "A2" ] ;
-fhir:display [ fhir:v "Pårørende" ] ;
-fhir:definition [ fhir:v "Pårørende" ]     ] [
-fhir:code [ fhir:v "A1" ] ;
-fhir:display [ fhir:v "Borger" ] ;
-fhir:definition [ fhir:v "Borger" ]     ] [
-fhir:code [ fhir:v "A15" ] ;
-fhir:display [ fhir:v "Andre" ] ;
-fhir:definition [ fhir:v "Andre" ]     ] )
-  ] [
-fhir:code [ fhir:v "C" ] ;
-fhir:display [ fhir:v "Udførelse" ] ;
-fhir:definition [ fhir:v "Udførelse" ] ;
-    ( fhir:concept [
-fhir:code [ fhir:v "C1" ] ;
-fhir:display [ fhir:v "Udfører selv" ] ;
-fhir:definition [ fhir:v "Udfører selv" ]     ] [
-fhir:code [ fhir:v "C2" ] ;
-fhir:display [ fhir:v "Udfører dele af" ] ;
-fhir:definition [ fhir:v "Udfører dele af" ]     ] [
-fhir:code [ fhir:v "C3" ] ;
-fhir:display [ fhir:v "Udfører ikke selv" ] ;
-fhir:definition [ fhir:v "Udfører ikke selv" ]     ] [
-fhir:code [ fhir:v "C4" ] ;
-fhir:display [ fhir:v "Ikke relevant" ] ;
-fhir:definition [ fhir:v "Ikke relevant" ]     ] )
-  ] [
-fhir:code [ fhir:v "0fa991ef_adf5_4202_8cfe_a31454ed6e9d" ] ;
-fhir:display [ fhir:v "Kommunale sundhedsfremme og forebyggelsestilstande" ] ;
-fhir:definition [ fhir:v "Kommunale sundhedsfremme og forebyggelsestilstande." ] ;
-    ( fhir:concept [
-fhir:code [ fhir:v "3547a306_8623_4713_a8ce_db1e82839c50" ] ;
-fhir:display [ fhir:v "Mental sundhed" ] ;
-fhir:definition [ fhir:v "Mental sundhed" ] ;
-      ( fhir:concept [
-fhir:code [ fhir:v "525b5dd8_d62b_4efa_bf66_262ac47eca5b" ] ;
-fhir:display [ fhir:v "Emotionel funktion" ] ;
-fhir:definition [ fhir:v "Mentale funktioner forbundet med følelser og affektive komponenter i sindet. Fx følelse af nedtrykthed, stressende situationer, ængstelighed eller bekymring, i forbindelse med at have en kronisk lidelse." ]       ] [
-fhir:code [ fhir:v "0520a107_2bb0_47b8_8856_c53e27607e51" ] ;
-fhir:display [ fhir:v "Kognitiv funktion" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til evnen til at forstå, ræsonnere, reflektere.\n\nEksempler: At være i stand til at problemløse og indlære, samt til beslutningstagning." ]       ] [
-fhir:code [ fhir:v "43ad3091_f684_4d6f_8885_20ecd1cf2255" ] ;
-fhir:display [ fhir:v "Kropspfattelse" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til kropsopfattelse.\n\nEksempler: At finde sig til rette med en ændret eller forstyrret kropsopfattelse, som kan skyldes ændringer i oplevelsen af egen seksualitet eller intimitet, i forbindelse med at have en kronisk lidelse." ]       ] [
-fhir:code [ fhir:v "Trivsel" ] ;
-fhir:display [ fhir:v "Trivsel" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til  håndtering af egen livssituation og følelser forbundet hermed.\n\nEksempler: Følelse af nedtrykthed, oplevelse af stress, ængstelighed eller bekymring i forbindelse med at have en kronisk lidelse." ]       ] [
-fhir:code [ fhir:v "cb55874a_93d9_45c7_a25a_8ff677c24385" ] ;
-fhir:display [ fhir:v "Søvn og hvile" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til søvn og hvilemønster.\n\nEksempler: Indvirkningen på de nære omgivelser, på familiens livsstil, det daglige aktivitetsmønster og borgerens fysiske form." ]       ] )     ] [
-fhir:code [ fhir:v "7b3b3587_4ddd_4b93_a81b_455bfc601492" ] ;
-fhir:display [ fhir:v "Hverdagsliv" ] ;
-fhir:definition [ fhir:v "Hverdagsliv" ] ;
-      ( fhir:concept [
-fhir:code [ fhir:v "08042057_72f4_4798_a727_75ce6205dc86" ] ;
-fhir:display [ fhir:v "Sociale relationer" ] ;
-fhir:definition [ fhir:v "Beskrivelse af evne, lyst og vilje til at indgå i sociale relationer og netværk - omfatter familie, det umiddelbare netværk og større fællesskaber.\n\nEksempler: Deltage i familieliv, selskabelighed, sport, leg eller fornøjelse sammen med andre." ]       ] [
-fhir:code [ fhir:v "fab34c19_4805_45af_b961_56099c849744" ] ;
-fhir:display [ fhir:v "Daglige aktiviteter" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til basale aktiviteter i hverdagen. At kunne planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen.\n\nEksempler: Planlægge indkøb, strukturere og administrere tid og energi i forhold til forskellige aktiviteter - skole/arbejde/hobby eller motionsaktiviteter." ]       ] )     ] [
-fhir:code [ fhir:v "b349c7ec_86c5_4c52_aaf2_9034d98b0e3b" ] ;
-fhir:display [ fhir:v "Sundhedsadfærd" ] ;
-fhir:definition [ fhir:v "Sundhedsadfærd" ] ;
-      ( fhir:concept [
-fhir:code [ fhir:v "1a34ed6c_083b_451f_b8c8_137f99126b0c" ] ;
-fhir:display [ fhir:v "Tobak og nikotin" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til brug af tobak og andre nikotinprodukter.\n\nEksempler: Cigaretter, pibe, vandpibe, e-cigaretter, snus, andre nikotinprodukter. Borgere, der oplever tilbagefald i forbindelse med ophør." ]       ] [
-fhir:code [ fhir:v "57b8979f_cf46_4312_aafa_3a0dd93aa921" ] ;
-fhir:display [ fhir:v "Alkohol" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til alkohol.\n\nEksempler: Uhensigtsmæssig drikkefrekvens, drikkevaner og/eller manglende evne til at kontrollere drikkemønster. Afvise eller vedkende sig brugen af alkohol." ]       ] [
-fhir:code [ fhir:v "bb7e9e71_73f6_4ec6_a0bf_eaec1e5982b4" ] ;
-fhir:display [ fhir:v "Sundhedskompetence" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til at finde, forstå, vurdere og bruge informationer til at tage beslutninger om sundhed og handle herefter.\n\nEksempler: Samarbejde og kontakt med sundhedsvæsenet, indsigt i eget helbred og behandling." ]       ] [
-fhir:code [ fhir:v "f0b62265_6c83_4239_af97_4d6e9ba9dea7" ] ;
-fhir:display [ fhir:v "Medicin og stoffer" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer eller fund relateret til uhensigtsmæssig indtagelse af medicin og stoffer.\n\nEksempler: Uhensigtsmæssigt forbrug eller misbrug af håndkøbsmedicin, ordinerede lægemidler og narkorelaterede stoffer." ]       ] [
-fhir:code [ fhir:v "f1f1eee3_a3ea_4ca1_bfa9_ebb381af1a1f" ] ;
-fhir:display [ fhir:v "Fysisk aktivitet" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til borgerens fysiske aktivitetsniveau.\n\nEksempler: Hyppighed, intensitet i motionsmønster, uhensigtsmæssigt  motionsmønster eller inaktivitet." ]       ] [
-fhir:code [ fhir:v "f715168e_125b_4d00_8e93_2ca4147ed13f" ] ;
-fhir:display [ fhir:v "Spisemønster" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund vedr. uhensigtsmæssigheder relateret til borgerens spisemønster.\n\nEksempler: Hyppighed af måltider, varieret kost og mængder af mad der indtages." ]       ] )     ] [
-fhir:code [ fhir:v "d03da587_94dc_46e6_ba71_eb1e43ec7df6" ] ;
-fhir:display [ fhir:v "Kroppen" ] ;
-fhir:definition [ fhir:v "Kroppen" ] ;
-      ( fhir:concept [
-fhir:code [ fhir:v "43f0b6da_11da_4eed_b00b_19b2177690b5" ] ;
-fhir:display [ fhir:v "Håndtere genstande" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til evnen til fysisk at løfte, bære, flytte og håndtere genstande.\n\nEksempler: At være i stand til at løfte, bære, håndtere eller styre maskiner eller redskaber i hverdagen." ]       ] [
-fhir:code [ fhir:v "880cdd75_c63a_44a0_a4e4_8209644c8628" ] ;
-fhir:display [ fhir:v "Kontinens" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til urin- og afføringsmønstre.\n\nEksempler: Stress- eller urgeinkontinens og obstipation eller diarré." ]       ] [
-fhir:code [ fhir:v "abc0b770_d080_4cc8_851a_aa62556730e6" ] ;
-fhir:display [ fhir:v "Mobilitet og bevægelse" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til mobilitet og det at bevæge sig.\n\nEksempler: Bevæge sig omkring i hjemmet eller i nærmiljøet. Indendørs, udendørs med eller uden hjælpemidler. Gælder såvel forflytninger, som at bevæge sig fra A til B." ]       ] [
-fhir:code [ fhir:v "c0ee1cf6_47a9_4523_8fda_a80a13e28e30" ] ;
-fhir:display [ fhir:v "Ernæring" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til indtag af mad og drikke. Fokus på det som borgeren indtager - ud fra et ernæringsperspektiv.\n\nEksempler: Energisammensætning og indhold af næringsstoffer i mad og drikke, som borgeren indtager i hverdagen." ]       ] [
-fhir:code [ fhir:v "e33396bb_019a_4fda_b901_1dbfdea1fc10" ] ;
-fhir:display [ fhir:v "Respiration" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige vejrtrækningsforandringer.\n\nEksempler: Uregelmæssig respirationsfrekvens, hoste, slimdannelse eller åndenød." ]       ] [
-fhir:code [ fhir:v "e3ff3fea_a4ff_4c7b_ad04_f4aad2e67fd3" ] ;
-fhir:display [ fhir:v "Cirkulation" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige kredsløbsforandringer.\n\nEksempler: Hævelser, ødemer, sårdannelse eller påvirket gangfunktion." ]       ] [
-fhir:code [ fhir:v "e7531532_7b7f_4ac0_863a_0b6a4cbe6ce2" ] ;
-fhir:display [ fhir:v "Smerte" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til smerte, samt eventuelle årsager til eller sammenhænge med \nsmerteoplevelsen.\n\nEksempler: Påvirket smertemønster, smertefornemmelse og smerteintensitet." ]       ] [
-fhir:code [ fhir:v "febbd20d_f5ff_41e7_bf12_dfa0700678e0" ] ;
-fhir:display [ fhir:v "Vægt" ] ;
-fhir:definition [ fhir:v "Beskrivelse af ændringer og fund relateret til vægt.\n\nEksempler: Undervægt, overvægt og/eller uhensigtsmæssig eller uplanlagt vægtændring." ]       ] )     ] )
-  ] [
-fhir:code [ fhir:v "102ea764_d2cf_4a24_979d_68c2e8d638cf" ] ;
-fhir:display [ fhir:v "Kommunale sundhedsfremme og forebyggelsesindsatser" ] ;
-fhir:definition [ fhir:v "Forebyggelsestilbud i forbindelse med kronisk sygdom." ] ;
-    ( fhir:concept [
-fhir:code [ fhir:v "c203c6b5_3be0_40a8_8204_e93751deabf5" ] ;
-fhir:display [ fhir:v "Tobaksafvænning" ] ;
-fhir:definition [ fhir:v "Rådgivning om og støtte til forandring af vaner i relation til tobaksanvendelse." ]     ] [
-fhir:code [ fhir:v "01a500f6_c221_4fd0_b518_cd361218b60d" ] ;
-fhir:display [ fhir:v "Madlavning i praksis" ] ;
-fhir:definition [ fhir:v "Aktiviteter hvor kostråd, ernæringsanbefalinger samt hensigtsmæssige mad- og måltidsvaner omsættes til praksis.\nFormålet med madlavning i praksis er at styrke borgerens mulighed for at efterleve kostråd og ernæringsanbefalinger i hverdagen i forhold til generelle og/eller sygdomsspecifikke anbefalinger.\n\nEksempler: Gennemgang af opskrifter, indkøb af madvarer, brug af attrapper, indkøbsguide eller tallerkenmodeller, inspiration til tilberedning og sammensætning af måltider, fællesspisning, valg af råvarer." ]     ] [
-fhir:code [ fhir:v "03a3ebdb_9e2d_4be1_b32b_42f0bd2a3362" ] ;
-fhir:display [ fhir:v "Afsluttende samtale" ] ;
-fhir:definition [ fhir:v "Samtale der afslutter en eller flere indsatser.\nFormålet med den afsluttende samtale er at afslutte borgerens forløb, at fremme og fastholde motivation for forandring og afdække behov for opfølgning efter endt forløb.\n\nEksempler: Evaluering af indsatser og borgers mål, plan og mål for borgerens fastholdelse efter afslutning, klarhed over borgerens videre forløb, kontakt til praktiserende læge eller evt. andre dele af sundhedsvæsenet." ]     ] [
-fhir:code [ fhir:v "61692d91_69b8_4830_9453_3d58454e49d3" ] ;
-fhir:display [ fhir:v "Færdighedstræning" ] ;
-fhir:definition [ fhir:v "Vejledning, introduktion og igangsætning af aktiviteter, der bidrager til øget selvhjulpenhed i hverdagslivet.\nFormålet med færdighedstræning er, at borgeren tilegner sig viden om, indlærer og træner almindelige daglige færdigheder, som er sundhedsfremmende, og som underbygger et aktivt og selvhjulpent hverdagsliv.\n\nEksempler: Vejledning, introduktion og igangsætning af hverdagsaktiviteter ifm. transport, hverdagsaktiviteter i hjemmet eller på arbejdspladsen, færdighedstræning ved anvendelse af hjælpemidler. Vejledning i at planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen. Vejledning i hensigtsmæssig og energibesparende udførelse af aktiviteter." ]     ] [
-fhir:code [ fhir:v "Nikotin_og_tobaksafvaenning" ] ;
-fhir:display [ fhir:v "Nikotin- og tobaksafvænning" ] ;
-fhir:definition [ fhir:v "Rådgivning om og støtte til forandring af vaner i relation til nikotin- og tobaksafvænning.\nFormålet med nikotin- og tobaksafvænning er at rådgive og støtte borgeren i at opnå reduktion eller ophør i anvendelsen af nikotin og/eller tobaksprodukter.\n\nEksempler: Afdækning af forbrugs-profil, håndtering af risikosituationer, rådgivning om muligheder for trangreducerendemedicin, viden om tilgængelige redskaber og vaneændringer, vægt i forbindelse med nikotin- og rygestop, helbredsrisici forbundet med nikotin og røgforbrug, helbredsfordele ved ophør." ]     ] [
-fhir:code [ fhir:v "6eddbaf7_2a73_49d4_91e7_6138d419f58c" ] ;
-fhir:display [ fhir:v "Afklarende samtale" ] ;
-fhir:definition [ fhir:v "Samtale der sikrer afdækning af borgerens tilstande samt behov og motivation for forandring ud fra borgerens situation og ressourcer.\nFormålet med den afklarende samtale er at foretage en individuel behovsvurdering samt at afdække borgerens motivation for og ressourcer til at gennemføre et forløb og ændringer i hverdagslivet. Afdækningen skal bidrage til en fælles forståelse af forventninger til indsatser, herunder de overordnede målsætninger med deltagelse, og støtte borgeren i behovsorienteret prioritering af indsatser og aktiviteter i privat- og/eller foreningsregi.\n\nEksempler: Afklaring af hvad der er vigtigt for borgeren, afklaring af handlekompetencer og ressourcer, afklaring af motivation, afklaring af \nsygdomssituation og risikofaktorer, udarbejdelse af individuel plan for videre forløb, afklaring af behov for koordinering med andre sektorer, afklaring af behov for inddragelse af pårørende." ]     ] [
-fhir:code [ fhir:v "924e9828_84cf_4689_9551_0ebb6dc71b98" ] ;
-fhir:display [ fhir:v "Samtale om alkohol" ] ;
-fhir:definition [ fhir:v "Rådgivning om og støtte til hensigtsmæssig alkoholadfærd.\nFormålet med en samtale om alkohol er at rådgive og støtte borgeren i at formulere og opnå mål om reduktion eller ophør af alkoholforbrug.\n\nEksempler: Henvisning til alkoholbehandling efter Sundhedslovens  (        <a href="CodeSystem-FSIII.ttl.html">src</a>
-)
-      </li>
-      <li>
- 116 i Serviceloven",
-          "concept" : [
-            {
-              "code" : "2e43fc47-573b-498d-adc7-6d9b6edb8f15",
-              "display" : "Boligindretning",
-              "definition" : "Indsatsen dækker hjælp til indretning af bolig til personer med varigt nedsat fysisk eller psykisk funktionsevne, således at boligen bliver bedre egnet som opholdssted for den pågældende. I ganske særlige tilfælde kan der ydes hjælp til anskaffelse af anden bolig. \n\nEksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "code" : "F",
-      "display" : "Generelle oplysninger",
-      "definition" : "Generelle oplysninger",
-      "concept" : [
-        {
-          "code" : "F3",
-          "display" : "Ressourcer",
-          "definition" : "Fysiske som psykiske kræfter eksempelvis i form af fysiske sundhed og styrke samt psykiske sundhed og styrke, herunder tanker, måder at forholde sig til situationer og andre mennesker på."
-        },
-        {
-          "code" : "F2",
-          "display" : "Motivation",
-          "definition" : "Beskriver den drivkraft, der får mennesker til at handle, som de gør. Motivation er en proces, hvor en målrettet aktivitet initieres og fastholdes."
-        },
-        {
-          "code" : "F1",
-          "display" : "Mestring",
-          "definition" : "De strategier og den adfærd, hvor en person bevidst eller ubevidst mindsker sin sandsynlighed for at blive udsat for sygdom, funktionsnedsættelse, sociale problemer eller ulykker. (Også gældende i forhold til familie og netværk)."
-        },
-        {
-          "code" : "F7",
-          "display" : "Livshistorie",
-          "definition" : "En beskrivelse af borgerens oplevelse af væsentlige begivenheder, interesser og gøremål igennem livet."
-        },
-        {
-          "code" : "F6",
-          "display" : "Uddannelse og job",
-          "definition" : "Uddannelses- og/eller erhvervsmæssige baggrund. Ex folkeskole, erhvervsuddannelse, universitetsuddannelse. Erhvervsmæssige baggrund er det eller de sidste jobs personen har haft på arbejdsmarkedet."
-        },
-        {
-          "code" : "F8",
-          "display" : "Netværk",
-          "definition" : "Personer som er tæt på borgeren, og som giver praktisk og/eller følelsesmæssigt støtte og omsorg overfor borgeren. Netværk kan være offentligt eller privat. Et offentligt netværk består af personlige hjælpere, sundhedspersonale og andre professionelle primært omsorgsgivere. Privat netværk er familie, slægtning, venner og bekendtskaber."
-        },
-        {
-          "code" : "F9",
-          "display" : "Helbredsoplysninger",
-          "definition" : "Helbredsoplysninger: Aktuelle eller tidligere sygdomme og handicap der har betydning for borgerens situation. Sundhedsfaglige kontakter: Medarbejder eller enheder indenfor sundhedsvæsenet borgeren er tilknyttet, fx øjenlæge, tandlæge, fodterapeut eller afdeling/ambulatorium."
-        },
-        {
-          "code" : "F5",
-          "display" : "Vaner",
-          "definition" : "Regelmæssig adfærd som borgeren har tillært gennem stadig gentagelse og udførelse helt eller delvist ubevidst.Vaner er fx døgnrytmen, måden at blive tiltalt på, kontakt med medmennesker og relationer, måde at anskue verden på."
-        },
-        {
-          "code" : "F12",
-          "display" : "Boligens indretning",
-          "definition" : "En beskrivelse af boligens fysiske rammer og omgivelser, der har betydning for borgerens hverdagsliv og funktionsevne."
-        },
-        {
-          "code" : "F10",
-          "display" : "Hjælpemidler",
-          "definition" : "Udstyr, produkter og teknologi som anvendes af borgeren i daglige aktiviteter, inkl. sådanne som er tilpasset eller særligt fremstillet til, implanteret i, placeret på eller nær personen, som anvender dem. (Inkl. almindelige genstande og hjælpemidler og teknologi til personlig anvendelse)."
-        },
-        {
-          "code" : "F4",
-          "display" : "Roller",
-          "definition" : "De roller som er særligt vigtige for borgeren i forhold til familie, arbejde og samfund."
-        }
-      ]
-    },
-    {
-      "code" : "D",
-      "display" : "Betydning",
-      "definition" : "Betydning",
-      "concept" : [
-        {
-          "code" : "D2",
-          "display" : "Oplever begrænsninger",
-          "definition" : "Oplever begrænsninger"
-        },
-        {
-          "code" : "D1",
-          "display" : "Oplever ikke begrænsninger",
-          "definition" : "Oplever ikke begrænsninger"
-        }
-      ]
-    },
-    {
-      "code" : "A",
-      "display" : "Henvendelse/henvisning fra",
-      "definition" : "Henvendelse/henvisning fra",
-      "concept" : [
-        {
-          "code" : "A4",
-          "display" : "Hjemmeplejen",
-          "definition" : "Hjemmeplejen"
-        },
-        {
-          "code" : "A8",
-          "display" : "Anden kommune",
-          "definition" : "Anden kommune"
-        },
-        {
-          "code" : "A9",
-          "display" : "Egen læge/vagtlæge",
-          "definition" : "Egen læge/vagtlæge"
-        },
-        {
-          "code" : "A14",
-          "display" : "Sygehus - akutmodtagelse",
-          "definition" : "Sygehus - akutmodtagelse"
-        },
-        {
-          "code" : "A11",
-          "display" : "Sygehus - kirurgisk",
-          "definition" : "Sygehus - kirurgisk"
-        },
-        {
-          "code" : "A10",
-          "display" : "Speciallæge",
-          "definition" : "Speciallæge"
-        },
-        {
-          "code" : "A6",
-          "display" : "Træning",
-          "definition" : "Træning"
-        },
-        {
-          "code" : "A3",
-          "display" : "Sagsbehandler, anden forvaltning",
-          "definition" : "Sagsbehandler, anden forvaltning"
-        },
-        {
-          "code" : "A12",
-          "display" : "Sygehus - medicinsk",
-          "definition" : "Sygehus - medicinsk"
-        },
-        {
-          "code" : "A5",
-          "display" : "Hjemmesygeplejen",
-          "definition" : "Hjemmesygeplejen"
-        },
-        {
-          "code" : "A13",
-          "display" : "Sygehus - psykiatrisk",
-          "definition" : "Sygehus - psykiatrisk"
-        },
-        {
-          "code" : "A7",
-          "display" : "Sundhedsfremme og forebyggelse",
-          "definition" : "Sundhedsfremme og forebyggelse"
-        },
-        {
-          "code" : "A2",
-          "display" : "Pårørende",
-          "definition" : "Pårørende"
-        },
-        {
-          "code" : "A1",
-          "display" : "Borger",
-          "definition" : "Borger"
-        },
-        {
-          "code" : "A15",
-          "display" : "Andre",
-          "definition" : "Andre"
-        }
-      ]
-    },
-    {
-      "code" : "C",
-      "display" : "Udførelse",
-      "definition" : "Udførelse",
-      "concept" : [
-        {
-          "code" : "C1",
-          "display" : "Udfører selv",
-          "definition" : "Udfører selv"
-        },
-        {
-          "code" : "C2",
-          "display" : "Udfører dele af",
-          "definition" : "Udfører dele af"
-        },
-        {
-          "code" : "C3",
-          "display" : "Udfører ikke selv",
-          "definition" : "Udfører ikke selv"
-        },
-        {
-          "code" : "C4",
-          "display" : "Ikke relevant",
-          "definition" : "Ikke relevant"
-        }
-      ]
-    },
-    {
-      "code" : "0fa991ef_adf5_4202_8cfe_a31454ed6e9d",
-      "display" : "Kommunale sundhedsfremme og forebyggelsestilstande",
-      "definition" : "Kommunale sundhedsfremme og forebyggelsestilstande.",
-      "concept" : [
-        {
-          "code" : "3547a306_8623_4713_a8ce_db1e82839c50",
-          "display" : "Mental sundhed",
-          "definition" : "Mental sundhed",
-          "concept" : [
-            {
-              "code" : "525b5dd8_d62b_4efa_bf66_262ac47eca5b",
-              "display" : "Emotionel funktion",
-              "definition" : "Mentale funktioner forbundet med følelser og affektive komponenter i sindet. Fx følelse af nedtrykthed, stressende situationer, ængstelighed eller bekymring, i forbindelse med at have en kronisk lidelse."
-            },
-            {
-              "code" : "0520a107_2bb0_47b8_8856_c53e27607e51",
-              "display" : "Kognitiv funktion",
-              "definition" : "Beskrivelse af ændringer og fund relateret til evnen til at forstå, ræsonnere, reflektere.\n\nEksempler: At være i stand til at problemløse og indlære, samt til beslutningstagning."
-            },
-            {
-              "code" : "43ad3091_f684_4d6f_8885_20ecd1cf2255",
-              "display" : "Kropspfattelse",
-              "definition" : "Beskrivelse af ændringer og fund relateret til kropsopfattelse.\n\nEksempler: At finde sig til rette med en ændret eller forstyrret kropsopfattelse, som kan skyldes ændringer i oplevelsen af egen seksualitet eller intimitet, i forbindelse med at have en kronisk lidelse."
-            },
-            {
-              "code" : "Trivsel",
-              "display" : "Trivsel",
-              "definition" : "Beskrivelse af ændringer og fund relateret til  håndtering af egen livssituation og følelser forbundet hermed.\n\nEksempler: Følelse af nedtrykthed, oplevelse af stress, ængstelighed eller bekymring i forbindelse med at have en kronisk lidelse."
-            },
-            {
-              "code" : "cb55874a_93d9_45c7_a25a_8ff677c24385",
-              "display" : "Søvn og hvile",
-              "definition" : "Beskrivelse af ændringer og fund relateret til søvn og hvilemønster.\n\nEksempler: Indvirkningen på de nære omgivelser, på familiens livsstil, det daglige aktivitetsmønster og borgerens fysiske form."
-            }
-          ]
-        },
-        {
-          "code" : "7b3b3587_4ddd_4b93_a81b_455bfc601492",
-          "display" : "Hverdagsliv",
-          "definition" : "Hverdagsliv",
-          "concept" : [
-            {
-              "code" : "08042057_72f4_4798_a727_75ce6205dc86",
-              "display" : "Sociale relationer",
-              "definition" : "Beskrivelse af evne, lyst og vilje til at indgå i sociale relationer og netværk - omfatter familie, det umiddelbare netværk og større fællesskaber.\n\nEksempler: Deltage i familieliv, selskabelighed, sport, leg eller fornøjelse sammen med andre."
-            },
-            {
-              "code" : "fab34c19_4805_45af_b961_56099c849744",
-              "display" : "Daglige aktiviteter",
-              "definition" : "Beskrivelse af ændringer og fund relateret til basale aktiviteter i hverdagen. At kunne planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen.\n\nEksempler: Planlægge indkøb, strukturere og administrere tid og energi i forhold til forskellige aktiviteter - skole/arbejde/hobby eller motionsaktiviteter."
-            }
-          ]
-        },
-        {
-          "code" : "b349c7ec_86c5_4c52_aaf2_9034d98b0e3b",
-          "display" : "Sundhedsadfærd",
-          "definition" : "Sundhedsadfærd",
-          "concept" : [
-            {
-              "code" : "1a34ed6c_083b_451f_b8c8_137f99126b0c",
-              "display" : "Tobak og nikotin",
-              "definition" : "Beskrivelse af ændringer og fund relateret til brug af tobak og andre nikotinprodukter.\n\nEksempler: Cigaretter, pibe, vandpibe, e-cigaretter, snus, andre nikotinprodukter. Borgere, der oplever tilbagefald i forbindelse med ophør."
-            },
-            {
-              "code" : "57b8979f_cf46_4312_aafa_3a0dd93aa921",
-              "display" : "Alkohol",
-              "definition" : "Beskrivelse af ændringer og fund relateret til alkohol.\n\nEksempler: Uhensigtsmæssig drikkefrekvens, drikkevaner og/eller manglende evne til at kontrollere drikkemønster. Afvise eller vedkende sig brugen af alkohol."
-            },
-            {
-              "code" : "bb7e9e71_73f6_4ec6_a0bf_eaec1e5982b4",
-              "display" : "Sundhedskompetence",
-              "definition" : "Beskrivelse af ændringer og fund relateret til at finde, forstå, vurdere og bruge informationer til at tage beslutninger om sundhed og handle herefter.\n\nEksempler: Samarbejde og kontakt med sundhedsvæsenet, indsigt i eget helbred og behandling."
-            },
-            {
-              "code" : "f0b62265_6c83_4239_af97_4d6e9ba9dea7",
-              "display" : "Medicin og stoffer",
-              "definition" : "Beskrivelse af ændringer eller fund relateret til uhensigtsmæssig indtagelse af medicin og stoffer.\n\nEksempler: Uhensigtsmæssigt forbrug eller misbrug af håndkøbsmedicin, ordinerede lægemidler og narkorelaterede stoffer."
-            },
-            {
-              "code" : "f1f1eee3_a3ea_4ca1_bfa9_ebb381af1a1f",
-              "display" : "Fysisk aktivitet",
-              "definition" : "Beskrivelse af ændringer og fund relateret til borgerens fysiske aktivitetsniveau.\n\nEksempler: Hyppighed, intensitet i motionsmønster, uhensigtsmæssigt  motionsmønster eller inaktivitet."
-            },
-            {
-              "code" : "f715168e_125b_4d00_8e93_2ca4147ed13f",
-              "display" : "Spisemønster",
-              "definition" : "Beskrivelse af ændringer og fund vedr. uhensigtsmæssigheder relateret til borgerens spisemønster.\n\nEksempler: Hyppighed af måltider, varieret kost og mængder af mad der indtages."
-            }
-          ]
-        },
-        {
-          "code" : "d03da587_94dc_46e6_ba71_eb1e43ec7df6",
-          "display" : "Kroppen",
-          "definition" : "Kroppen",
-          "concept" : [
-            {
-              "code" : "43f0b6da_11da_4eed_b00b_19b2177690b5",
-              "display" : "Håndtere genstande",
-              "definition" : "Beskrivelse af ændringer og fund relateret til evnen til fysisk at løfte, bære, flytte og håndtere genstande.\n\nEksempler: At være i stand til at løfte, bære, håndtere eller styre maskiner eller redskaber i hverdagen."
-            },
-            {
-              "code" : "880cdd75_c63a_44a0_a4e4_8209644c8628",
-              "display" : "Kontinens",
-              "definition" : "Beskrivelse af ændringer og fund relateret til urin- og afføringsmønstre.\n\nEksempler: Stress- eller urgeinkontinens og obstipation eller diarré."
-            },
-            {
-              "code" : "abc0b770_d080_4cc8_851a_aa62556730e6",
-              "display" : "Mobilitet og bevægelse",
-              "definition" : "Beskrivelse af ændringer og fund relateret til mobilitet og det at bevæge sig.\n\nEksempler: Bevæge sig omkring i hjemmet eller i nærmiljøet. Indendørs, udendørs med eller uden hjælpemidler. Gælder såvel forflytninger, som at bevæge sig fra A til B."
-            },
-            {
-              "code" : "c0ee1cf6_47a9_4523_8fda_a80a13e28e30",
-              "display" : "Ernæring",
-              "definition" : "Beskrivelse af ændringer og fund relateret til indtag af mad og drikke. Fokus på det som borgeren indtager - ud fra et ernæringsperspektiv.\n\nEksempler: Energisammensætning og indhold af næringsstoffer i mad og drikke, som borgeren indtager i hverdagen."
-            },
-            {
-              "code" : "e33396bb_019a_4fda_b901_1dbfdea1fc10",
-              "display" : "Respiration",
-              "definition" : "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige vejrtrækningsforandringer.\n\nEksempler: Uregelmæssig respirationsfrekvens, hoste, slimdannelse eller åndenød."
-            },
-            {
-              "code" : "e3ff3fea_a4ff_4c7b_ad04_f4aad2e67fd3",
-              "display" : "Cirkulation",
-              "definition" : "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige kredsløbsforandringer.\n\nEksempler: Hævelser, ødemer, sårdannelse eller påvirket gangfunktion."
-            },
-            {
-              "code" : "e7531532_7b7f_4ac0_863a_0b6a4cbe6ce2",
-              "display" : "Smerte",
-              "definition" : "Beskrivelse af ændringer og fund relateret til smerte, samt eventuelle årsager til eller sammenhænge med \nsmerteoplevelsen.\n\nEksempler: Påvirket smertemønster, smertefornemmelse og smerteintensitet."
-            },
-            {
-              "code" : "febbd20d_f5ff_41e7_bf12_dfa0700678e0",
-              "display" : "Vægt",
-              "definition" : "Beskrivelse af ændringer og fund relateret til vægt.\n\nEksempler: Undervægt, overvægt og/eller uhensigtsmæssig eller uplanlagt vægtændring."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "code" : "102ea764_d2cf_4a24_979d_68c2e8d638cf",
-      "display" : "Kommunale sundhedsfremme og forebyggelsesindsatser",
-      "definition" : "Forebyggelsestilbud i forbindelse med kronisk sygdom.",
-      "concept" : [
-        {
-          "code" : "c203c6b5_3be0_40a8_8204_e93751deabf5",
-          "display" : "Tobaksafvænning",
-          "definition" : "Rådgivning om og støtte til forandring af vaner i relation til tobaksanvendelse."
-        },
-        {
-          "code" : "01a500f6_c221_4fd0_b518_cd361218b60d",
-          "display" : "Madlavning i praksis",
-          "definition" : "Aktiviteter hvor kostråd, ernæringsanbefalinger samt hensigtsmæssige mad- og måltidsvaner omsættes til praksis.\nFormålet med madlavning i praksis er at styrke borgerens mulighed for at efterleve kostråd og ernæringsanbefalinger i hverdagen i forhold til generelle og/eller sygdomsspecifikke anbefalinger.\n\nEksempler: Gennemgang af opskrifter, indkøb af madvarer, brug af attrapper, indkøbsguide eller tallerkenmodeller, inspiration til tilberedning og sammensætning af måltider, fællesspisning, valg af råvarer."
-        },
-        {
-          "code" : "03a3ebdb_9e2d_4be1_b32b_42f0bd2a3362",
-          "display" : "Afsluttende samtale",
-          "definition" : "Samtale der afslutter en eller flere indsatser.\nFormålet med den afsluttende samtale er at afslutte borgerens forløb, at fremme og fastholde motivation for forandring og afdække behov for opfølgning efter endt forløb.\n\nEksempler: Evaluering af indsatser og borgers mål, plan og mål for borgerens fastholdelse efter afslutning, klarhed over borgerens videre forløb, kontakt til praktiserende læge eller evt. andre dele af sundhedsvæsenet."
-        },
-        {
-          "code" : "61692d91_69b8_4830_9453_3d58454e49d3",
-          "display" : "Færdighedstræning",
-          "definition" : "Vejledning, introduktion og igangsætning af aktiviteter, der bidrager til øget selvhjulpenhed i hverdagslivet.\nFormålet med færdighedstræning er, at borgeren tilegner sig viden om, indlærer og træner almindelige daglige færdigheder, som er sundhedsfremmende, og som underbygger et aktivt og selvhjulpent hverdagsliv.\n\nEksempler: Vejledning, introduktion og igangsætning af hverdagsaktiviteter ifm. transport, hverdagsaktiviteter i hjemmet eller på arbejdspladsen, færdighedstræning ved anvendelse af hjælpemidler. Vejledning i at planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen. Vejledning i hensigtsmæssig og energibesparende udførelse af aktiviteter."
-        },
-        {
-          "code" : "Nikotin_og_tobaksafvaenning",
-          "display" : "Nikotin- og tobaksafvænning",
-          "definition" : "Rådgivning om og støtte til forandring af vaner i relation til nikotin- og tobaksafvænning.\nFormålet med nikotin- og tobaksafvænning er at rådgive og støtte borgeren i at opnå reduktion eller ophør i anvendelsen af nikotin og/eller tobaksprodukter.\n\nEksempler: Afdækning af forbrugs-profil, håndtering af risikosituationer, rådgivning om muligheder for trangreducerendemedicin, viden om tilgængelige redskaber og vaneændringer, vægt i forbindelse med nikotin- og rygestop, helbredsrisici forbundet med nikotin og røgforbrug, helbredsfordele ved ophør."
-        },
-        {
-          "code" : "6eddbaf7_2a73_49d4_91e7_6138d419f58c",
-          "display" : "Afklarende samtale",
-          "definition" : "Samtale der sikrer afdækning af borgerens tilstande samt behov og motivation for forandring ud fra borgerens situation og ressourcer.\nFormålet med den afklarende samtale er at foretage en individuel behovsvurdering samt at afdække borgerens motivation for og ressourcer til at gennemføre et forløb og ændringer i hverdagslivet. Afdækningen skal bidrage til en fælles forståelse af forventninger til indsatser, herunder de overordnede målsætninger med deltagelse, og støtte borgeren i behovsorienteret prioritering af indsatser og aktiviteter i privat- og/eller foreningsregi.\n\nEksempler: Afklaring af hvad der er vigtigt for borgeren, afklaring af handlekompetencer og ressourcer, afklaring af motivation, afklaring af \nsygdomssituation og risikofaktorer, udarbejdelse af individuel plan for videre forløb, afklaring af behov for koordinering med andre sektorer, afklaring af behov for inddragelse af pårørende."
-        },
-        {
-          "code" : "924e9828_84cf_4689_9551_0ebb6dc71b98",
-          "display" : "Samtale om alkohol",
-          "definition" : "Rådgivning om og støtte til hensigtsmæssig alkoholadfærd.\nFormålet med en samtale om alkohol er at rådgive og støtte borgeren i at formulere og opnå mål om reduktion eller ophør af alkoholforbrug.\n\nEksempler: Henvisning til alkoholbehandling efter Sundhedslovens  (        <a href="CodeSystem-FSIII.json.html">src</a>
-)
-      </li>
-      <li>
- 116 i Serviceloven"/&gt;
-      &lt;concept&gt;
-        &lt;code value="2e43fc47-573b-498d-adc7-6d9b6edb8f15"/&gt;
-        &lt;display value="Boligindretning"/&gt;
-        &lt;definition
-                    value="Indsatsen dækker hjælp til indretning af bolig til personer med varigt nedsat fysisk eller psykisk funktionsevne, således at boligen bliver bedre egnet som opholdssted for den pågældende. I ganske særlige tilfælde kan der ydes hjælp til anskaffelse af anden bolig. 
 
-Eksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil."/&gt;
-      &lt;/concept&gt;
-    &lt;/concept&gt;
-  &lt;/concept&gt;
+          KL Terminologi  &reg;&copy; HL7 |
+             
+                Creative Commons 0
+         (        <a href="en/searchform.html">src</a>
+)
+      </li>
+      <li>
+ 116 i Serviceloven&lt;/p&gt;
+&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td style="white-space:nowrap"&gt;&nbsp;&nbsp;&nbsp;&nbsp;2e43fc47-573b-498d-adc7-6d9b6edb8f15&lt;a name="FSIII-2e43fc47-573b-498d-adc7-6d9b6edb8f15"&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Boligindretning&lt;/td&gt;&lt;td&gt;&lt;div&gt;&lt;p&gt;Indsatsen dækker hjælp til indretning af bolig til personer med varigt nedsat fysisk eller psykisk funktionsevne, således at boligen bliver bedre egnet som opholdssted for den pågældende. I ganske særlige tilfælde kan der ydes hjælp til anskaffelse af anden bolig.&lt;/p&gt;
+&lt;p&gt;Eksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil.&lt;/p&gt;
+&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+  &lt;/text&gt;
+  &lt;url value="urn:oid:1.2.208.176.2.21"/&gt;
+  &lt;identifier&gt;
+    &lt;system value="urn:oid"/&gt;
+    &lt;value value="urn:oid:1.2.208.176.2.21"/&gt;
+  &lt;/identifier&gt;
+  &lt;version value="3.0.0"/&gt;
+  &lt;name value="FSIII"/&gt;
+  &lt;title value="FSIII"/&gt;
+  &lt;status value="active"/&gt;
+  &lt;experimental value="false"/&gt;
+  &lt;date value="2026-12-22T15:54:35+01:00"/&gt;
+  &lt;publisher value="Kommunernes Landsforening"/&gt;
+  &lt;contact&gt;
+    &lt;name value="Kommunernes Landsforening"/&gt;
+    &lt;telecom&gt;
+      &lt;system value="url"/&gt;
+      &lt;value value="http://kl.dk"/&gt;
+    &lt;/telecom&gt;
+  &lt;/contact&gt;
+  &lt;description value="Codes from FSIII"/&gt;
+  &lt;caseSensitive value="true"/&gt;
+  &lt;hierarchyMeaning value="is-a"/&gt;
+  &lt;content value="complete"/&gt;
   &lt;concept&gt;
-    &lt;code value="F"/&gt;
-    &lt;display value="Generelle oplysninger"/&gt;
-    &lt;definition value="Generelle oplysninger"/&gt;
-    &lt;concept&gt;
-      &lt;code value="F3"/&gt;
-      &lt;display value="Ressourcer"/&gt;
-      &lt;definition
-                  value="Fysiske som psykiske kræfter eksempelvis i form af fysiske sundhed og styrke samt psykiske sundhed og styrke, herunder tanker, måder at forholde sig til situationer og andre mennesker på."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F2"/&gt;
-      &lt;display value="Motivation"/&gt;
-      &lt;definition
-                  value="Beskriver den drivkraft, der får mennesker til at handle, som de gør. Motivation er en proces, hvor en målrettet aktivitet initieres og fastholdes."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F1"/&gt;
-      &lt;display value="Mestring"/&gt;
-      &lt;definition
-                  value="De strategier og den adfærd, hvor en person bevidst eller ubevidst mindsker sin sandsynlighed for at blive udsat for sygdom, funktionsnedsættelse, sociale problemer eller ulykker. (Også gældende i forhold til familie og netværk)."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F7"/&gt;
-      &lt;display value="Livshistorie"/&gt;
-      &lt;definition
-                  value="En beskrivelse af borgerens oplevelse af væsentlige begivenheder, interesser og gøremål igennem livet."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F6"/&gt;
-      &lt;display value="Uddannelse og job"/&gt;
-      &lt;definition
-                  value="Uddannelses- og/eller erhvervsmæssige baggrund. Ex folkeskole, erhvervsuddannelse, universitetsuddannelse. Erhvervsmæssige baggrund er det eller de sidste jobs personen har haft på arbejdsmarkedet."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F8"/&gt;
-      &lt;display value="Netværk"/&gt;
-      &lt;definition
-                  value="Personer som er tæt på borgeren, og som giver praktisk og/eller følelsesmæssigt støtte og omsorg overfor borgeren. Netværk kan være offentligt eller privat. Et offentligt netværk består af personlige hjælpere, sundhedspersonale og andre professionelle primært omsorgsgivere. Privat netværk er familie, slægtning, venner og bekendtskaber."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F9"/&gt;
-      &lt;display value="Helbredsoplysninger"/&gt;
-      &lt;definition
-                  value="Helbredsoplysninger: Aktuelle eller tidligere sygdomme og handicap der har betydning for borgerens situation. Sundhedsfaglige kontakter: Medarbejder eller enheder indenfor sundhedsvæsenet borgeren er tilknyttet, fx øjenlæge, tandlæge, fodterapeut eller afdeling/ambulatorium."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F5"/&gt;
-      &lt;display value="Vaner"/&gt;
-      &lt;definition
-                  value="Regelmæssig adfærd som borgeren har tillært gennem stadig gentagelse og udførelse helt eller delvist ubevidst.Vaner er fx døgnrytmen, måden at blive tiltalt på, kontakt med medmennesker og relationer, måde at anskue verden på."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F12"/&gt;
-      &lt;display value="Boligens indretning"/&gt;
-      &lt;definition
-                  value="En beskrivelse af boligens fysiske rammer og omgivelser, der har betydning for borgerens hverdagsliv og funktionsevne."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F10"/&gt;
-      &lt;display value="Hjælpemidler"/&gt;
-      &lt;definition
-                  value="Udstyr, produkter og teknologi som anvendes af borgeren i daglige aktiviteter, inkl. sådanne som er tilpasset eller særligt fremstillet til, implanteret i, placeret på eller nær personen, som anvender dem. (Inkl. almindelige genstande og hjælpemidler og teknologi til personlig anvendelse)."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="F4"/&gt;
-      &lt;display value="Roller"/&gt;
-      &lt;definition
-                  value="De roller som er særligt vigtige for borgeren i forhold til familie, arbejde og samfund."/&gt;
-    &lt;/concept&gt;
-  &lt;/concept&gt;
-  &lt;concept&gt;
-    &lt;code value="D"/&gt;
-    &lt;display value="Betydning"/&gt;
-    &lt;definition value="Betydning"/&gt;
-    &lt;concept&gt;
-      &lt;code value="D2"/&gt;
-      &lt;display value="Oplever begrænsninger"/&gt;
-      &lt;definition value="Oplever begrænsninger"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="D1"/&gt;
-      &lt;display value="Oplever ikke begrænsninger"/&gt;
-      &lt;definition value="Oplever ikke begrænsninger"/&gt;
-    &lt;/concept&gt;
-  &lt;/concept&gt;
-  &lt;concept&gt;
-    &lt;code value="A"/&gt;
-    &lt;display value="Henvendelse/henvisning fra"/&gt;
-    &lt;definition value="Henvendelse/henvisning fra"/&gt;
-    &lt;concept&gt;
-      &lt;code value="A4"/&gt;
-      &lt;display value="Hjemmeplejen"/&gt;
-      &lt;definition value="Hjemmeplejen"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A8"/&gt;
-      &lt;display value="Anden kommune"/&gt;
-      &lt;definition value="Anden kommune"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A9"/&gt;
-      &lt;display value="Egen læge/vagtlæge"/&gt;
-      &lt;definition value="Egen læge/vagtlæge"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A14"/&gt;
-      &lt;display value="Sygehus - akutmodtagelse"/&gt;
-      &lt;definition value="Sygehus - akutmodtagelse"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A11"/&gt;
-      &lt;display value="Sygehus - kirurgisk"/&gt;
-      &lt;definition value="Sygehus - kirurgisk"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A10"/&gt;
-      &lt;display value="Speciallæge"/&gt;
-      &lt;definition value="Speciallæge"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A6"/&gt;
-      &lt;display value="Træning"/&gt;
-      &lt;definition value="Træning"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A3"/&gt;
-      &lt;display value="Sagsbehandler, anden forvaltning"/&gt;
-      &lt;definition value="Sagsbehandler, anden forvaltning"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A12"/&gt;
-      &lt;display value="Sygehus - medicinsk"/&gt;
-      &lt;definition value="Sygehus - medicinsk"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A5"/&gt;
-      &lt;display value="Hjemmesygeplejen"/&gt;
-      &lt;definition value="Hjemmesygeplejen"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A13"/&gt;
-      &lt;display value="Sygehus - psykiatrisk"/&gt;
-      &lt;definition value="Sygehus - psykiatrisk"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A7"/&gt;
-      &lt;display value="Sundhedsfremme og forebyggelse"/&gt;
-      &lt;definition value="Sundhedsfremme og forebyggelse"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A2"/&gt;
-      &lt;display value="Pårørende"/&gt;
-      &lt;definition value="Pårørende"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A1"/&gt;
-      &lt;display value="Borger"/&gt;
-      &lt;definition value="Borger"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="A15"/&gt;
-      &lt;display value="Andre"/&gt;
-      &lt;definition value="Andre"/&gt;
-    &lt;/concept&gt;
-  &lt;/concept&gt;
-  &lt;concept&gt;
-    &lt;code value="C"/&gt;
-    &lt;display value="Udførelse"/&gt;
-    &lt;definition value="Udførelse"/&gt;
-    &lt;concept&gt;
-      &lt;code value="C1"/&gt;
-      &lt;display value="Udfører selv"/&gt;
-      &lt;definition value="Udfører selv"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="C2"/&gt;
-      &lt;display value="Udfører dele af"/&gt;
-      &lt;definition value="Udfører dele af"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="C3"/&gt;
-      &lt;display value="Udfører ikke selv"/&gt;
-      &lt;definition value="Udfører ikke selv"/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="C4"/&gt;
-      &lt;display value="Ikke relevant"/&gt;
-      &lt;definition value="Ikke relevant"/&gt;
-    &lt;/concept&gt;
-  &lt;/concept&gt;
-  &lt;concept&gt;
-    &lt;code value="0fa991ef_adf5_4202_8cfe_a31454ed6e9d"/&gt;
+    &lt;code value="0fa991ef-adf5-4202-8cfe-a31454ed6e9d"/&gt;
     &lt;display value="Kommunale sundhedsfremme og forebyggelsestilstande"/&gt;
     &lt;definition value="Kommunale sundhedsfremme og forebyggelsestilstande."/&gt;
     &lt;concept&gt;
-      &lt;code value="3547a306_8623_4713_a8ce_db1e82839c50"/&gt;
+      &lt;code value="3547a306-8623-4713-a8ce-db1e82839c50"/&gt;
       &lt;display value="Mental sundhed"/&gt;
       &lt;definition value="Mental sundhed"/&gt;
       &lt;concept&gt;
-        &lt;code value="525b5dd8_d62b_4efa_bf66_262ac47eca5b"/&gt;
-        &lt;display value="Emotionel funktion"/&gt;
-        &lt;definition
-                    value="Mentale funktioner forbundet med følelser og affektive komponenter i sindet. Fx følelse af nedtrykthed, stressende situationer, ængstelighed eller bekymring, i forbindelse med at have en kronisk lidelse."/&gt;
-      &lt;/concept&gt;
-      &lt;concept&gt;
-        &lt;code value="0520a107_2bb0_47b8_8856_c53e27607e51"/&gt;
+        &lt;code value="0520a107-2bb0-47b8-8856-c53e27607e51"/&gt;
         &lt;display value="Kognitiv funktion"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til evnen til at forstå, ræsonnere, reflektere.
@@ -909,15 +132,15 @@ Eksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r),
 Eksempler: At være i stand til at problemløse og indlære, samt til beslutningstagning."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="43ad3091_f684_4d6f_8885_20ecd1cf2255"/&gt;
-        &lt;display value="Kropspfattelse"/&gt;
+        &lt;code value="43ad3091-f684-4d6f-8885-20ecd1cf2255"/&gt;
+        &lt;display value="Kropsopfattelse"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til kropsopfattelse.
 
 Eksempler: At finde sig til rette med en ændret eller forstyrret kropsopfattelse, som kan skyldes ændringer i oplevelsen af egen seksualitet eller intimitet, i forbindelse med at have en kronisk lidelse."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="Trivsel"/&gt;
+        &lt;code value="ba083ca7-fe46-41d0-acd5-85851ac8137f"/&gt;
         &lt;display value="Trivsel"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til  håndtering af egen livssituation og følelser forbundet hermed.
@@ -925,7 +148,7 @@ Eksempler: At finde sig til rette med en ændret eller forstyrret kropsopfattels
 Eksempler: Følelse af nedtrykthed, oplevelse af stress, ængstelighed eller bekymring i forbindelse med at have en kronisk lidelse."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="cb55874a_93d9_45c7_a25a_8ff677c24385"/&gt;
+        &lt;code value="cb55874a-93d9-45c7-a25a-8ff677c24385"/&gt;
         &lt;display value="Søvn og hvile"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til søvn og hvilemønster.
@@ -934,11 +157,11 @@ Eksempler: Indvirkningen på de nære omgivelser, på familiens livsstil, det da
       &lt;/concept&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="7b3b3587_4ddd_4b93_a81b_455bfc601492"/&gt;
+      &lt;code value="7b3b3587-4ddd-4b93-a81b-455bfc601492"/&gt;
       &lt;display value="Hverdagsliv"/&gt;
       &lt;definition value="Hverdagsliv"/&gt;
       &lt;concept&gt;
-        &lt;code value="08042057_72f4_4798_a727_75ce6205dc86"/&gt;
+        &lt;code value="08042057-72f4-4798-a727-75ce6205dc86"/&gt;
         &lt;display value="Sociale relationer"/&gt;
         &lt;definition
                     value="Beskrivelse af evne, lyst og vilje til at indgå i sociale relationer og netværk - omfatter familie, det umiddelbare netværk og større fællesskaber.
@@ -946,7 +169,7 @@ Eksempler: Indvirkningen på de nære omgivelser, på familiens livsstil, det da
 Eksempler: Deltage i familieliv, selskabelighed, sport, leg eller fornøjelse sammen med andre."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="fab34c19_4805_45af_b961_56099c849744"/&gt;
+        &lt;code value="fab34c19-4805-45af-b961-56099c849744"/&gt;
         &lt;display value="Daglige aktiviteter"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til basale aktiviteter i hverdagen. At kunne planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen.
@@ -955,11 +178,11 @@ Eksempler: Planlægge indkøb, strukturere og administrere tid og energi i forho
       &lt;/concept&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="b349c7ec_86c5_4c52_aaf2_9034d98b0e3b"/&gt;
+      &lt;code value="b349c7ec-86c5-4c52-aaf2-9034d98b0e3b"/&gt;
       &lt;display value="Sundhedsadfærd"/&gt;
       &lt;definition value="Sundhedsadfærd"/&gt;
       &lt;concept&gt;
-        &lt;code value="1a34ed6c_083b_451f_b8c8_137f99126b0c"/&gt;
+        &lt;code value="1a34ed6c-083b-451f-b8c8-137f99126b0c"/&gt;
         &lt;display value="Tobak og nikotin"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til brug af tobak og andre nikotinprodukter.
@@ -967,7 +190,7 @@ Eksempler: Planlægge indkøb, strukturere og administrere tid og energi i forho
 Eksempler: Cigaretter, pibe, vandpibe, e-cigaretter, snus, andre nikotinprodukter. Borgere, der oplever tilbagefald i forbindelse med ophør."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="57b8979f_cf46_4312_aafa_3a0dd93aa921"/&gt;
+        &lt;code value="57b8979f-cf46-4312-aafa-3a0dd93aa921"/&gt;
         &lt;display value="Alkohol"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til alkohol.
@@ -975,7 +198,7 @@ Eksempler: Cigaretter, pibe, vandpibe, e-cigaretter, snus, andre nikotinprodukte
 Eksempler: Uhensigtsmæssig drikkefrekvens, drikkevaner og/eller manglende evne til at kontrollere drikkemønster. Afvise eller vedkende sig brugen af alkohol."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="bb7e9e71_73f6_4ec6_a0bf_eaec1e5982b4"/&gt;
+        &lt;code value="bb7e9e71-73f6-4ec6-a0bf-eaec1e5982b4"/&gt;
         &lt;display value="Sundhedskompetence"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til at finde, forstå, vurdere og bruge informationer til at tage beslutninger om sundhed og handle herefter.
@@ -983,7 +206,7 @@ Eksempler: Uhensigtsmæssig drikkefrekvens, drikkevaner og/eller manglende evne 
 Eksempler: Samarbejde og kontakt med sundhedsvæsenet, indsigt i eget helbred og behandling."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="f0b62265_6c83_4239_af97_4d6e9ba9dea7"/&gt;
+        &lt;code value="f0b62265-6c83-4239-af97-4d6e9ba9dea7"/&gt;
         &lt;display value="Medicin og stoffer"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer eller fund relateret til uhensigtsmæssig indtagelse af medicin og stoffer.
@@ -991,7 +214,7 @@ Eksempler: Samarbejde og kontakt med sundhedsvæsenet, indsigt i eget helbred og
 Eksempler: Uhensigtsmæssigt forbrug eller misbrug af håndkøbsmedicin, ordinerede lægemidler og narkorelaterede stoffer."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="f1f1eee3_a3ea_4ca1_bfa9_ebb381af1a1f"/&gt;
+        &lt;code value="f1f1eee3-a3ea-4ca1-bfa9-ebb381af1a1f"/&gt;
         &lt;display value="Fysisk aktivitet"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til borgerens fysiske aktivitetsniveau.
@@ -999,7 +222,7 @@ Eksempler: Uhensigtsmæssigt forbrug eller misbrug af håndkøbsmedicin, ordiner
 Eksempler: Hyppighed, intensitet i motionsmønster, uhensigtsmæssigt  motionsmønster eller inaktivitet."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="f715168e_125b_4d00_8e93_2ca4147ed13f"/&gt;
+        &lt;code value="f715168e-125b-4d00-8e93-2ca4147ed13f"/&gt;
         &lt;display value="Spisemønster"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund vedr. uhensigtsmæssigheder relateret til borgerens spisemønster.
@@ -1008,11 +231,11 @@ Eksempler: Hyppighed af måltider, varieret kost og mængder af mad der indtages
       &lt;/concept&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="d03da587_94dc_46e6_ba71_eb1e43ec7df6"/&gt;
+      &lt;code value="d03da587-94dc-46e6-ba71-eb1e43ec7df6"/&gt;
       &lt;display value="Kroppen"/&gt;
       &lt;definition value="Kroppen"/&gt;
       &lt;concept&gt;
-        &lt;code value="43f0b6da_11da_4eed_b00b_19b2177690b5"/&gt;
+        &lt;code value="43f0b6da-11da-4eed-b00b-19b2177690b5"/&gt;
         &lt;display value="Håndtere genstande"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til evnen til fysisk at løfte, bære, flytte og håndtere genstande.
@@ -1020,7 +243,7 @@ Eksempler: Hyppighed af måltider, varieret kost og mængder af mad der indtages
 Eksempler: At være i stand til at løfte, bære, håndtere eller styre maskiner eller redskaber i hverdagen."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="880cdd75_c63a_44a0_a4e4_8209644c8628"/&gt;
+        &lt;code value="880cdd75-c63a-44a0-a4e4-8209644c8628"/&gt;
         &lt;display value="Kontinens"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til urin- og afføringsmønstre.
@@ -1028,7 +251,7 @@ Eksempler: At være i stand til at løfte, bære, håndtere eller styre maskiner
 Eksempler: Stress- eller urgeinkontinens og obstipation eller diarré."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="abc0b770_d080_4cc8_851a_aa62556730e6"/&gt;
+        &lt;code value="abc0b770-d080-4cc8-851a-aa62556730e6"/&gt;
         &lt;display value="Mobilitet og bevægelse"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til mobilitet og det at bevæge sig.
@@ -1036,7 +259,7 @@ Eksempler: Stress- eller urgeinkontinens og obstipation eller diarré."/&gt;
 Eksempler: Bevæge sig omkring i hjemmet eller i nærmiljøet. Indendørs, udendørs med eller uden hjælpemidler. Gælder såvel forflytninger, som at bevæge sig fra A til B."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="c0ee1cf6_47a9_4523_8fda_a80a13e28e30"/&gt;
+        &lt;code value="c0ee1cf6-47a9-4523-8fda-a80a13e28e30"/&gt;
         &lt;display value="Ernæring"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til indtag af mad og drikke. Fokus på det som borgeren indtager - ud fra et ernæringsperspektiv.
@@ -1044,7 +267,7 @@ Eksempler: Bevæge sig omkring i hjemmet eller i nærmiljøet. Indendørs, udend
 Eksempler: Energisammensætning og indhold af næringsstoffer i mad og drikke, som borgeren indtager i hverdagen."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="e33396bb_019a_4fda_b901_1dbfdea1fc10"/&gt;
+        &lt;code value="e33396bb-019a-4fda-b901-1dbfdea1fc10"/&gt;
         &lt;display value="Respiration"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige vejrtrækningsforandringer.
@@ -1052,7 +275,7 @@ Eksempler: Energisammensætning og indhold af næringsstoffer i mad og drikke, s
 Eksempler: Uregelmæssig respirationsfrekvens, hoste, slimdannelse eller åndenød."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="e3ff3fea_a4ff_4c7b_ad04_f4aad2e67fd3"/&gt;
+        &lt;code value="e3ff3fea-a4ff-4c7b-ad04-f4aad2e67fd3"/&gt;
         &lt;display value="Cirkulation"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige kredsløbsforandringer.
@@ -1060,7 +283,7 @@ Eksempler: Uregelmæssig respirationsfrekvens, hoste, slimdannelse eller ånden�
 Eksempler: Hævelser, ødemer, sårdannelse eller påvirket gangfunktion."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="e7531532_7b7f_4ac0_863a_0b6a4cbe6ce2"/&gt;
+        &lt;code value="e7531532-7b7f-4ac0-863a-0b6a4cbe6ce2"/&gt;
         &lt;display value="Smerte"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til smerte, samt eventuelle årsager til eller sammenhænge med 
@@ -1069,7 +292,7 @@ smerteoplevelsen.
 Eksempler: Påvirket smertemønster, smertefornemmelse og smerteintensitet."/&gt;
       &lt;/concept&gt;
       &lt;concept&gt;
-        &lt;code value="febbd20d_f5ff_41e7_bf12_dfa0700678e0"/&gt;
+        &lt;code value="febbd20d-f5ff-41e7-bf12-dfa0700678e0"/&gt;
         &lt;display value="Vægt"/&gt;
         &lt;definition
                     value="Beskrivelse af ændringer og fund relateret til vægt.
@@ -1079,18 +302,12 @@ Eksempler: Undervægt, overvægt og/eller uhensigtsmæssig eller uplanlagt vægt
     &lt;/concept&gt;
   &lt;/concept&gt;
   &lt;concept&gt;
-    &lt;code value="102ea764_d2cf_4a24_979d_68c2e8d638cf"/&gt;
+    &lt;code value="102ea764-d2cf-4a24-979d-68c2e8d638cf"/&gt;
     &lt;display value="Kommunale sundhedsfremme og forebyggelsesindsatser"/&gt;
     &lt;definition
                 value="Forebyggelsestilbud i forbindelse med kronisk sygdom."/&gt;
     &lt;concept&gt;
-      &lt;code value="c203c6b5_3be0_40a8_8204_e93751deabf5"/&gt;
-      &lt;display value="Tobaksafvænning"/&gt;
-      &lt;definition
-                  value="Rådgivning om og støtte til forandring af vaner i relation til tobaksanvendelse."/&gt;
-    &lt;/concept&gt;
-    &lt;concept&gt;
-      &lt;code value="01a500f6_c221_4fd0_b518_cd361218b60d"/&gt;
+      &lt;code value="01a500f6-c221-4fd0-b518-cd361218b60d"/&gt;
       &lt;display value="Madlavning i praksis"/&gt;
       &lt;definition
                   value="Aktiviteter hvor kostråd, ernæringsanbefalinger samt hensigtsmæssige mad- og måltidsvaner omsættes til praksis.
@@ -1099,7 +316,7 @@ Formålet med madlavning i praksis er at styrke borgerens mulighed for at efterl
 Eksempler: Gennemgang af opskrifter, indkøb af madvarer, brug af attrapper, indkøbsguide eller tallerkenmodeller, inspiration til tilberedning og sammensætning af måltider, fællesspisning, valg af råvarer."/&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="03a3ebdb_9e2d_4be1_b32b_42f0bd2a3362"/&gt;
+      &lt;code value="03a3ebdb-9e2d-4be1-b32b-42f0bd2a3362"/&gt;
       &lt;display value="Afsluttende samtale"/&gt;
       &lt;definition
                   value="Samtale der afslutter en eller flere indsatser.
@@ -1108,7 +325,7 @@ Formålet med den afsluttende samtale er at afslutte borgerens forløb, at fremm
 Eksempler: Evaluering af indsatser og borgers mål, plan og mål for borgerens fastholdelse efter afslutning, klarhed over borgerens videre forløb, kontakt til praktiserende læge eller evt. andre dele af sundhedsvæsenet."/&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="61692d91_69b8_4830_9453_3d58454e49d3"/&gt;
+      &lt;code value="61692d91-69b8-4830-9453-3d58454e49d3"/&gt;
       &lt;display value="Færdighedstræning"/&gt;
       &lt;definition
                   value="Vejledning, introduktion og igangsætning af aktiviteter, der bidrager til øget selvhjulpenhed i hverdagslivet.
@@ -1117,7 +334,7 @@ Formålet med færdighedstræning er, at borgeren tilegner sig viden om, indlær
 Eksempler: Vejledning, introduktion og igangsætning af hverdagsaktiviteter ifm. transport, hverdagsaktiviteter i hjemmet eller på arbejdspladsen, færdighedstræning ved anvendelse af hjælpemidler. Vejledning i at planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen. Vejledning i hensigtsmæssig og energibesparende udførelse af aktiviteter."/&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="Nikotin_og_tobaksafvaenning"/&gt;
+      &lt;code value="6d24992e-e0a2-43e7-bc27-0234622a8655"/&gt;
       &lt;display value="Nikotin- og tobaksafvænning"/&gt;
       &lt;definition
                   value="Rådgivning om og støtte til forandring af vaner i relation til nikotin- og tobaksafvænning.
@@ -1126,7 +343,7 @@ Formålet med nikotin- og tobaksafvænning er at rådgive og støtte borgeren i 
 Eksempler: Afdækning af forbrugs-profil, håndtering af risikosituationer, rådgivning om muligheder for trangreducerendemedicin, viden om tilgængelige redskaber og vaneændringer, vægt i forbindelse med nikotin- og rygestop, helbredsrisici forbundet med nikotin og røgforbrug, helbredsfordele ved ophør."/&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="6eddbaf7_2a73_49d4_91e7_6138d419f58c"/&gt;
+      &lt;code value="6eddbaf7-2a73-49d4-91e7-6138d419f58c"/&gt;
       &lt;display value="Afklarende samtale"/&gt;
       &lt;definition
                   value="Samtale der sikrer afdækning af borgerens tilstande samt behov og motivation for forandring ud fra borgerens situation og ressourcer.
@@ -1136,25 +353,425 @@ Eksempler: Afklaring af hvad der er vigtigt for borgeren, afklaring af handlekom
 sygdomssituation og risikofaktorer, udarbejdelse af individuel plan for videre forløb, afklaring af behov for koordinering med andre sektorer, afklaring af behov for inddragelse af pårørende."/&gt;
     &lt;/concept&gt;
     &lt;concept&gt;
-      &lt;code value="924e9828_84cf_4689_9551_0ebb6dc71b98"/&gt;
+      &lt;code value="924e9828-84cf-4689-9551-0ebb6dc71b98"/&gt;
       &lt;display value="Samtale om alkohol"/&gt;
       &lt;definition
                   value="Rådgivning om og støtte til hensigtsmæssig alkoholadfærd.
 Formålet med en samtale om alkohol er at rådgive og støtte borgeren i at formulere og opnå mål om reduktion eller ophør af alkoholforbrug.
 
-Eksempler: Henvisning til alkoholbehandling efter Sundhedslovens  (        <a href="CodeSystem-FSIII.xml.html">src</a>
+Eksempler: Henvisning til alkoholbehandling efter Sundhedslovens  (        <a href="en/CodeSystem-FSIII.xml.html">src</a>
 )
       </li>
       <li>
-Eksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil. (        <a href="CodeSystem-FSIII.html">src</a>
+ 116 i Serviceloven&lt;/p&gt;\n&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td style=\"white-space:nowrap\"&gt;\u00a0\u00a0\u00a0\u00a02e43fc47-573b-498d-adc7-6d9b6edb8f15&lt;a name=\"FSIII-2e43fc47-573b-498d-adc7-6d9b6edb8f15\"&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Boligindretning&lt;/td&gt;&lt;td&gt;&lt;div&gt;&lt;p&gt;Indsatsen dækker hjælp til indretning af bolig til personer med varigt nedsat fysisk eller psykisk funktionsevne, således at boligen bliver bedre egnet som opholdssted for den pågældende. I ganske særlige tilfælde kan der ydes hjælp til anskaffelse af anden bolig.&lt;/p&gt;\n&lt;p&gt;Eksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil.&lt;/p&gt;\n&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;"
+  },
+  "url" : "urn:oid:1.2.208.176.2.21",
+  "identifier" : [
+    {
+      "system" : "urn:oid",
+      "value" : "urn:oid:1.2.208.176.2.21"
+    }
+  ],
+  "version" : "3.0.0",
+  "name" : "FSIII",
+  "title" : "FSIII",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-22T15:54:35+01:00",
+  "publisher" : "Kommunernes Landsforening",
+  "contact" : [
+    {
+      "name" : "Kommunernes Landsforening",
+      "telecom" : [
+        {
+          "system" : "url",
+          "value" : "http://kl.dk"
+        }
+      ]
+    }
+  ],
+  "description" : "Codes from FSIII",
+  "caseSensitive" : true,
+  "hierarchyMeaning" : "is-a",
+  "content" : "complete",
+  "concept" : [
+    {
+      "code" : "0fa991ef-adf5-4202-8cfe-a31454ed6e9d",
+      "display" : "Kommunale sundhedsfremme og forebyggelsestilstande",
+      "definition" : "Kommunale sundhedsfremme og forebyggelsestilstande.",
+      "concept" : [
+        {
+          "code" : "3547a306-8623-4713-a8ce-db1e82839c50",
+          "display" : "Mental sundhed",
+          "definition" : "Mental sundhed",
+          "concept" : [
+            {
+              "code" : "0520a107-2bb0-47b8-8856-c53e27607e51",
+              "display" : "Kognitiv funktion",
+              "definition" : "Beskrivelse af ændringer og fund relateret til evnen til at forstå, ræsonnere, reflektere.\n\nEksempler: At være i stand til at problemløse og indlære, samt til beslutningstagning."
+            },
+            {
+              "code" : "43ad3091-f684-4d6f-8885-20ecd1cf2255",
+              "display" : "Kropsopfattelse",
+              "definition" : "Beskrivelse af ændringer og fund relateret til kropsopfattelse.\n\nEksempler: At finde sig til rette med en ændret eller forstyrret kropsopfattelse, som kan skyldes ændringer i oplevelsen af egen seksualitet eller intimitet, i forbindelse med at have en kronisk lidelse."
+            },
+            {
+              "code" : "ba083ca7-fe46-41d0-acd5-85851ac8137f",
+              "display" : "Trivsel",
+              "definition" : "Beskrivelse af ændringer og fund relateret til  håndtering af egen livssituation og følelser forbundet hermed.\n\nEksempler: Følelse af nedtrykthed, oplevelse af stress, ængstelighed eller bekymring i forbindelse med at have en kronisk lidelse."
+            },
+            {
+              "code" : "cb55874a-93d9-45c7-a25a-8ff677c24385",
+              "display" : "Søvn og hvile",
+              "definition" : "Beskrivelse af ændringer og fund relateret til søvn og hvilemønster.\n\nEksempler: Indvirkningen på de nære omgivelser, på familiens livsstil, det daglige aktivitetsmønster og borgerens fysiske form."
+            }
+          ]
+        },
+        {
+          "code" : "7b3b3587-4ddd-4b93-a81b-455bfc601492",
+          "display" : "Hverdagsliv",
+          "definition" : "Hverdagsliv",
+          "concept" : [
+            {
+              "code" : "08042057-72f4-4798-a727-75ce6205dc86",
+              "display" : "Sociale relationer",
+              "definition" : "Beskrivelse af evne, lyst og vilje til at indgå i sociale relationer og netværk - omfatter familie, det umiddelbare netværk og større fællesskaber.\n\nEksempler: Deltage i familieliv, selskabelighed, sport, leg eller fornøjelse sammen med andre."
+            },
+            {
+              "code" : "fab34c19-4805-45af-b961-56099c849744",
+              "display" : "Daglige aktiviteter",
+              "definition" : "Beskrivelse af ændringer og fund relateret til basale aktiviteter i hverdagen. At kunne planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen.\n\nEksempler: Planlægge indkøb, strukturere og administrere tid og energi i forhold til forskellige aktiviteter - skole/arbejde/hobby eller motionsaktiviteter."
+            }
+          ]
+        },
+        {
+          "code" : "b349c7ec-86c5-4c52-aaf2-9034d98b0e3b",
+          "display" : "Sundhedsadfærd",
+          "definition" : "Sundhedsadfærd",
+          "concept" : [
+            {
+              "code" : "1a34ed6c-083b-451f-b8c8-137f99126b0c",
+              "display" : "Tobak og nikotin",
+              "definition" : "Beskrivelse af ændringer og fund relateret til brug af tobak og andre nikotinprodukter.\n\nEksempler: Cigaretter, pibe, vandpibe, e-cigaretter, snus, andre nikotinprodukter. Borgere, der oplever tilbagefald i forbindelse med ophør."
+            },
+            {
+              "code" : "57b8979f-cf46-4312-aafa-3a0dd93aa921",
+              "display" : "Alkohol",
+              "definition" : "Beskrivelse af ændringer og fund relateret til alkohol.\n\nEksempler: Uhensigtsmæssig drikkefrekvens, drikkevaner og/eller manglende evne til at kontrollere drikkemønster. Afvise eller vedkende sig brugen af alkohol."
+            },
+            {
+              "code" : "bb7e9e71-73f6-4ec6-a0bf-eaec1e5982b4",
+              "display" : "Sundhedskompetence",
+              "definition" : "Beskrivelse af ændringer og fund relateret til at finde, forstå, vurdere og bruge informationer til at tage beslutninger om sundhed og handle herefter.\n\nEksempler: Samarbejde og kontakt med sundhedsvæsenet, indsigt i eget helbred og behandling."
+            },
+            {
+              "code" : "f0b62265-6c83-4239-af97-4d6e9ba9dea7",
+              "display" : "Medicin og stoffer",
+              "definition" : "Beskrivelse af ændringer eller fund relateret til uhensigtsmæssig indtagelse af medicin og stoffer.\n\nEksempler: Uhensigtsmæssigt forbrug eller misbrug af håndkøbsmedicin, ordinerede lægemidler og narkorelaterede stoffer."
+            },
+            {
+              "code" : "f1f1eee3-a3ea-4ca1-bfa9-ebb381af1a1f",
+              "display" : "Fysisk aktivitet",
+              "definition" : "Beskrivelse af ændringer og fund relateret til borgerens fysiske aktivitetsniveau.\n\nEksempler: Hyppighed, intensitet i motionsmønster, uhensigtsmæssigt  motionsmønster eller inaktivitet."
+            },
+            {
+              "code" : "f715168e-125b-4d00-8e93-2ca4147ed13f",
+              "display" : "Spisemønster",
+              "definition" : "Beskrivelse af ændringer og fund vedr. uhensigtsmæssigheder relateret til borgerens spisemønster.\n\nEksempler: Hyppighed af måltider, varieret kost og mængder af mad der indtages."
+            }
+          ]
+        },
+        {
+          "code" : "d03da587-94dc-46e6-ba71-eb1e43ec7df6",
+          "display" : "Kroppen",
+          "definition" : "Kroppen",
+          "concept" : [
+            {
+              "code" : "43f0b6da-11da-4eed-b00b-19b2177690b5",
+              "display" : "Håndtere genstande",
+              "definition" : "Beskrivelse af ændringer og fund relateret til evnen til fysisk at løfte, bære, flytte og håndtere genstande.\n\nEksempler: At være i stand til at løfte, bære, håndtere eller styre maskiner eller redskaber i hverdagen."
+            },
+            {
+              "code" : "880cdd75-c63a-44a0-a4e4-8209644c8628",
+              "display" : "Kontinens",
+              "definition" : "Beskrivelse af ændringer og fund relateret til urin- og afføringsmønstre.\n\nEksempler: Stress- eller urgeinkontinens og obstipation eller diarré."
+            },
+            {
+              "code" : "abc0b770-d080-4cc8-851a-aa62556730e6",
+              "display" : "Mobilitet og bevægelse",
+              "definition" : "Beskrivelse af ændringer og fund relateret til mobilitet og det at bevæge sig.\n\nEksempler: Bevæge sig omkring i hjemmet eller i nærmiljøet. Indendørs, udendørs med eller uden hjælpemidler. Gælder såvel forflytninger, som at bevæge sig fra A til B."
+            },
+            {
+              "code" : "c0ee1cf6-47a9-4523-8fda-a80a13e28e30",
+              "display" : "Ernæring",
+              "definition" : "Beskrivelse af ændringer og fund relateret til indtag af mad og drikke. Fokus på det som borgeren indtager - ud fra et ernæringsperspektiv.\n\nEksempler: Energisammensætning og indhold af næringsstoffer i mad og drikke, som borgeren indtager i hverdagen."
+            },
+            {
+              "code" : "e33396bb-019a-4fda-b901-1dbfdea1fc10",
+              "display" : "Respiration",
+              "definition" : "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige vejrtrækningsforandringer.\n\nEksempler: Uregelmæssig respirationsfrekvens, hoste, slimdannelse eller åndenød."
+            },
+            {
+              "code" : "e3ff3fea-a4ff-4c7b-ad04-f4aad2e67fd3",
+              "display" : "Cirkulation",
+              "definition" : "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige kredsløbsforandringer.\n\nEksempler: Hævelser, ødemer, sårdannelse eller påvirket gangfunktion."
+            },
+            {
+              "code" : "e7531532-7b7f-4ac0-863a-0b6a4cbe6ce2",
+              "display" : "Smerte",
+              "definition" : "Beskrivelse af ændringer og fund relateret til smerte, samt eventuelle årsager til eller sammenhænge med \nsmerteoplevelsen.\n\nEksempler: Påvirket smertemønster, smertefornemmelse og smerteintensitet."
+            },
+            {
+              "code" : "febbd20d-f5ff-41e7-bf12-dfa0700678e0",
+              "display" : "Vægt",
+              "definition" : "Beskrivelse af ændringer og fund relateret til vægt.\n\nEksempler: Undervægt, overvægt og/eller uhensigtsmæssig eller uplanlagt vægtændring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code" : "102ea764-d2cf-4a24-979d-68c2e8d638cf",
+      "display" : "Kommunale sundhedsfremme og forebyggelsesindsatser",
+      "definition" : "Forebyggelsestilbud i forbindelse med kronisk sygdom.",
+      "concept" : [
+        {
+          "code" : "01a500f6-c221-4fd0-b518-cd361218b60d",
+          "display" : "Madlavning i praksis",
+          "definition" : "Aktiviteter hvor kostråd, ernæringsanbefalinger samt hensigtsmæssige mad- og måltidsvaner omsættes til praksis.\nFormålet med madlavning i praksis er at styrke borgerens mulighed for at efterleve kostråd og ernæringsanbefalinger i hverdagen i forhold til generelle og/eller sygdomsspecifikke anbefalinger.\n\nEksempler: Gennemgang af opskrifter, indkøb af madvarer, brug af attrapper, indkøbsguide eller tallerkenmodeller, inspiration til tilberedning og sammensætning af måltider, fællesspisning, valg af råvarer."
+        },
+        {
+          "code" : "03a3ebdb-9e2d-4be1-b32b-42f0bd2a3362",
+          "display" : "Afsluttende samtale",
+          "definition" : "Samtale der afslutter en eller flere indsatser.\nFormålet med den afsluttende samtale er at afslutte borgerens forløb, at fremme og fastholde motivation for forandring og afdække behov for opfølgning efter endt forløb.\n\nEksempler: Evaluering af indsatser og borgers mål, plan og mål for borgerens fastholdelse efter afslutning, klarhed over borgerens videre forløb, kontakt til praktiserende læge eller evt. andre dele af sundhedsvæsenet."
+        },
+        {
+          "code" : "61692d91-69b8-4830-9453-3d58454e49d3",
+          "display" : "Færdighedstræning",
+          "definition" : "Vejledning, introduktion og igangsætning af aktiviteter, der bidrager til øget selvhjulpenhed i hverdagslivet.\nFormålet med færdighedstræning er, at borgeren tilegner sig viden om, indlærer og træner almindelige daglige færdigheder, som er sundhedsfremmende, og som underbygger et aktivt og selvhjulpent hverdagsliv.\n\nEksempler: Vejledning, introduktion og igangsætning af hverdagsaktiviteter ifm. transport, hverdagsaktiviteter i hjemmet eller på arbejdspladsen, færdighedstræning ved anvendelse af hjælpemidler. Vejledning i at planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen. Vejledning i hensigtsmæssig og energibesparende udførelse af aktiviteter."
+        },
+        {
+          "code" : "6d24992e-e0a2-43e7-bc27-0234622a8655",
+          "display" : "Nikotin- og tobaksafvænning",
+          "definition" : "Rådgivning om og støtte til forandring af vaner i relation til nikotin- og tobaksafvænning.\nFormålet med nikotin- og tobaksafvænning er at rådgive og støtte borgeren i at opnå reduktion eller ophør i anvendelsen af nikotin og/eller tobaksprodukter.\n\nEksempler: Afdækning af forbrugs-profil, håndtering af risikosituationer, rådgivning om muligheder for trangreducerendemedicin, viden om tilgængelige redskaber og vaneændringer, vægt i forbindelse med nikotin- og rygestop, helbredsrisici forbundet med nikotin og røgforbrug, helbredsfordele ved ophør."
+        },
+        {
+          "code" : "6eddbaf7-2a73-49d4-91e7-6138d419f58c",
+          "display" : "Afklarende samtale",
+          "definition" : "Samtale der sikrer afdækning af borgerens tilstande samt behov og motivation for forandring ud fra borgerens situation og ressourcer.\nFormålet med den afklarende samtale er at foretage en individuel behovsvurdering samt at afdække borgerens motivation for og ressourcer til at gennemføre et forløb og ændringer i hverdagslivet. Afdækningen skal bidrage til en fælles forståelse af forventninger til indsatser, herunder de overordnede målsætninger med deltagelse, og støtte borgeren i behovsorienteret prioritering af indsatser og aktiviteter i privat- og/eller foreningsregi.\n\nEksempler: Afklaring af hvad der er vigtigt for borgeren, afklaring af handlekompetencer og ressourcer, afklaring af motivation, afklaring af \nsygdomssituation og risikofaktorer, udarbejdelse af individuel plan for videre forløb, afklaring af behov for koordinering med andre sektorer, afklaring af behov for inddragelse af pårørende."
+        },
+        {
+          "code" : "924e9828-84cf-4689-9551-0ebb6dc71b98",
+          "display" : "Samtale om alkohol",
+          "definition" : "Rådgivning om og støtte til hensigtsmæssig alkoholadfærd.\nFormålet med en samtale om alkohol er at rådgive og støtte borgeren i at formulere og opnå mål om reduktion eller ophør af alkoholforbrug.\n\nEksempler: Henvisning til alkoholbehandling efter Sundhedslovens  (        <a href="en/CodeSystem-FSIII.json.html">src</a>
 )
       </li>
       <li>
-Skolebørn: Barnet har en allerede kendt høreproblematik, som er identificeret ved tidligere undersøgelse(r) af barnets hørelse. Tidligere undersøgelser behøver ikke nødvendigvis at være foretaget af sundhedsplejen. (        <a href="CodeSystem-FBOE.html">src</a>
+ 116 i Serviceloven&lt;/p&gt;\n&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td style=\"white-space:nowrap\"&gt;&nbsp;&nbsp;&nbsp;&nbsp;2e43fc47-573b-498d-adc7-6d9b6edb8f15&lt;a name=\"FSIII-2e43fc47-573b-498d-adc7-6d9b6edb8f15\"&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Boligindretning&lt;/td&gt;&lt;td&gt;&lt;div&gt;&lt;p&gt;Indsatsen dækker hjælp til indretning af bolig til personer med varigt nedsat fysisk eller psykisk funktionsevne, således at boligen bliver bedre egnet som opholdssted for den pågældende. I ganske særlige tilfælde kan der ydes hjælp til anskaffelse af anden bolig.&lt;/p&gt;\n&lt;p&gt;Eksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil.&lt;/p&gt;\n&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "urn:oid:1.2.208.176.2.21"] ;
+  fhir:CodeSystem.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:oid" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:1.2.208.176.2.21" ]
+  ] ;
+  fhir:CodeSystem.version [ fhir:value "3.0.0"] ;
+  fhir:CodeSystem.name [ fhir:value "FSIII"] ;
+  fhir:CodeSystem.title [ fhir:value "FSIII"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-22T15:54:35+01:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Kommunernes Landsforening"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Kommunernes Landsforening" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://kl.dk" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Codes from FSIII"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.hierarchyMeaning [ fhir:value "is-a"] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "0fa991ef-adf5-4202-8cfe-a31454ed6e9d" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kommunale sundhedsfremme og forebyggelsestilstande" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Kommunale sundhedsfremme og forebyggelsestilstande." ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "3547a306-8623-4713-a8ce-db1e82839c50" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Mental sundhed" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Mental sundhed" ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "0520a107-2bb0-47b8-8856-c53e27607e51" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Kognitiv funktion" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til evnen til at forstå, ræsonnere, reflektere.\n\nEksempler: At være i stand til at problemløse og indlære, samt til beslutningstagning." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "43ad3091-f684-4d6f-8885-20ecd1cf2255" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Kropsopfattelse" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til kropsopfattelse.\n\nEksempler: At finde sig til rette med en ændret eller forstyrret kropsopfattelse, som kan skyldes ændringer i oplevelsen af egen seksualitet eller intimitet, i forbindelse med at have en kronisk lidelse." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "ba083ca7-fe46-41d0-acd5-85851ac8137f" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Trivsel" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til  håndtering af egen livssituation og følelser forbundet hermed.\n\nEksempler: Følelse af nedtrykthed, oplevelse af stress, ængstelighed eller bekymring i forbindelse med at have en kronisk lidelse." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "cb55874a-93d9-45c7-a25a-8ff677c24385" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Søvn og hvile" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til søvn og hvilemønster.\n\nEksempler: Indvirkningen på de nære omgivelser, på familiens livsstil, det daglige aktivitetsmønster og borgerens fysiske form." ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "7b3b3587-4ddd-4b93-a81b-455bfc601492" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Hverdagsliv" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Hverdagsliv" ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "08042057-72f4-4798-a727-75ce6205dc86" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Sociale relationer" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af evne, lyst og vilje til at indgå i sociale relationer og netværk - omfatter familie, det umiddelbare netværk og større fællesskaber.\n\nEksempler: Deltage i familieliv, selskabelighed, sport, leg eller fornøjelse sammen med andre." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "fab34c19-4805-45af-b961-56099c849744" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Daglige aktiviteter" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til basale aktiviteter i hverdagen. At kunne planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen.\n\nEksempler: Planlægge indkøb, strukturere og administrere tid og energi i forhold til forskellige aktiviteter - skole/arbejde/hobby eller motionsaktiviteter." ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "b349c7ec-86c5-4c52-aaf2-9034d98b0e3b" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Sundhedsadfærd" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Sundhedsadfærd" ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "1a34ed6c-083b-451f-b8c8-137f99126b0c" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Tobak og nikotin" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til brug af tobak og andre nikotinprodukter.\n\nEksempler: Cigaretter, pibe, vandpibe, e-cigaretter, snus, andre nikotinprodukter. Borgere, der oplever tilbagefald i forbindelse med ophør." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "57b8979f-cf46-4312-aafa-3a0dd93aa921" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Alkohol" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til alkohol.\n\nEksempler: Uhensigtsmæssig drikkefrekvens, drikkevaner og/eller manglende evne til at kontrollere drikkemønster. Afvise eller vedkende sig brugen af alkohol." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "bb7e9e71-73f6-4ec6-a0bf-eaec1e5982b4" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Sundhedskompetence" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til at finde, forstå, vurdere og bruge informationer til at tage beslutninger om sundhed og handle herefter.\n\nEksempler: Samarbejde og kontakt med sundhedsvæsenet, indsigt i eget helbred og behandling." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "f0b62265-6c83-4239-af97-4d6e9ba9dea7" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Medicin og stoffer" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer eller fund relateret til uhensigtsmæssig indtagelse af medicin og stoffer.\n\nEksempler: Uhensigtsmæssigt forbrug eller misbrug af håndkøbsmedicin, ordinerede lægemidler og narkorelaterede stoffer." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "f1f1eee3-a3ea-4ca1-bfa9-ebb381af1a1f" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Fysisk aktivitet" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til borgerens fysiske aktivitetsniveau.\n\nEksempler: Hyppighed, intensitet i motionsmønster, uhensigtsmæssigt  motionsmønster eller inaktivitet." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "f715168e-125b-4d00-8e93-2ca4147ed13f" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Spisemønster" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund vedr. uhensigtsmæssigheder relateret til borgerens spisemønster.\n\nEksempler: Hyppighed af måltider, varieret kost og mængder af mad der indtages." ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "d03da587-94dc-46e6-ba71-eb1e43ec7df6" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Kroppen" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Kroppen" ] ;
+       fhir:CodeSystem.concept.concept [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "43f0b6da-11da-4eed-b00b-19b2177690b5" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Håndtere genstande" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til evnen til fysisk at løfte, bære, flytte og håndtere genstande.\n\nEksempler: At være i stand til at løfte, bære, håndtere eller styre maskiner eller redskaber i hverdagen." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "880cdd75-c63a-44a0-a4e4-8209644c8628" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Kontinens" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til urin- og afføringsmønstre.\n\nEksempler: Stress- eller urgeinkontinens og obstipation eller diarré." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "abc0b770-d080-4cc8-851a-aa62556730e6" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Mobilitet og bevægelse" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til mobilitet og det at bevæge sig.\n\nEksempler: Bevæge sig omkring i hjemmet eller i nærmiljøet. Indendørs, udendørs med eller uden hjælpemidler. Gælder såvel forflytninger, som at bevæge sig fra A til B." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "c0ee1cf6-47a9-4523-8fda-a80a13e28e30" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Ernæring" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til indtag af mad og drikke. Fokus på det som borgeren indtager - ud fra et ernæringsperspektiv.\n\nEksempler: Energisammensætning og indhold af næringsstoffer i mad og drikke, som borgeren indtager i hverdagen." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "e33396bb-019a-4fda-b901-1dbfdea1fc10" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Respiration" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige vejrtrækningsforandringer.\n\nEksempler: Uregelmæssig respirationsfrekvens, hoste, slimdannelse eller åndenød." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "e3ff3fea-a4ff-4c7b-ad04-f4aad2e67fd3" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Cirkulation" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund, der opstår som følge af uhensigtsmæssige kredsløbsforandringer.\n\nEksempler: Hævelser, ødemer, sårdannelse eller påvirket gangfunktion." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "e7531532-7b7f-4ac0-863a-0b6a4cbe6ce2" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Smerte" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til smerte, samt eventuelle årsager til eller sammenhænge med \nsmerteoplevelsen.\n\nEksempler: Påvirket smertemønster, smertefornemmelse og smerteintensitet." ]
+       ], [
+         fhir:index -1 ;
+         fhir:CodeSystem.concept.code [ fhir:value "febbd20d-f5ff-41e7-bf12-dfa0700678e0" ] ;
+         fhir:CodeSystem.concept.display [ fhir:value "Vægt" ] ;
+         fhir:CodeSystem.concept.definition [ fhir:value "Beskrivelse af ændringer og fund relateret til vægt.\n\nEksempler: Undervægt, overvægt og/eller uhensigtsmæssig eller uplanlagt vægtændring." ]
+       ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "102ea764-d2cf-4a24-979d-68c2e8d638cf" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Kommunale sundhedsfremme og forebyggelsesindsatser" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Forebyggelsestilbud i forbindelse med kronisk sygdom." ] ;
+     fhir:CodeSystem.concept.concept [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "01a500f6-c221-4fd0-b518-cd361218b60d" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Madlavning i praksis" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Aktiviteter hvor kostråd, ernæringsanbefalinger samt hensigtsmæssige mad- og måltidsvaner omsættes til praksis.\nFormålet med madlavning i praksis er at styrke borgerens mulighed for at efterleve kostråd og ernæringsanbefalinger i hverdagen i forhold til generelle og/eller sygdomsspecifikke anbefalinger.\n\nEksempler: Gennemgang af opskrifter, indkøb af madvarer, brug af attrapper, indkøbsguide eller tallerkenmodeller, inspiration til tilberedning og sammensætning af måltider, fællesspisning, valg af råvarer." ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "03a3ebdb-9e2d-4be1-b32b-42f0bd2a3362" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Afsluttende samtale" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Samtale der afslutter en eller flere indsatser.\nFormålet med den afsluttende samtale er at afslutte borgerens forløb, at fremme og fastholde motivation for forandring og afdække behov for opfølgning efter endt forløb.\n\nEksempler: Evaluering af indsatser og borgers mål, plan og mål for borgerens fastholdelse efter afslutning, klarhed over borgerens videre forløb, kontakt til praktiserende læge eller evt. andre dele af sundhedsvæsenet." ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "61692d91-69b8-4830-9453-3d58454e49d3" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Færdighedstræning" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Vejledning, introduktion og igangsætning af aktiviteter, der bidrager til øget selvhjulpenhed i hverdagslivet.\nFormålet med færdighedstræning er, at borgeren tilegner sig viden om, indlærer og træner almindelige daglige færdigheder, som er sundhedsfremmende, og som underbygger et aktivt og selvhjulpent hverdagsliv.\n\nEksempler: Vejledning, introduktion og igangsætning af hverdagsaktiviteter ifm. transport, hverdagsaktiviteter i hjemmet eller på arbejdspladsen, færdighedstræning ved anvendelse af hjælpemidler. Vejledning i at planlægge, strukturere, administrere og udføre aktiviteter i løbet dagen. Vejledning i hensigtsmæssig og energibesparende udførelse af aktiviteter." ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "6d24992e-e0a2-43e7-bc27-0234622a8655" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Nikotin- og tobaksafvænning" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Rådgivning om og støtte til forandring af vaner i relation til nikotin- og tobaksafvænning.\nFormålet med nikotin- og tobaksafvænning er at rådgive og støtte borgeren i at opnå reduktion eller ophør i anvendelsen af nikotin og/eller tobaksprodukter.\n\nEksempler: Afdækning af forbrugs-profil, håndtering af risikosituationer, rådgivning om muligheder for trangreducerendemedicin, viden om tilgængelige redskaber og vaneændringer, vægt i forbindelse med nikotin- og rygestop, helbredsrisici forbundet med nikotin og røgforbrug, helbredsfordele ved ophør." ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "6eddbaf7-2a73-49d4-91e7-6138d419f58c" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Afklarende samtale" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Samtale der sikrer afdækning af borgerens tilstande samt behov og motivation for forandring ud fra borgerens situation og ressourcer.\nFormålet med den afklarende samtale er at foretage en individuel behovsvurdering samt at afdække borgerens motivation for og ressourcer til at gennemføre et forløb og ændringer i hverdagslivet. Afdækningen skal bidrage til en fælles forståelse af forventninger til indsatser, herunder de overordnede målsætninger med deltagelse, og støtte borgeren i behovsorienteret prioritering af indsatser og aktiviteter i privat- og/eller foreningsregi.\n\nEksempler: Afklaring af hvad der er vigtigt for borgeren, afklaring af handlekompetencer og ressourcer, afklaring af motivation, afklaring af \nsygdomssituation og risikofaktorer, udarbejdelse af individuel plan for videre forløb, afklaring af behov for koordinering med andre sektorer, afklaring af behov for inddragelse af pårørende." ]
+     ], [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.code [ fhir:value "924e9828-84cf-4689-9551-0ebb6dc71b98" ] ;
+       fhir:CodeSystem.concept.display [ fhir:value "Samtale om alkohol" ] ;
+       fhir:CodeSystem.concept.definition [ fhir:value "Rådgivning om og støtte til hensigtsmæssig alkoholadfærd.\nFormålet med en samtale om alkohol er at rådgive og støtte borgeren i at formulere og opnå mål om reduktion eller ophør af alkoholforbrug.\n\nEksempler: Henvisning til alkoholbehandling efter Sundhedslovens  (        <a href="en/CodeSystem-FSIII.ttl.html">src</a>
 )
       </li>
       <li>
-Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret ved tidligere undersøgelse(r) af barnets syn. Tidligere undersøgelser behøver ikke nødvendigvis at være foretaget af sundhedsplejen. (        <a href="CodeSystem-FBOE.html">src</a>
+Eksempler: Vægmonteret klapsæde, fjernelse af dørtrin, fastmonteret rampe(r), udligning af niveauforskelle, handicapkompenserende kvadratmeter eller ombygning, handicapkompenserende indretning af køkken og badeværelse, anskaffelse af ny bolig, platformslift/elevator, trappelift, skinner til loftslifte, opsætning af skillevægge (tilbygning/nedtagning), dørautomatik, opladning til elscooter, ladestik til el-bil. (        <a href="en/CodeSystem-FSIII.html">src</a>
+)
+      </li>
+      <li>
+Skolebørn: Barnet har en allerede kendt høreproblematik, som er identificeret ved tidligere undersøgelse(r) af barnets hørelse. Tidligere undersøgelser behøver ikke nødvendigvis at være foretaget af sundhedsplejen. (        <a href="en/CodeSystem-FBOE.html">src</a>
+)
+      </li>
+      <li>
+Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret ved tidligere undersøgelse(r) af barnets syn. Tidligere undersøgelser behøver ikke nødvendigvis at være foretaget af sundhedsplejen. (        <a href="en/CodeSystem-FBOE.html">src</a>
 )
       </li>
     </ul>
@@ -1690,7 +1307,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="CodeSystem-CareSocialCodes-testing.html">web</a>
+          <a href="en/CodeSystem-CareSocialCodes-testing.html">web</a>
         </td>
         <td>
           <a href="https://www.kl.dk">www.kl.dk</a>
@@ -1708,7 +1325,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="CodeSystem-CareSocialCodes-testing.html">web</a>
+          <a href="en/CodeSystem-CareSocialCodes-testing.html">web</a>
         </td>
         <td>
           <a href="http://kl.dk/fhir">kl.dk</a>
@@ -1724,23 +1341,32 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="CodeSystem-CareSocialCodes-testing.html">web</a>
+          <a href="en/CodeSystem-CareSocialCodes-testing.html">web</a>
         </td>
         <td>
           <a href="http://kl.dk">kl.dk</a>
         </td>
         <td>
 
+
+
+
           IG &copy; 2022+           <a style="color:var(--footer-hyperlink-text-color)" href="http://kl.dk">Kommunernes Landsforening</a>
-.  Package kl.dk.fhir.term#2.4.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
-. Generated           <span title="Tue, Apr 21, 2026 22:08+0200">2026-04-21</span>
+.  
+          Package kl.dk.fhir.term#3.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
+.
+          Generated 
+            <span title="2026-12-22 15:54:00 +0100">
+    2026-12-22
+  </span>
+
 
                     <br/>
 
                     <span style="color: var(--footer-highlight-text-color)">
 
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
                  
                 
           
@@ -1751,7 +1377,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLComplicationCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLComplicationCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/116224001">snomed.info</a>
@@ -1762,7 +1388,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225400002">snomed.info</a>
@@ -1773,7 +1399,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1759002">snomed.info</a>
@@ -1784,7 +1410,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/69736008">snomed.info</a>
@@ -1795,7 +1421,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/134427001">snomed.info</a>
@@ -1806,7 +1432,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/165184000">snomed.info</a>
@@ -1817,7 +1443,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/165189005">snomed.info</a>
@@ -1828,7 +1454,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/165190001">snomed.info</a>
@@ -1839,7 +1465,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/165191002">snomed.info</a>
@@ -1850,7 +1476,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/165192009">snomed.info</a>
@@ -1861,7 +1487,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/165193004">snomed.info</a>
@@ -1872,7 +1498,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/165194005">snomed.info</a>
@@ -1883,7 +1509,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/183343000">snomed.info</a>
@@ -1894,7 +1520,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225343006">snomed.info</a>
@@ -1905,7 +1531,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225344000">snomed.info</a>
@@ -1916,7 +1542,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225375009">snomed.info</a>
@@ -1927,7 +1553,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225377001">snomed.info</a>
@@ -1938,7 +1564,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225378006">snomed.info</a>
@@ -1949,7 +1575,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225379003">snomed.info</a>
@@ -1960,7 +1586,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225380000">snomed.info</a>
@@ -1971,7 +1597,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225382008">snomed.info</a>
@@ -1982,7 +1608,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225383003">snomed.info</a>
@@ -1993,7 +1619,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225384009">snomed.info</a>
@@ -2004,7 +1630,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225385005">snomed.info</a>
@@ -2015,7 +1641,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225386006">snomed.info</a>
@@ -2026,7 +1652,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225387002">snomed.info</a>
@@ -2037,7 +1663,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225388007">snomed.info</a>
@@ -2048,7 +1674,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225885004">snomed.info</a>
@@ -2059,7 +1685,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/225886003">snomed.info</a>
@@ -2070,7 +1696,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/226069004">snomed.info</a>
@@ -2081,7 +1707,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/226070003">snomed.info</a>
@@ -2092,7 +1718,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/226071004">snomed.info</a>
@@ -2103,7 +1729,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/226072006">snomed.info</a>
@@ -2114,7 +1740,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/226073001">snomed.info</a>
@@ -2125,7 +1751,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/226074007">snomed.info</a>
@@ -2136,7 +1762,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/226075008">snomed.info</a>
@@ -2147,7 +1773,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/268388007">snomed.info</a>
@@ -2158,7 +1784,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/304492001">snomed.info</a>
@@ -2169,7 +1795,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/310243009">snomed.info</a>
@@ -2180,7 +1806,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/370776007">snomed.info</a>
@@ -2191,7 +1817,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/370781003">snomed.info</a>
@@ -2202,7 +1828,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/370788009">snomed.info</a>
@@ -2213,7 +1839,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/371580005">snomed.info</a>
@@ -2224,7 +1850,18 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/371581009">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/371581009">371581009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/371586004">snomed.info</a>
@@ -2235,7 +1872,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/372049008">snomed.info</a>
@@ -2246,7 +1883,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/372134003">snomed.info</a>
@@ -2257,7 +1894,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/372922005">snomed.info</a>
@@ -2268,7 +1905,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/385721005">snomed.info</a>
@@ -2279,7 +1916,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/385725001">snomed.info</a>
@@ -2290,7 +1927,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/385732005">snomed.info</a>
@@ -2301,7 +1938,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/385880002">snomed.info</a>
@@ -2312,7 +1949,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/391025002">snomed.info</a>
@@ -2323,7 +1960,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/391281002">snomed.info</a>
@@ -2334,7 +1971,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/395093009">snomed.info</a>
@@ -2345,7 +1982,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/398636004">snomed.info</a>
@@ -2356,7 +1993,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/405783006">snomed.info</a>
@@ -2367,7 +2004,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/406535000">snomed.info</a>
@@ -2378,7 +2015,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/406536004">snomed.info</a>
@@ -2389,7 +2026,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/406537008">snomed.info</a>
@@ -2400,7 +2037,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/406538003">snomed.info</a>
@@ -2411,7 +2048,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/406539006">snomed.info</a>
@@ -2422,7 +2059,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/406551008">snomed.info</a>
@@ -2433,7 +2070,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/410104000">snomed.info</a>
@@ -2444,7 +2081,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/413126003">snomed.info</a>
@@ -2455,7 +2092,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/413745001">snomed.info</a>
@@ -2466,7 +2103,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/422533001">snomed.info</a>
@@ -2477,7 +2114,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/422678005">snomed.info</a>
@@ -2488,7 +2125,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/423110000">snomed.info</a>
@@ -2499,7 +2136,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/423626003">snomed.info</a>
@@ -2510,7 +2147,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/440084005">snomed.info</a>
@@ -2521,7 +2158,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/440612004">snomed.info</a>
@@ -2532,7 +2169,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/440698001">snomed.info</a>
@@ -2543,7 +2180,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/444835006">snomed.info</a>
@@ -2554,7 +2191,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/445040008">snomed.info</a>
@@ -2565,7 +2202,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/445194001">snomed.info</a>
@@ -2576,7 +2213,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/445415008">snomed.info</a>
@@ -2587,7 +2224,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/703257008">snomed.info</a>
@@ -2598,7 +2235,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/704137009">snomed.info</a>
@@ -2609,7 +2246,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/704962008">snomed.info</a>
@@ -2620,7 +2257,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/705139001">snomed.info</a>
@@ -2631,7 +2268,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/709258009">snomed.info</a>
@@ -2642,7 +2279,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/710557004">snomed.info</a>
@@ -2653,7 +2290,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/710824005">snomed.info</a>
@@ -2664,7 +2301,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/710834001">snomed.info</a>
@@ -2675,7 +2312,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/710835000">snomed.info</a>
@@ -2686,7 +2323,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/710852001">snomed.info</a>
@@ -2697,7 +2334,18 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/711018006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/711018006">711018006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/711051002">snomed.info</a>
@@ -2708,7 +2356,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/711082003">snomed.info</a>
@@ -2719,7 +2367,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/713137006">snomed.info</a>
@@ -2730,7 +2378,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/714410006">snomed.info</a>
@@ -2741,7 +2389,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/716670009">snomed.info</a>
@@ -2752,7 +2400,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/719071008">snomed.info</a>
@@ -2763,7 +2411,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/723559001">snomed.info</a>
@@ -2774,7 +2422,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/723641005">snomed.info</a>
@@ -2785,7 +2433,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/733869008">snomed.info</a>
@@ -2796,7 +2444,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/765059005">snomed.info</a>
@@ -2807,7 +2455,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1172956009">snomed.info</a>
@@ -2818,7 +2466,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1303096007">snomed.info</a>
@@ -2829,7 +2477,40 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/1366711005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/1366711005">1366711005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/1380163005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/1380163005">1380163005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/1381985006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/1381985006">1381985006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/18121000202109">snomed.info</a>
@@ -2840,7 +2521,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/56871000087106">snomed.info</a>
@@ -2851,7 +2532,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/57241000087102">snomed.info</a>
@@ -2862,7 +2543,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/58351000087105">snomed.info</a>
@@ -2873,7 +2554,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/59061000210101">snomed.info</a>
@@ -2884,7 +2565,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/59191000087109">snomed.info</a>
@@ -2895,7 +2576,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/196681000000107">snomed.info</a>
@@ -2906,7 +2587,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/330241000146101">snomed.info</a>
@@ -2917,7 +2598,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/431531000124101">snomed.info</a>
@@ -2928,7 +2609,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/461381000124100">snomed.info</a>
@@ -2939,7 +2620,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/669311000168108">snomed.info</a>
@@ -2950,7 +2631,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/901681000000103">snomed.info</a>
@@ -2961,7 +2642,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/936031000000106">snomed.info</a>
@@ -2972,7 +2653,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
+          <a href="en/ValueSet-KLEvaluationTypeCodesSCT.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1085651000000100">snomed.info</a>
@@ -2983,7 +2664,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/446226005">snomed.info</a>
@@ -2994,7 +2675,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/400975005">snomed.info</a>
@@ -3005,7 +2686,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/407557002">snomed.info</a>
@@ -3016,7 +2697,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/407555005">snomed.info</a>
@@ -3027,7 +2708,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/271650006">snomed.info</a>
@@ -3038,7 +2719,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/72313002">snomed.info</a>
@@ -3049,7 +2730,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/400974009">snomed.info</a>
@@ -3060,7 +2741,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/399304008">snomed.info</a>
@@ -3071,7 +2752,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/407556006">snomed.info</a>
@@ -3082,7 +2763,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/407554009">snomed.info</a>
@@ -3093,7 +2774,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/271649006">snomed.info</a>
@@ -3104,7 +2785,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/422119006">snomed.info</a>
@@ -3115,7 +2796,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/429614003">snomed.info</a>
@@ -3126,7 +2807,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/429525003">snomed.info</a>
@@ -3137,7 +2818,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/399017001">snomed.info</a>
@@ -3148,7 +2829,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/78564009">snomed.info</a>
@@ -3159,7 +2840,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/444981005">snomed.info</a>
@@ -3170,7 +2851,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/364075005">snomed.info</a>
@@ -3181,7 +2862,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/424927000">snomed.info</a>
@@ -3192,7 +2873,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/445541000">snomed.info</a>
@@ -3203,7 +2884,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/425024002">snomed.info</a>
@@ -3214,7 +2895,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/364589006">snomed.info</a>
@@ -3225,7 +2906,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/27113001">snomed.info</a>
@@ -3236,7 +2917,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/248334005">snomed.info</a>
@@ -3247,7 +2928,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/276351002">snomed.info</a>
@@ -3258,7 +2939,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/276353004">snomed.info</a>
@@ -3269,7 +2950,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/248333004">snomed.info</a>
@@ -3280,7 +2961,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/450738001">snomed.info</a>
@@ -3291,7 +2972,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1144649008">snomed.info</a>
@@ -3302,7 +2983,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/6942003">snomed.info</a>
@@ -3313,7 +2994,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/444714004">snomed.info</a>
@@ -3324,7 +3005,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/443394008">snomed.info</a>
@@ -3335,7 +3016,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1144798005">snomed.info</a>
@@ -3346,7 +3027,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1144665009">snomed.info</a>
@@ -3357,7 +3038,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/404949004">snomed.info</a>
@@ -3368,7 +3049,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/406202006">snomed.info</a>
@@ -3379,7 +3060,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/247752005">snomed.info</a>
@@ -3390,7 +3071,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/301438001">snomed.info</a>
@@ -3401,7 +3082,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/284773001">snomed.info</a>
@@ -3412,7 +3093,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/284545001">snomed.info</a>
@@ -3423,7 +3104,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/364624006">snomed.info</a>
@@ -3434,7 +3115,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/285854004">snomed.info</a>
@@ -3445,7 +3126,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/736535009">snomed.info</a>
@@ -3456,7 +3137,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1144655003">snomed.info</a>
@@ -3467,7 +3148,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/420753006">snomed.info</a>
@@ -3478,7 +3159,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/434912009">snomed.info</a>
@@ -3489,7 +3170,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/431314004">snomed.info</a>
@@ -3500,7 +3181,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/86290005">snomed.info</a>
@@ -3511,7 +3192,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/250810003">snomed.info</a>
@@ -3522,7 +3203,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/271625008">snomed.info</a>
@@ -3533,7 +3214,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/276885007">snomed.info</a>
@@ -3544,7 +3225,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/300076005">snomed.info</a>
@@ -3555,7 +3236,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/307047009">snomed.info</a>
@@ -3566,7 +3247,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/364246006">snomed.info</a>
@@ -3577,7 +3258,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/415974002">snomed.info</a>
@@ -3588,7 +3269,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/431598003">snomed.info</a>
@@ -3599,7 +3280,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/698831002">snomed.info</a>
@@ -3610,7 +3291,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/698832009">snomed.info</a>
@@ -3621,7 +3302,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/708499008">snomed.info</a>
@@ -3632,7 +3313,7 @@ Skolebørn: Barnet har en allerede kendt synsproblematik, som er identificeret v
       </tr>
       <tr>
         <td>
-          <a href="ValueSet-KLObservationCodes.html">web</a>
+          <a href="en/ValueSet-KLObservationCodes.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/id/1222808002">snomed.info</a>

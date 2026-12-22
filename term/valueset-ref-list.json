@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://fhir.kl.dk/term/ValueSet/CancellationTypes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "CancellationTypes",
     "title" : "CancellationTypes",
@@ -10,7 +10,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLCarePlanCategoryCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLCarePlanCategoryCodes",
     "title" : "KLIndsatsforløbTypekoder",
@@ -19,7 +19,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLChangeValueCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLChangeValueCodes",
     "title" : "KLMåltypeKoder",
@@ -28,7 +28,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLChangeValueCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLChangeValueCodesFFB",
     "title" : "KLMåltypekoderFFB",
@@ -40,7 +40,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLChangeValueCodesFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLChangeValueCodesFSIII",
     "title" : "KLMåltypeKoderFSIII",
@@ -51,26 +51,8 @@
     "ValueSet-KLChangeValueCodes.html" : "KLMåltypeKoder"
   },
   {
-    "url" : "http://fhir.kl.dk/term/ValueSet/KLCitizenObservationCodesFSIII",
-    "version" : "2.4.0",
-    "status" : "active",
-    "name" : "KLCitizenObservationCodesFSIII",
-    "title" : "KLBorgervurderingsObservationskoderFSIII",
-    "description" : "Observation codes for citizens own observations as defined by FSIII",
-    "systems" : ["urn:oid:1.2.208.176.2.21"]
-  },
-  {
-    "url" : "http://fhir.kl.dk/term/ValueSet/KLCitizenObservationResultCodesFSIII",
-    "version" : "2.4.0",
-    "status" : "active",
-    "name" : "KLCitizenObservationResultCodesFSIII",
-    "title" : "KLBorgervurderingsResultatkoderFSIII",
-    "description" : "Performance and Importance level codes, as evaluated by the citizen",
-    "systems" : ["urn:oid:1.2.208.176.2.21"]
-  },
-  {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLComplicationCodesSCT",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLComplicationCodesSCT",
     "title" : "KLKomplikationskoderSCT",
@@ -79,7 +61,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionADCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionADCodesFFB",
     "title" : "KLTilstandADKoderFFB",
@@ -91,7 +73,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionCodes",
     "title" : "KLTilstandKoder",
@@ -100,7 +82,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionCodesFFB",
     "title" : "KLTilstandKoderFFB",
@@ -108,12 +90,12 @@
     "systems" : ["urn:oid:1.2.208.176.2.22"],
     "uses" : {
     },
-    "ValueSet-KLConditionsAndTargetGroupsFFB.html" : "KLTilstandeOgMålgrupperFFB",
-    "ValueSet-KLConditionCodes.html" : "KLTilstandKoder"
+    "ValueSet-KLConditionCodes.html" : "KLTilstandKoder",
+    "ValueSet-KLConditionsAndTargetGroupsFFB.html" : "KLTilstandeOgMålgrupperFFB"
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionCodesFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionCodesFSIII",
     "title" : "KLTilstandKoderFSIII",
@@ -122,7 +104,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionCodesHomeCare",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionCodesHomeCare",
     "title" : "KLTilstandeKoderHjemmepleje",
@@ -135,7 +117,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionCodesNursing",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionCodesNursing",
     "title" : "KLTilstandeKoderSygepleje",
@@ -148,7 +130,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionCodesPrevention",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionCodesPrevention",
     "title" : "KLTilstandKoderForebyggelse",
@@ -161,7 +143,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionCodesTheraphy",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionCodesTheraphy",
     "title" : "KLTilstandKoderTræning",
@@ -174,7 +156,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionFFCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionFFCodesFFB",
     "title" : "KLTilstandFFKoderFFB",
@@ -186,7 +168,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionOCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionOCodesFFB",
     "title" : "KLTilstandOKoderFFB",
@@ -198,7 +180,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConditionsAndTargetGroupsFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConditionsAndTargetGroupsFFB",
     "title" : "KLTilstandeOgMålgrupperFFB",
@@ -207,7 +189,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLConsentToLiasing",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLConsentToLiasing",
     "title" : "KLBorgerIndforståetMedHenvendelseKoder",
@@ -216,7 +198,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLEncounterTypes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLEncounterTypes",
     "title" : "KLKontaktTyper",
@@ -225,7 +207,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLEvaluationTypeCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLEvaluationTypeCodes",
     "title" : "KLVurderingTypekoder",
@@ -237,7 +219,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLEvaluationTypeCodesSCT",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLEvaluationTypeCodesSCT",
     "title" : "KLVurderingTypekoderSCT",
@@ -246,7 +228,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLFollowUpCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLFollowUpCodes",
     "title" : "KLOpfølgningKodes",
@@ -255,7 +237,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLFollowUpCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLFollowUpCodesFFB",
     "title" : "KLOpfølgningKoderFFB",
@@ -267,7 +249,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLFollowUpCodesFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLFollowUpCodesFSIII",
     "title" : "KLOpfølgningKoderFSIII",
@@ -278,20 +260,8 @@
     "ValueSet-KLFollowUpCodes.html" : "KLOpfølgningKodes"
   },
   {
-    "url" : "http://fhir.kl.dk/term/ValueSet/KLGeneralInformationFSIII",
-    "version" : "2.4.0",
-    "status" : "active",
-    "name" : "KLGeneralInformationFSIII",
-    "title" : "KLGenerelInformationFSIII",
-    "description" : "Generel information codes (observations) as defined by FSIII",
-    "systems" : ["urn:oid:1.2.208.176.2.21"],
-    "uses" : {
-    },
-    "ValueSet-KLInformationCodes.html" : "KLOplysningKoder"
-  },
-  {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLGoalTypeCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLGoalTypeCodes",
     "title" : "KLMålKategoriKoder",
@@ -300,7 +270,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLHomeCareAreasFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLHomeCareAreasFSIII",
     "title" : "KLHjemmeplejeOmråderFSIII",
@@ -312,7 +282,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLHomeCareInterventionsFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLHomeCareInterventionsFSIII",
     "title" : "KLHjemmeplejeIndsatserFSIII",
@@ -320,24 +290,12 @@
     "systems" : ["urn:oid:1.2.208.176.2.21"],
     "uses" : {
     },
-    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII",
-    "ValueSet-KLInterventions.html" : "KLIndsatser"
-  },
-  {
-    "url" : "http://fhir.kl.dk/term/ValueSet/KLImportanceLevelCodesFSIII",
-    "version" : "2.4.0",
-    "status" : "active",
-    "name" : "KLImportanceLevelCodesFSIII",
-    "title" : "KLBetydningKoderFSIII",
-    "description" : "Importance level codes (Betydning), as evaluated by the citizen",
-    "systems" : ["urn:oid:1.2.208.176.2.21"],
-    "uses" : {
-    },
-    "ValueSet-KLCitizenObservationResultCodesFSIII.html" : "KLBorgervurderingsResultatkoderFSIII"
+    "ValueSet-KLInterventions.html" : "KLIndsatser",
+    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII"
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLInformationCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLInformationCodes",
     "title" : "KLOplysningKoder",
@@ -349,7 +307,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLInformationGatheringInvestigationCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLInformationGatheringInvestigationCodes",
     "title" : "KLOplysningsaktivitetsOgVurderingskoder",
@@ -360,7 +318,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLInformationGatheringTypeCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLInformationGatheringTypeCodes",
     "title" : "KLOplysningsaktivitetsTypeKoder",
@@ -369,7 +327,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLInterventions",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLInterventions",
     "title" : "KLIndsatser",
@@ -378,7 +336,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLInterventionsFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLInterventionsFFB",
     "title" : "KLYdelserFFB",
@@ -390,7 +348,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLInterventionsFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLInterventionsFSIII",
     "title" : "KLIndsatserFSIII",
@@ -399,7 +357,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLMatterOfInterestInformerFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLMatterOfInterestInformerFFB",
     "title" : "KLKildeTilOplysningFFB",
@@ -408,7 +366,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLMatterOfInterestValues",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLMatterOfInterestValues",
     "title" : "KLIngenOplysningerKoder",
@@ -417,7 +375,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLNeedsAssessmentCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLNeedsAssessmentCodesFFB",
     "title" : "KLStøttebehovsvurderingskoderFFB",
@@ -426,7 +384,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLNursingAreasFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLNursingAreasFSIII",
     "title" : "KLSygeplejeOmråderFSIII",
@@ -438,7 +396,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLNursingInterventionsFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLNursingInterventionsFSIII",
     "title" : "KLSygeplejeIndsatserFSIII",
@@ -446,12 +404,12 @@
     "systems" : ["urn:oid:1.2.208.176.2.21"],
     "uses" : {
     },
-    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII",
-    "ValueSet-KLInterventions.html" : "KLIndsatser"
+    "ValueSet-KLInterventions.html" : "KLIndsatser",
+    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII"
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLObservationCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLObservationCodes",
     "title" : "KLObservationskoder",
@@ -462,20 +420,8 @@
     "ValueSet-KLTargetMeasureCodes.html" : "KLTypeAfObservationPåMål"
   },
   {
-    "url" : "http://fhir.kl.dk/term/ValueSet/KLPerformanceLevelCodesFSIII",
-    "version" : "2.4.0",
-    "status" : "active",
-    "name" : "KLPerformanceLevelCodesFSIII",
-    "title" : "KLUdførelsesKoderFSIII",
-    "description" : "Performance level codes (Udførelse), as evaluated by the citizen",
-    "systems" : ["urn:oid:1.2.208.176.2.21"],
-    "uses" : {
-    },
-    "ValueSet-KLCitizenObservationResultCodesFSIII.html" : "KLBorgervurderingsResultatkoderFSIII"
-  },
-  {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLPreventionAreasFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLPreventionAreasFSIII",
     "title" : "KLForebyggelseOmråderFSIII",
@@ -487,7 +433,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLPreventionInterventionsFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLPreventionInterventionsFSIII",
     "title" : "KLForebyggelseIndsatserFSIII",
@@ -495,21 +441,12 @@
     "systems" : ["urn:oid:1.2.208.176.2.21"],
     "uses" : {
     },
-    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII",
-    "ValueSet-KLInterventions.html" : "KLIndsatser"
-  },
-  {
-    "url" : "http://fhir.kl.dk/term/ValueSet/KLRequestFromFSIII",
-    "version" : "2.4.0",
-    "status" : "active",
-    "name" : "KLRequestFromFSIII",
-    "title" : "KLHenvendelseHenvisningFraFSIII",
-    "description" : "Type of service requesters as defined by FSIII",
-    "systems" : ["urn:oid:1.2.208.176.2.21"]
+    "ValueSet-KLInterventions.html" : "KLIndsatser",
+    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII"
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLServiceCodesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLServiceCodesFFB",
     "title" : "KLTilbudsKoderFFB",
@@ -518,7 +455,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLServicesTypes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLServicesTypes",
     "title" : "KLServiceTyper",
@@ -527,7 +464,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLSeverities",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLSeverities",
     "title" : "KLSværhedgrader",
@@ -536,7 +473,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLSeveritiesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLSeveritiesFFB",
     "title" : "KLFunktionsevneniveauFFB",
@@ -548,7 +485,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLSeveritiesFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLSeveritiesFSIII",
     "title" : "KLFunktionsevneniveauFSIII",
@@ -560,7 +497,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLTargetGroupsFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLTargetGroupsFFB",
     "title" : "KLMålgrupperFFB",
@@ -572,7 +509,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLTargetMeasureCodes",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLTargetMeasureCodes",
     "title" : "KLTypeAfObservationPåMål",
@@ -583,7 +520,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLThemesFFB",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLThemesFFB",
     "title" : "KLTemaerFFB",
@@ -595,7 +532,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLTheraphyAreasFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLTheraphyAreasFSIII",
     "title" : "KLTræningOmråderFSIII",
@@ -607,7 +544,7 @@
   },
   {
     "url" : "http://fhir.kl.dk/term/ValueSet/KLTrainingInterventionsFSIII",
-    "version" : "2.4.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "KLTrainingInterventionsFSIII",
     "title" : "KLTræningIndsatserFSIII",
@@ -615,7 +552,7 @@
     "systems" : ["urn:oid:1.2.208.176.2.21"],
     "uses" : {
     },
-    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII",
-    "ValueSet-KLInterventions.html" : "KLIndsatser"
+    "ValueSet-KLInterventions.html" : "KLIndsatser",
+    "ValueSet-KLInterventionsFSIII.html" : "KLIndsatserFSIII"
   }]
 }

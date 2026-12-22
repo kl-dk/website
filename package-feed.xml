@@ -4,13 +4,24 @@
     <description>New Packages published by KL</description>
     <link>http://fhir.kl.dk/package-feed.xml</link>
     <generator>HL7, Inc FHIR Publication tooling</generator>
-    <lastBuildDate>Tue, 21 Apr 2026 10:00:20 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:50:44 +0100</lastBuildDate>
     <atom:link href="http://fhir.kl.dk/package-feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 21 Apr 2026 10:00:20 +0200</pubDate>
+    <pubDate>Tue, 22 Dec 2026 15:50:44 +0100</pubDate>
     <language>en</language>
     <ttl>600</ttl>
 
 
+    <item>
+      <title>kl.dk.fhir.term#3.0.0</title>
+      <description>Finalizes the FSIII simplification: only FK-klassifikation UUIDs are supported, with legacy and invalidated codes removed. Also adds 8 new codes for revised temporary and respite stays (retaining 4 existing codes for transition). Other code systems are unchanged.</description>
+      <link>http://fhir.kl.dk/term/3.0.0/package.tgz</link>
+      <guid isPermaLink="true">http://fhir.kl.dk/term/3.0.0/package.tgz</guid>
+      <dc:creator>KL Denmark</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Tue, 22 Dec 2026 15:50:44 +0100</pubDate>
+      <fhir:details>Publication run at 22/12/2026 by LAPTOP-R1C9T9I7 using Version 3.0.11 (Git# faaea65c941a). Built 2026-12-09T22:18:56.871Z (12 days old) source id Unknown (todo)</fhir:details>
+    </item>
     <item>
       <title>kl.dk.fhir.term#2.4.0</title>
       <description>One new concept added to CareSocialCodes</description>

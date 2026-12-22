@@ -1,0 +1,39 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "52e698bd-9397-40d8-b051-57e2a68f1255-54",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/52e698bd-9397-40d8-b051-57e2a68f1255-54",
+  "name" : "IntersectionKLConditionCodesHomeCareAndKLConditionCodesHomeCare",
+  "title" : "Intersection of KLTilstandeKoderHjemmepleje And KLTilstandeKoderHjemmepleje",
+  "status" : "active",
+  "date" : "2026-12-22T15:51:51+01:00",
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "43c2b7f0-5e55-4627-8fcf-bdaf5a9d84ac"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "1c850a09-aa49-4fae-9354-f932f13e030b"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "462f9352-0129-4d8e-8c75-a6dfed78ddcf"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "4571f168-a92a-4caf-8dc8-35f45c2a1cb4"
+      }]
+    }]
+  }
+}

@@ -99,12 +99,12 @@
 </div></td></tr></table></div>
   </text>
   <url value="http://fhir.kl.dk/term/CodeSystem/CareSocialCodes"/>
-  <version value="2.4.0"/>
+  <version value="3.0.0"/>
   <name value="CareSocialCodes"/>
   <title value="CareSocialCodes"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-04-21T22:08:40+02:00"/>
+  <date value="2026-12-22T15:54:35+01:00"/>
   <publisher value="Kommunernes Landsforening"/>
   <contact>
     <name value="Kommunernes Landsforening"/>

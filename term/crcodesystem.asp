@@ -16,27 +16,27 @@
   else if (s.indexOf("html") == -1) 
     Response.Redirect("http://fhir.kl.dk/term/CodeSystem-"+id+".xml");
   else if (id == "FFB")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/CodeSystem-FFB.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/CodeSystem-FFB.html");
   else if (id == "CareSocialCodes")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/CodeSystem-CareSocialCodes.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/CodeSystem-CareSocialCodes.html");
   else if (id == "FBOE")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/CodeSystem-FBOE.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/CodeSystem-FBOE.html");
   else if (id == "KLCommonproprietary")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/CodeSystem-KLCommonproprietary.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/CodeSystem-KLCommonproprietary.html");
   else if (id == "LTT")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/CodeSystem-LTT.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/CodeSystem-LTT.html");
   else if (id == "FSIII")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/CodeSystem-FSIII.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/CodeSystem-FSIII.html");
   else if (id == "NPU")
-    Response.Redirect("http://fhir.kl.dk/term/2.4.0/CodeSystem-NPU.html");
+    Response.Redirect("https://fhir.kl.dk/term/3.0.0/CodeSystem-NPU.html");
   else if (id == "index")
     Response.Redirect("http://fhir.kl.dk/term/CodeSystem.html");
 
 %>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <body>
-Internal Error - unknown id <%= Request.QueryString("id") %> (from term#2.4.0-milestone\output\crcodesystem.asp) .
+Internal Error - unknown id <%= Request.QueryString("id") %> (from \term\crcodesystem.asp) .
 </body>
 </html>

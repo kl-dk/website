@@ -1,0 +1,22 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "52e698bd-9397-40d8-b051-57e2a68f1255-165",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/52e698bd-9397-40d8-b051-57e2a68f1255-165",
+  "name" : "IntersectionKLTargetMeasureCodesAndKLTargetMeasureCodes",
+  "title" : "Intersection of KLTypeAfObservationPåMål And KLTypeAfObservationPåMål",
+  "status" : "active",
+  "date" : "2026-12-22T15:51:51+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "66959f77-6e2a-4574-8423-3ff097f8b9fa"
+      },
+      {
+        "code" : "90c48f03-f194-4b2f-ad7d-6cba1069ae48"
+      }]
+    },
+    {
+      "valueSet" : ["http://fhir.kl.dk/term/ValueSet/KLObservationCodes"]
+    }]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "af1a0d34-7ce3-4e72-a931-f982f49c2251-134",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/af1a0d34-7ce3-4e72-a931-f982f49c2251-134",
+  "name" : "UnionKLNursingInterventionsFSIIIAndKLNursingInterventionsFSIII",
+  "title" : "Union of KLSygeplejeIndsatserFSIII And KLSygeplejeIndsatserFSIII",
+  "status" : "active",
+  "date" : "2026-12-22T15:55:37+01:00",
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "993d8f7b-fbed-4a78-90d9-6efbfa835114"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "ff47f955-3179-446f-b211-dc29de9456e3"
+      }]
+    },
+    {
+      "system" : "urn:oid:1.2.208.176.2.21",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "G1"
+      }]
+    },
+    {
+      "system" : "urn:oid:1.2.208.176.2.21",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "G2"
+      }]
+    }]
+  }
+}

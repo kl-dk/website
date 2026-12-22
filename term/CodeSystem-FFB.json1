@@ -10,12 +10,12 @@
     "system" : "urn:oid",
     "value" : "urn:oid:1.2.208.176.2.22"
   }],
-  "version" : "2.4.0",
+  "version" : "3.0.0",
   "name" : "FFB",
   "title" : "FFB",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-04-21T22:08:40+02:00",
+  "date" : "2026-12-22T15:54:35+01:00",
   "publisher" : "Kommunernes Landsforening",
   "contact" : [{
     "name" : "Kommunernes Landsforening",

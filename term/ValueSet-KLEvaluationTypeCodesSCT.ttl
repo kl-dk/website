@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,43 +7,46 @@
 
 <http://fhir.kl.dk/term/ValueSet/KLEvaluationTypeCodesSCT> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "KLEvaluationTypeCodesSCT"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet KLEvaluationTypeCodesSCT</b></p><a name=\"KLEvaluationTypeCodesSCT\"> </a><a name=\"hcKLEvaluationTypeCodesSCT\"> </a><ul><li>Include codes from<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span> where concept  is-a 225400002 (Personal assessment)</li></ul></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://fhir.kl.dk/term/ValueSet/KLEvaluationTypeCodesSCT"^^xsd:anyURI ;
-     fhir:l <http://fhir.kl.dk/term/ValueSet/KLEvaluationTypeCodesSCT>
-  ] ; # 
-  fhir:version [ fhir:v "2.4.0"] ; # 
-  fhir:name [ fhir:v "KLEvaluationTypeCodesSCT"] ; # 
-  fhir:title [ fhir:v "KLVurderingTypekoderSCT"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:experimental [ fhir:v false] ; # 
-  fhir:date [ fhir:v "2026-04-21T22:08:40+02:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "Kommunernes Landsforening"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "Kommunernes Landsforening" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "http://kl.dk" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "SNOMED CT codes used to distinguish different kinds of evaluations"] ; # 
-  fhir:compose [
-     fhir:include ( [
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:filter ( [
-         fhir:property [ fhir:v "concept" ] ;
-         fhir:op [ fhir:v "is-a" ] ;
-         fhir:value [ fhir:v "225400002" ]
-       ] )
-     ] )
-  ] . # 
+  fhir:Resource.id [ fhir:value "KLEvaluationTypeCodesSCT"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet KLEvaluationTypeCodesSCT</b></p><a name=\"KLEvaluationTypeCodesSCT\"> </a><a name=\"hcKLEvaluationTypeCodesSCT\"> </a><ul><li>Include codes from<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span> where concept  is-a 225400002 (Personal assessment)</li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.kl.dk/term/ValueSet/KLEvaluationTypeCodesSCT"] ;
+  fhir:ValueSet.version [ fhir:value "3.0.0"] ;
+  fhir:ValueSet.name [ fhir:value "KLEvaluationTypeCodesSCT"] ;
+  fhir:ValueSet.title [ fhir:value "KLVurderingTypekoderSCT"] ;
+  fhir:ValueSet.status [ fhir:value "active"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-22T15:54:35+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "Kommunernes Landsforening"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Kommunernes Landsforening" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://kl.dk" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "SNOMED CT codes used to distinguish different kinds of evaluations"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:ValueSet.compose.include.filter [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.filter.property [ fhir:value "concept" ] ;
+         fhir:ValueSet.compose.include.filter.op [ fhir:value "is-a" ] ;
+         fhir:ValueSet.compose.include.filter.value [ fhir:value "225400002" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.kl.dk/term/ValueSet/KLEvaluationTypeCodesSCT.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 
